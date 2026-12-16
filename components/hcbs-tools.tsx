@@ -1,4 +1,5 @@
 'use client';
+import { CommunityBriefCheck } from "@/components/community-brief-check";
 import { PageBand } from "@/components/page-band";
 import { useEffect, useId, useMemo, useRef, useState, type RefObject } from 'react';
 import Link from 'next/link';
@@ -154,6 +155,7 @@ function ToolView({ tool, ws, set, setRows, say }: { tool: HcbsTool; ws: HcbsWor
     <h3 id={`${tool.id}-h`}>{tool.title}</h3>
     <p>{tool.subtitle}</p>
     <details><summary>{tool.scenarioTitle}</summary><p>{tool.scenarioText}</p><button onClick={loadSample}>Load this example into the worksheet</button></details>
+    <CommunityBriefCheck key={tool.id} task="hcbs" />
     <h4>Work through it</h4><ol>{tool.steps.map(s => <li key={s}>{s}</li>)}</ol>
 
     <fieldset className={styles.fieldset}><legend>{tool.ratingsLabel}</legend>
@@ -281,6 +283,7 @@ function Workbench({ headingRef, ws, set, say, fail }: { headingRef: RefObject<H
       <div className={styles.field}><label htmlFor="wb-con">Timeline, options and constraints</label><textarea id="wb-con" rows={2} value={v('constraints')} onChange={e => set('wb.constraints', e.target.value)} /></div>
       <div className={styles.field}><label htmlFor="wb-text">Statute, report, draft or notes</label><textarea id="wb-text" rows={10} value={v('text')} onChange={e => { set('wb.text', e.target.value); }} /></div>
       <h3>3. Your recommendation</h3>
+      <CommunityBriefCheck task="hcbs" />
       <div className={styles.field}><label htmlFor="wb-rec">The option you recommend, why it is workable, and who owns it</label><p className={styles.note} id="wb-rec-hint">This is the part of the brief that stays yours. If you leave it blank, the brief marks it for you to complete.</p>
         <textarea id="wb-rec" aria-describedby="wb-rec-hint" rows={4} value={v('recommendation')} onChange={e => set('wb.recommendation', e.target.value)} /></div>
       <button onClick={() => { setRan(true); say('Brief and slide outline prepared below.'); }} disabled={!v('text').trim()}>Prepare the brief and outline</button>

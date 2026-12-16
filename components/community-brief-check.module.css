@@ -1,0 +1,35 @@
+.check {
+  margin-block: 1rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid #38745b;
+  max-inline-size: 68ch;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.check summary {
+  cursor: pointer;
+  padding-block: .65rem;
+  font-weight: 600;
+}
+.check select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  padding: .5rem;
+  margin-block: .35rem;
+  font: inherit;
+}
+.check a {
+  display: block;
+  text-decoration: underline;
+  padding-block: .65rem;
+}
+.check :is(a, select, summary):focus-visible {
+  outline: 3px solid #06628c;
+  outline-offset: 3px;
+}
+@media print {
+  .check { display: none; }
+}

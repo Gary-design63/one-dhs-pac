@@ -1,4 +1,5 @@
 "use client";
+import { CommunityBriefCheck } from "@/components/community-brief-check";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ACCESS, COMMUNITIES, PURPOSES, REMINDERS } from "@/lib/communities/conversation-planner";
@@ -63,6 +64,7 @@ export function ConversationPlanner() {
         <option value="">Not one community, or not sure</option>
         {COMMUNITIES.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
       </select>
+      <CommunityBriefCheck key={community} task="engagement" initialId={community} />
     </section>
 
     <section className="planner-step" aria-labelledby="step-3">
@@ -80,7 +82,7 @@ export function ConversationPlanner() {
       <h2 id="plan-title">{purpose ? purpose.label : "Your conversation plan"}</h2>
       {!purpose ? <p className="planner-help">Choose what the conversation is for, and your plan appears here.</p> : <>
         <div className="planner-grid">
-          <div><h3>Before</h3><ul>{purpose.before.map(x => <li key={x}>{x}</li>)}{communityName ? <li>Read the <Link href={`/minnesota-communities/${community}`}>{communityName}</Link> brief and its <Link href={`/minnesota-communities/${community}/profile`}>community profile</Link> to prepare thoughtful questions.</li> : null}</ul></div>
+          <div><h3>Before</h3><ul>{purpose.before.map(x => <li key={x}>{x}</li>)}{communityName ? <li>Read the <Link target="_blank" rel="noopener noreferrer" href={`/minnesota-communities/${community}`}>{communityName}</Link> brief and its <Link target="_blank" rel="noopener noreferrer" href={`/minnesota-communities/${community}/profile`}>community profile</Link> to prepare thoughtful questions. Both links open in a new tab.</li> : null}</ul></div>
           <div><h3>Questions to ask</h3><ul>{purpose.questions.map(x => <li key={x}>{x}</li>)}</ul></div>
           <div><h3>Access and language</h3><ul><li>Ask each person what they need; don&apos;t guess.</li>{accessLines.map(a => <li key={a.id}>{a.line}</li>)}</ul></div>
           <div><h3>Afterward</h3><ul>{purpose.after.map(x => <li key={x}>{x}</li>)}</ul></div>

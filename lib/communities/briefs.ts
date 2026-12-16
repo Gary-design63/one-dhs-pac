@@ -18,13 +18,18 @@ export const communityId = (value: string) => /^[a-z0-9-]{1,80}$/.test(value) ? 
  * configured (a local build), every known brief is listed; its page then says the resource is unavailable.
  */
 export async function publishedCommunities(): Promise<CommunityEntry[]> {
-  if (!databaseConfigured()) return COMMUNITY_ENTRIES;
   try {
-    const rows = await sql()<{ slug: string; title: string }[]>`
-      select slug, title from resources
-      where status = 'published' and parent_id is null and kind = 'community_brief' and slug like 'community-%'`;
-    return rows.map(row => ({ id: row.slug.replace(/^community-/, ""), title: row.title })).sort((a, b) => a.title.localeCompare(b.title));
+    return await livePublishedCommunities();
   } catch {
     return COMMUNITY_ENTRIES;
   }
+}
+
+/** A decision worksheet must never treat the fallback catalog as publication evidence. */
+export async function livePublishedCommunities(): Promise<CommunityEntry[]> {
+  if (!databaseConfigured()) throw new Error("The published resource store is unavailable.");
+  const rows = await sql()<{ slug: string; title: string }[]>`
+    select slug, title from resources
+    where status = 'published' and parent_id is null and kind = 'community_brief' and slug like 'community-%'`;
+  return rows.map(row => ({ id: row.slug.replace(/^community-/, ""), title: row.title })).sort((a, b) => a.title.localeCompare(b.title));
 }

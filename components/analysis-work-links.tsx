@@ -1,4 +1,5 @@
-﻿import Link from 'next/link';
+﻿import { CommunityBriefCheck } from "@/components/community-brief-check";
+import Link from 'next/link';
 
 const contexts = {
   policy: {
@@ -36,6 +37,7 @@ export function AnalysisWorkLinks({ context }: { context: keyof typeof contexts 
   const item = contexts[context];
   return <section aria-label={item.title} className="analysis-work-links">
     <h2>{item.title}</h2><p>{item.intro}</p>
+    <CommunityBriefCheck task={context} />
     <ul>{item.links.map(([tool, label]) => <li key={tool}><Link href={`/practice/analysis-toolkit?tool=${tool}`}>{label}</Link></li>)}</ul>
     <p><Link href="/practice/analysis-toolkit">Browse all 21 analysis tools</Link></p>
   </section>;

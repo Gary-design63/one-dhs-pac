@@ -1,3 +1,4 @@
+import { CommunityBriefCheck } from "@/components/community-brief-check";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -85,6 +86,7 @@ export default async function TrainingPage({ params, searchParams }: { params: P
 
     <section className="reading">
       <h2>Your action plan</h2>
+      <CommunityBriefCheck task="training" />
       <ul>{t.action_plan.map(a => <li key={a}>{a}</li>)}</ul>
       <p>{t.closing.narration}</p>
     </section>

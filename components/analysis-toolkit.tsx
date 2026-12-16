@@ -1,4 +1,5 @@
 'use client';
+import { CommunityBriefCheck } from "@/components/community-brief-check";
 import { useEffect, useId, useRef, useState, type RefObject } from 'react';
 import Link from 'next/link';
 import counties from '@/data/analysis-toolkit/mn-counties.json';
@@ -70,6 +71,9 @@ function ToolView({ tool, ws, setField, setRows, headingRef, back, say, fail }: 
   const [lines, err] = attempt(() => resultLines(tool, ws));
   const report = () => toolReport(tool, ws);
   const guide = FIELD_GUIDES[tool.id];
+  const briefTask = tool.stage === 1 ? "engagement"
+    : tool.family === "Data" || tool.stage === 6 ? "evidence"
+    : tool.stage >= 4 ? "implementation" : "policy";
   return <section className={styles.tool} aria-labelledby="tool-h">
     <button className={styles.back} onClick={back}>Back to {STAGES[tool.stage]}</button>
     <p className={styles.tag}>{STAGES[tool.stage]} · {tool.family} tool</p>
@@ -83,6 +87,7 @@ function ToolView({ tool, ws, setField, setRows, headingRef, back, say, fail }: 
     </div>}
     <details><summary>When to use it and how it works</summary><p><strong>Use it:</strong> {tool.when}</p><p><strong>Method:</strong> {tool.basis}</p>{tool.id === 'equityia' && <p><Link href={equityToolkitHref()}>Open the Equity Analysis Toolkit</Link></p>}</details>
 
+    <CommunityBriefCheck key={tool.id} task={briefTask} />
     {tool.calc === 'equity' && <p className={styles.note}>Start with the same outcome and time period for every group. Enter people reaching the outcome and the total in each group. Review differences with the people affected; a ratio is not proof of a cause. The display threshold is not an approved disclosure rule.</p>}
     {tool.calc === 'kpi' && <p className={styles.note}>Enter the starting value, target and latest value. Add the reporting period, target due date and next review. The result describes movement only; discuss whether the pace is sufficient with the measure owner.</p>}
     {tool.calc === 'map' && <p className={styles.note}>Choose a measure that can be compared across counties. A count shows volume; a rate needs a suitable denominator. Check missing data and small populations before interpreting the colors. This map does not apply suppression or authorize release of sensitive data.</p>}

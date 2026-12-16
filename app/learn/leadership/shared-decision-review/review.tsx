@@ -1,4 +1,5 @@
 "use client";
+import { CommunityBriefCheck } from "@/components/community-brief-check";
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { examples, questions } from "./examples";
@@ -31,6 +32,7 @@ export default function Review({unit}:{unit:"dsd"|"dhs"}) {
  {step===1 && <>
  {mode==="practice"?<><p>These three records are fictional. Open each one. Which choices can you explain from the record? Where would you need to ask someone who was there?</p>
  {list.map(([title,criteria,visible,reason],i)=><details key={title}><summary>{i+1}. {title}</summary><dl>{[["What the work required",criteria],["Who heard about it",visible],["How the choice was explained",reason]].map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></details>)}</>:<p>Open three recent records in your approved system. Choose comparable decisions about assignments, development, or recognition. For each, read the work, the criteria, who was chosen, and the reason. Keep names and identifying details out of this page.</p>}
+ <CommunityBriefCheck task="leadership" />
  <h3>Ask each other</h3><ol>{questions.map(q=><li key={q}>{q}</li>)}</ol>
  <aside><h3>Step back from any one choice</h3><p>Across the records, who gets to do the work, who gets to present it, and who receives credit? What repeats? What evidence is missing?</p>
  {mode==="practice"&&<details><summary>Compare your reading with one possible interpretation</summary><p>{unit==="dsd"?"The later shift heard about the testing role. When it came time to present, only the regular leads were invited. The records show different access to the two opportunities. They don’t tell us whether the testers wanted to present.":"The phone team had a chance to test the handoff. Only the usual presenters heard about the briefing. That tells us who was invited. It leaves open who wanted to present and what support they might have needed."}</p></details>}</aside>
