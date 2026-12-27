@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { existsSync } from "node:fs";
+import { hasSitePage } from "./site-page";
 import introductionData from "../data/program-introduction.json" with { type: "json" };
 import { isPlayable, narrationWords, type ProgramIntroduction } from "../lib/program-introduction/types.ts";
 
@@ -16,7 +16,7 @@ describe("the program introduction", () => {
       expect(s.links.length, `segment ${s.number} has no links`).toBeGreaterThan(0);
       for (const link of s.links) {
         expect(link.href.startsWith("/"), `${link.href} is not a site path`).toBe(true);
-        expect(existsSync(`app${link.href}/page.tsx`), `${link.href} has no page`).toBe(true);
+        expect(hasSitePage(link.href), `${link.href} has no page`).toBe(true);
       }
     }
   });
