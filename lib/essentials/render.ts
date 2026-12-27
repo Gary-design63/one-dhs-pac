@@ -1,4 +1,3 @@
-import welcomeTranscript from "../../data/one-dsd-welcome-transcript.json" with { type: "json" };
 import {
   agencyDirectory,
   hubs,
@@ -308,15 +307,7 @@ export function render(view: View, options: Options = {}) {
  <p>Learning, guidance and practical tools to support equity in how we work together and serve Minnesotans.</p>
  <a class="primary" href="${href(target)}">${icon("grid")}${cta}</a></div>
 
- <div class="welcome-media">
- <div class="welcome-bar"><button type="button" data-open="transcript" aria-haspopup="dialog">Transcript</button><span>Welcome!</span></div>
- <div class="welcome-frame">
- <video controls playsinline preload="none" poster="/images/home/people-access-culture-hero-team-4k.jpg" aria-label="One DSD welcome video" src="${href("/media/one-dsd-welcome/v1/video.mp4")}">
- <track src="/captions/one-dsd-welcome.vtt" kind="captions" srclang="en" label="English" default>
- </video>
- <span class="avatar-label" hidden>This is an avatar</span>
- <button type="button" hidden class="close-video">Close video ×</button>
- </div></div>
+ <img class="team-photo" src="/images/home/people-access-culture-hero-team-4k.jpg" width="3840" height="2560" fetchpriority="high" alt="Nine colleagues of different ages and backgrounds smile together around a conference table.">
  </section>` : `<div class="banner"><div class="wrap hero">
  <div class="intro"><div class="eyebrow">${subnav}</div><h1>${esc(hub.title)}</h1>
  <p>${esc(hub.lead)}</p><a class="primary" href="${view === "inside" ? full + "#inside-idea" : href(target)}"${view === "inside" ? ' data-open="idea" aria-haspopup="dialog"' : ""}>${icon(view === "inside" ? "idea" : view === "library" ? "search" : view === "work" ? "brief" : view === "learn" ? "book" : "grid")}${cta}</a></div>
@@ -333,6 +324,6 @@ export function render(view: View, options: Options = {}) {
  ${link("Support", "/support")}${link("Accessibility", "/accessibility")}<a href="${full}">Full page</a>
  ${feedback ? '<button data-open="feedback-dialog">Page feedback</button>' : ""}
  <details><summary>All resources</summary><ul>${rows(reference)}</ul></details></div><small>Gary Banks, Equity and Inclusion Operations Consultant</small></div></footer>
- ${view === "home" ? dialog("transcript", "Welcome video transcript", `<div class="transcript-copy">${esc(welcomeTranscript)}</div>`) : ""}${menu}${search}${media}${idea}${feedback}${saved}<div id="toast" class="toast" role="status"></div>
+ ${menu}${search}${media}${idea}${feedback}${saved}<div id="toast" class="toast" role="status"></div>
  </body></html>`;
 }

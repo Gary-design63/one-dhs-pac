@@ -124,7 +124,7 @@ describe("One DSD Essentials", () => {
         "/trainings/assertive-communication",
         "/learn/equity-in-practice",
         "/learn/leadership?full=1#style-courses",
-        "/?full=1",
+        "/welcome/video",
         "/walkthrough",
       ])
         expect(page).toContain(`href="${path}"`);
@@ -216,4 +216,10 @@ it("keeps the full landing image, search and navigation utilities and credit on 
     expect(page).toContain("Gary Banks, Equity and Inclusion Operations Consultant");
     expect(page).not.toContain("Property of Gary Banks");
   }
+});
+
+it("keeps the homepage hero a still photograph", () => {
+  const hero = render("home").split('<section class="program-hero"')[1].split("</section>")[0];
+  expect(hero).toContain('<img class="team-photo"');
+  expect(hero).not.toMatch(/<video|<iframe|data-open="transcript"/);
 });
