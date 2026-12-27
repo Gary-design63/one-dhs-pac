@@ -346,3 +346,30 @@
   .mmb.pac .pac-brand b { font-size: 16px }
 }
 }
+
+@layer minnesota {
+@media screen {
+  #main .player-block :is(button,video,.player-media) {
+    border-radius: 2px !important;
+    box-shadow: none !important;
+  }
+  #main .player-block button {
+    font: 14px/1.5 var(--mn-type) !important;
+    background: white !important;
+    color: #003865 !important;
+    border: 1px solid #003865 !important;
+  }
+  #main .player-block .chapter {
+    border: 0 !important;
+    border-top: 1px solid #b2b2b2 !important;
+    padding: 8px !important;
+    border-radius: 0 !important;
+  }
+  #main .player-block button:hover { text-decoration: underline !important }
+  #main .player-block button:is([aria-current=true],[aria-pressed=true]) {
+    background: #003865 !important;
+    color: white !important;
+  }
+  #main .player-block :is(.chapter-time,.chapter-title) { color: inherit !important }
+}
+}

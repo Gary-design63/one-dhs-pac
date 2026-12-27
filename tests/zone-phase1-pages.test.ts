@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { existsSync } from "node:fs";
+import { hasSitePage } from "./site-page";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
@@ -156,7 +157,7 @@ describe("pages moved from the original One DSD app (zone retirement phase 1)", 
   it("lists only pages of this application in the site map", () => {
     for (const unit of ["dhs", "dsd"] as const) for (const group of siteMapGroups(unit)) for (const [, href] of group.links) {
       const path = href.split("?")[0];
-      expect(existsSync(`app${path === "/" ? "" : path}/page.tsx`), `${unit} ${href}`).toBe(true);
+      expect(hasSitePage(path), `${unit} ${href}`).toBe(true);
     }
     expect(siteMapGroups("dhs").flatMap(group => group.links).some(([, href]) => href === "/program-foundation")).toBe(false);
   });
