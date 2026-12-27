@@ -1,3 +1,4 @@
+import { resources } from "@/lib/essentials/navigation";
 import type { Metadata } from "next";
 import "./globals.css";
 import "./unified.css";
@@ -29,9 +30,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <div className="mn-grid">
         <aside className="mn-side"><nav aria-label="Program resources">
           <strong>{unit.short}</strong>
-          <a href="/start">Begin with equity</a><a href="/culture-navigator">Culture Navigator</a>
-          <a href="/library">Library</a><a href="/calendar">Culture Calendar</a>
-          <a href="/user-guide">How to use this site</a><a href="/support">Support</a>
+          {resources.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
         </nav></aside>
         <main id="main" tabIndex={-1}><p className="print-only print-brand">{unit.name}</p>{children}<PageCopy /><PageAsk /></main>
       </div>

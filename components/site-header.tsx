@@ -6,14 +6,7 @@ import { usePathname } from "next/navigation";
 import { Suspense, useState } from "react";
 import { LearningReturn } from "./learning-return";
 
-const SECTIONS: Array<[string, string]> = [["Home", "/"], ["Your work", "/work"], ["Across DHS", "/areas"], ["Learn", "/learn"], ["Navigator", "/culture-navigator"], ["Workplace", "/one-dsd/workplace"], ["Leadership", "/learn/leadership"], ["Library", "/library"], ["Topics A–Z", "/topics"], ["Communities", "/minnesota-communities"]];
-function navigation(short: string) {
-  return SECTIONS.map(([label, href]) => {
-    if (short === "One DSD" && href === "/areas") return ["Begin with equity", "/start"];
-    if (short !== "One DSD" && href === "/minnesota-communities") return [label, "/library?collection=minnesota-communities"];
-    return [label, href];
-  });
-}
+import { navigation, paths, resources } from "@/lib/essentials/navigation";
 
 export function SiteHeader({ owner, short = "One DHS", name = "One DHS People, Access and Culture" }: { owner?: string; short?: string; name?: string }) {
   // Load DSD hubs as documents so Next does not substitute the long-form RSC view.
@@ -27,9 +20,10 @@ export function SiteHeader({ owner, short = "One DHS", name = "One DHS People, A
     <div className="mn-top">
       <HubLink href="/" className="mn-brand" aria-label={`${name} home`}>
         <Image src="/images/dhs-logo.png" width={319} height={68} alt="Minnesota Department of Human Services" priority />
-        <span ><strong>{short}</strong><span>People, Access and Culture</span></span>
+        <span><strong>{short}</strong><span>People, Access and Culture</span></span>
       </HubLink>
       <div className="mn-tools">
+        <HubLink href="/audio-library">Watch and listen</HubLink>
         <Link className="mn-ask" href="/ask" aria-current={pathname === "/ask" ? "page" : undefined}>Ask</Link>
         <HubLink className="mn-tool" href="/library" aria-current={pathname === "/library" ? "page" : undefined}>Search</HubLink>
         {owner ? <Link className="mn-tool" href="/manage">Manage</Link> : null}
@@ -41,7 +35,14 @@ export function SiteHeader({ owner, short = "One DHS", name = "One DHS People, A
       </form>
     </div>
     <nav id="site-nav" aria-label="Program" className={open ? "is-open" : ""}>
-      <div className="mn-links">{navigation(short).map(([label, href]) => <HubLink key={label} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</HubLink>)}</div>
+      <div className="mn-links">
+        {navigation.map(([key, label]) => (
+          <HubLink key={key} href={paths[key]} aria-current={pathname === paths[key] ? "page" : undefined}>{label}</HubLink>
+        ))}
+        {resources.map(([label, href]) => (
+          <HubLink className="mn-mobile-resource" key={href} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</HubLink>
+        ))}
+      </div>
     </nav>
   </header><Suspense fallback={null}><LearningReturn /></Suspense></>;
 }

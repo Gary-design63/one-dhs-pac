@@ -10,14 +10,16 @@
 <link rel="stylesheet" href="/equity-analysis/controls.css">
 <link rel="stylesheet" href="/equity-analysis/pac.css">
 <link rel="stylesheet" href="/equity-analysis/community.css">
+<link rel="stylesheet" href="/essentials/mmb.css">
 </head>
-<body class="pac" data-site="standalone">
+<body class="pac mmb" data-site="standalone">
 <a href="#main" class="skip">Skip to content</a>
 <header class="top">
   <div class="pac-width pac-mast">
     <a class="pac-brand" href="#home"><img src="/equity-analysis/logo-3x.webp" alt="Minnesota Department of Human Services" width="510" height="108"><span><b>Equity Analysis Toolkit</b>People, Access and Culture</span></a>
     <div class="pac-utils">
       <!-- app-links -->
+      <form class="mn-search" action="/library" role="search"><input name="q" type="search" aria-label="Search the library" placeholder="Search"><button aria-label="Submit search">Go</button></form>
       <a href="#help" id="help-tab" aria-label="Help and data" title="Help and data">Help</a>
     </div>
   </div>
@@ -33,7 +35,7 @@
   </nav>
 </header>
 <div id="alert" role="alert" hidden></div>
-<main id="main" tabindex="-1"><div id="view"><p class="wrap">Opening the toolkit… If this message remains, reload the page. Check your connection before trying again.</p></div></main>
+<div class="mn-grid"><aside class="mn-side"><nav aria-label="Program resources"><!-- agency-resources --><a href="#home">Toolkit home</a><a href="#policy">DHS policy and purpose</a><a href="#evidence">Sources</a><a href="#help">Help and data</a></nav></aside><main id="main" tabindex="-1"><div id="view"><p class="wrap">Opening the toolkit… If this message remains, reload the page. Check your connection before trying again.</p></div></main></div>
 <footer class="bottom"><div class="row"><span>Public practice toolkit · Use fictional details only</span><a href="#help" id="storage">Storage and recovery</a><a href="#policy">DHS policy and purpose</a><a href="#areas">Work areas</a><a href="#evidence">Sources</a></div></footer>
 <dialog id="photo"><form method="dialog"><button aria-label="Close full-size image">Close</button></form><img alt=""></dialog>
 <dialog id="modal" aria-labelledby="modalHeading"><form method="dialog"><h2 id="modalHeading"></h2><p id="detail"></p><div class="row"><button value="cancel">Cancel</button><button value="ok" id="confirm" class="primary">Continue</button></div></form></dialog>

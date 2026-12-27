@@ -1,3 +1,4 @@
+import { resources } from "@/lib/essentials/navigation";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { currentUnit } from "@/lib/unit";
@@ -10,6 +11,8 @@ export async function GET() {
   const unit = currentUnit();
   const template = await readFile(join(process.cwd(), "public/equity-analysis/index.html"), "utf8");
   const html = template
+    .replace("<!-- agency-resources -->", `<strong>${unit.short}</strong>` +
+      resources.map(([label, url]) => `<a href="${url}">${label}</a>`).join(""))
     .replace('data-site="standalone"', `data-site="${unit.id}"`)
     .replace('class="pac-brand" href="#home"', `class="pac-brand" href="/" aria-label="${unit.name} home"`)
     .replace("<b>Equity Analysis Toolkit</b>", `<b>${unit.short}</b>`)

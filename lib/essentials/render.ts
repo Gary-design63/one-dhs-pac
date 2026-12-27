@@ -1,3 +1,4 @@
+import { resources as resourceLinks } from "./navigation.ts";
 import {
   agencyDirectory,
   hubs,
@@ -237,10 +238,7 @@ export function render(view: View, options: Options = {}) {
     "Menu",
     `<nav aria-label="Program"><ul class="results">${rows([
       ...navigation.map(([key, label]) => [label, paths[key]]),
-      ["Begin with equity", paths.start],
-      ["Navigator", "/culture-navigator"],
-      ["Audio library", "/audio-library"],
-      ["Support", "/support"],
+      ...resourceLinks,
     ])}</ul></nav>`,
   );
   const media = dialog(
@@ -298,9 +296,7 @@ export function render(view: View, options: Options = {}) {
  <div class="mn-grid">
  <aside class="mn-side"><nav aria-label="Program resources">
  <strong>One DSD</strong>
- ${link("Begin with equity", paths.start)}${link("Culture Navigator", "/culture-navigator")}
- ${link("Library", paths.library)}${link("Culture Calendar", "/calendar")}
- ${link("How to use this site", "/user-guide")}${link("Support", "/support")}
+ ${resourceLinks.map(([label, url]) => link(label, url)).join("")}
  </nav></aside>
  <main tabindex="-1" id="main">${view === "home" ? `<section class="program-hero" aria-label="People, Access and Culture"> <div class="program-title"><h1>${esc(hub.title)}</h1>
  <p class="tagline">A place to learn, plan and act.</p>
