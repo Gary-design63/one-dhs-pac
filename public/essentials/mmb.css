@@ -1,0 +1,177 @@
+/* Long-range Plan layout. Layered important declarations take precedence over
+   legacy screen themes without changing the print or forced-colors styles. */
+@font-face {
+  font-family: "Open Sans";
+  src: url("/essentials/open-sans.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+@layer minnesota {
+@media screen {
+  body.mmb {
+    --mn-blue: #003865;
+    --mn-type: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --ink: #333;
+    --text: #333;
+    --navy: #003865;
+    --line: #b2b2b2;
+    --sky: #eceff3;
+    --mn-width: 1140px;
+    margin: 0 !important;
+    background: white !important;
+    color: #333 !important;
+    font: 400 13px/1.5 var(--mn-type) !important;
+  }
+  .mn-header, .mn-grid, .mn-header *, .mn-grid * { box-sizing: border-box }
+  .mn-header { background: white; color: #333 }
+  .mn-top, .mn-links, .mn-grid {
+    max-width: var(--mn-width);
+    width: calc(100% - 20px);
+    margin: auto;
+  }
+  .mn-top { position: relative; min-height: 183px }
+  .mn-brand {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 58px;
+    left: 0;
+    gap: 16px;
+    text-decoration: none !important;
+    color: var(--mn-blue) !important;
+    font: 14px/1.4 var(--mn-type) !important;
+  }
+  .mn-brand img { width: 292px; height: auto; display: block }
+  .mn-brand > span { border-left: 1px solid #b2b2b2; padding-left: 16px }
+  .mn-brand :is(b,strong) { display: block; font-size: 20px }
+  .mn-tools { display: flex; justify-content: end; gap: 14px; padding: 5px 0; min-height: 30px }
+  .mn-tools :is(a,button) {
+    display: inline-flex; align-items: center; gap: 4px;
+    color: #333 !important; background: white !important; border: none !important;
+    min-height: 0 !important; padding: 0 !important; cursor: pointer;
+    text-decoration: underline !important; font: 700 11px/20px var(--mn-type) !important;
+  }
+  .mn-tools .mn-ask {
+    position: absolute; bottom: 0; right: 0; padding: 4px 18px !important;
+    background: var(--mn-blue) !important; color: white !important;
+    font: 400 13px/18px var(--mn-type) !important; text-decoration: none !important;
+    border-radius: 6px 6px 0 0;
+  }
+  .mn-tools .mn-menu { display: none }
+  .mn-header svg { width: 16px; height: 16px }
+  .mn-search { width: 367px; margin: 0 0 0 auto; display: flex; max-width: 100% }
+  .mn-search :is(input,button) {
+    height: 32px !important; min-height: 0 !important; margin: 0 !important;
+    border: 1px solid var(--mn-blue) !important; border-radius: 0 !important;
+    background: white !important; color: #333 !important;
+    font: 13px var(--mn-type) !important; padding: 0 12px !important;
+  }
+  .mn-search input { min-width: 0; flex: 1 }
+  .mn-search button {
+    display: grid; place-items: center; width: 36px;
+    background: var(--mn-blue) !important; color: white !important; padding: 0 !important; cursor: pointer;
+  }
+  .mn-header nav, .mn-side nav, .mmb > footer { background: var(--mn-blue) !important; color: white !important }
+  .mn-links { display: flex; flex-wrap: wrap; justify-content: space-between }
+  .mn-links a, .mn-side a, .mn-side strong {
+    display: block; padding: 16px 7px; color: white !important;
+    text-decoration: none !important; font: 400 15px/15px var(--mn-type) !important;
+  }
+  .mn-grid {
+    display: grid; grid-template-columns: 25% minmax(0,1fr);
+    align-items: start; margin: 38px auto 48px;
+  }
+  .mn-side, .mn-grid > main { min-width: 0; padding: 0 10px !important }
+  .mn-side nav { padding: 10px 0; border-radius: 2px }
+  .mn-side :is(a,strong) { padding: 9px 18px; font-size: 14px !important; line-height: 1.4 !important }
+  .mn-side strong { font-weight: 700 !important; border-bottom: 1px solid #9bcbeb }
+  .mn-links a[aria-current], .mn-links a:hover, .mn-side a:hover { text-decoration: underline !important; text-underline-offset: 4px; background: #005a8b }
+  .mn-header :focus-visible, .mn-side :focus-visible { outline: 3px solid #78be21 !important; outline-offset: -3px }
+  .mn-grid > main {
+    width: 100% !important; margin: 0 !important; background: white !important;
+    color: #333 !important; overflow-wrap: anywhere;
+  }
+  #main :is(h1,h2,h3,p,li,button,input,textarea,select,a) { font-family: var(--mn-type) !important; letter-spacing: normal !important }
+  #main :is(h1,h2,h3) {
+    line-height: 1.1 !important; font-weight: 400 !important;
+    text-align: left !important; text-transform: none !important;
+  }
+  #main h1 { font-size: 33px !important; margin: 0 0 12px !important }
+  #main h2 { font-size: 27px !important; margin: 0 0 9px !important }
+  #main h3 { font-size: 20px !important }
+  #main :is(.shell,.wrap,.pilot-wrap,.pac-band,.page-intro,.program-hero,.program-title,.intro,.banner,.hero,.home-hero,.pac-fullhero-photo,.pac-fullhero-title,.pac-fullhero-lead) {
+    width: 100% !important; max-width: 100% !important; min-height: 0 !important; height: auto !important;
+    margin: 0 !important; padding: 0 !important; background: white !important;
+    border: none !important; box-shadow: none !important; color: #333 !important; text-align: left !important;
+  }
+  #main :is(.program-hero,.program-title,.hero,.tiles,.banner,.pac-fullhero-title,.pac-fullhero-photo) { display: block !important; position: static !important }
+  #main :is(.program-title,.intro,.pac-band,.page-intro,.pac-fullhero-title,.pac-fullhero-lead) :is(h1,h2,p,.eyebrow) { color: #333 !important; text-shadow: none !important; text-align: left !important }
+  #main :is(.program-title,.intro,.tile-body,.section,.ask-panel,.page-intro,.pac-band,.card,.panel,.article-body,.pac-fullhero-lead) p {
+    font-size: 13px !important; line-height: 1.5 !important; margin: 0 0 18px !important;
+  }
+  #main .program-title .tagline, #main .home-tagline { font-size: 27px !important; line-height: 1.1 !important; font-weight: 400 !important; margin-bottom: 9px !important }
+  #main :is(.picture,.team-photo,.welcome-media) { display: block; width: min(100%,360px) !important; height: auto !important; margin: 20px 0 !important }
+  #main :is(.picture img,.welcome-media video) { width: 100% !important; height: auto !important }
+  #main :is(.primary,.button:not(.secondary,.danger),button[type=submit]:not(.danger,.linklike,.ask-icon)) {
+    color: white !important; background: var(--mn-blue) !important; border: 1px solid var(--mn-blue) !important;
+    border-radius: 2px !important; font-size: 14px !important; padding: 8px 14px !important; min-height: 36px !important;
+  }
+  #main :is(.section,.ask-panel,.tile,.card,.panel,.reading-panel,.learning-search,.discovery-controls) {
+    background: white !important; color: #333 !important; box-shadow: none !important;
+    border: none !important; border-top: 1px solid #b2b2b2 !important; border-radius: 0 !important;
+    padding: 22px 0 !important; margin: 12px 0 !important;
+  }
+  #main .tile { display: flex !important; align-items: start; gap: 16px; padding-right: 52px !important }
+  #main .tile > img { width: 19% !important; height: auto !important; border-radius: 0 }
+  #main .tile-body { padding: 0 !important }
+  #main .tile-body a { color: var(--mn-blue) !important; text-decoration: underline !important }
+  .mmb > footer { border: none !important; padding: 30px 0 20px !important }
+  .mmb > footer :is(a,p,strong,h2) { color: white !important }
+}
+@media screen {
+  #main .picture, #main .picture img { position: static !important; clip-path: none !important; background: white !important }
+  #main .picture::before, #main .eyebrow::before, #main h1::before { content: none !important }
+  #main :is(.program-title,.intro) p { max-width: none !important }
+  #main :is(.program-title,.intro) .primary { margin-top: 0 !important }
+  #main .ask-composer { background: white !important; border: 1px solid #b2b2b2 !important; border-radius: 2px !important; box-shadow: none !important }
+  #main .shell > h1, #main .shell > p { color: #333 !important }
+  #main .shell > p { font-size: 13px !important; line-height: 1.5 !important }
+  #main .eyebrow { margin-bottom: 8px; text-transform: none }
+}
+@media screen and (min-width:768px) {
+  #main :is(.program-hero,.banner .hero) {
+    display: grid !important; grid-template-columns: minmax(0,1fr) 34% !important;
+    gap: 24px !important; align-items: start !important; margin-bottom: 24px !important;
+  }
+  #main :is(.picture,.team-photo,.welcome-media) { margin: 0 !important; width: 100% !important; grid-area: 1/2 !important }
+}
+@media screen and (max-width:1199px) {
+  body.mmb { --mn-width: 940px }
+  .mn-brand { top: 73px }
+}
+@media screen and (max-width:991px) {
+  body.mmb { --mn-width: 740px }
+  .mn-grid { display: block }
+  .mn-side { display: none }
+  .mn-links { justify-content: start }
+  .mn-links a { font-size: 13px !important }
+}
+@media screen and (max-width:767px) {
+  .mn-top { min-height: 215px; padding-top: 44px }
+  .mn-tools { justify-content: start; gap: 10px }
+  .mn-tools .mn-menu { display: inline-flex }
+  .mn-search { position: absolute; top: 6px; right: 0; width: 55% }
+  .mn-top::before { content: ""; position: absolute; inset: 0 -10px auto; height: 44px; background: var(--mn-blue) }
+  .mn-brand { top: 88px; flex-direction: column; align-items: start; gap: 8px; max-width: 100% }
+  .mn-brand img { max-width: 100% }
+  .mn-brand > span { padding: 0; border: 0; font-size: 12px }
+  .mn-brand :is(b,strong) { display: inline; margin-right: 6px; font-size: 14px }
+  .mn-header nav:not(.is-open) { display: none }
+  .mn-links { display: block }
+  #main .tile > img { display: none }
+  #main .ask-panel { display: block }
+}
+@media print {
+  .mn-header,.mn-side { display: none }
+}
+}
