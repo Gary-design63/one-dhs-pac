@@ -192,3 +192,9 @@ it("keeps the full landing image, search and navigation utilities and credit on 
     expect(page).not.toContain("Property of Gary Banks");
   }
 });
+
+it("keeps the homepage hero a still photograph", () => {
+  const hero = render("home").split('<section class="program-hero"')[1].split("</section>")[0];
+  expect(hero).toContain('<img class="team-photo"');
+  expect(hero).not.toMatch(/<video|<iframe|data-open="transcript"/);
+});
