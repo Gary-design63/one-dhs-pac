@@ -1,33 +1,5 @@
-/** Exact paths only. Existing query-driven, administrative, and detail routes stay with the full application. */
-export const paths = {
-  home: "/",
-  work: "/work",
-  communities: "/community-briefs",
-  areas: "/areas",
-  start: "/start",
-  leadership: "/learn/leadership",
-  learn: "/learn",
-  workplace: "/one-dsd/workplace",
-  topics: "/topics",
-  inside: "/one-dsd/amplify/inside-dsd",
-  amplify: "/one-dsd/amplify",
-  library: "/library",
-  practice: "/one-dsd/workplace/practice",
-} as const;
-export type View = keyof typeof paths;
-export const views = Object.keys(paths) as View[];
-export const viewOf = (path: string) =>
-  views.find((key) => paths[key] === path);
-export const navigation: [View, string][] = [
-  ["home", "Home"],
-  ["work", "Your work"],
-  ["areas", "Across DHS"],
-  ["learn", "Learn"],
-  ["leadership", "Leadership"],
-  ["workplace", "Workplace"],
-  ["communities", "Communities"],
-  ["topics", "Topics A–Z"],
-];
+import { paths, type View } from "./navigation.ts";
+export { paths, navigation, views, viewOf, type View } from "./navigation.ts";
 export const recordings = [
   ["Watch the step-by-step demonstrations", "/user-guide#demonstrations-title"],
   ["Audio library and podcasts", "/audio-library"],
