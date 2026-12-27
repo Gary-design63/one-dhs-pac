@@ -7,7 +7,7 @@ ENV NEXT_TELEMETRY_DISABLED=1
 ARG DHS_DSD_ZONE_ORIGIN
 ENV DHS_DSD_ZONE_ORIGIN=$DHS_DSD_ZONE_ORIGIN
 # Which application this build serves: dhs (default) or dsd. See lib/unit.ts.
-ARG PAC_UNIT=dhs
+ARG PAC_UNIT=dsd
 ENV PAC_UNIT=$PAC_UNIT
 # The One DSD site this copy links to. Without it, links fall back to the Railway site (lib/site-origins.ts).
 ARG DSD_FRONT_DOOR_ORIGIN
@@ -23,8 +23,11 @@ ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 HOSTNAME=0.0.0.0
 # Pages made on each request read these when the container runs, so they are carried over from the build.
 ARG DHS_DSD_ZONE_ORIGIN
 ENV DHS_DSD_ZONE_ORIGIN=$DHS_DSD_ZONE_ORIGIN
-ARG PAC_UNIT=dhs
+ARG PAC_UNIT=dsd
 ENV PAC_UNIT=$PAC_UNIT
 COPY --from=build --chown=node:node /app/output/runtime/ ./
+COPY --chown=node:node agency-review/ ./agency-review/
+RUN npm ci --prefix agency-review --omit=dev --no-audit --no-fund
+ENV AGENCY_REVIEW=1
 USER node
-CMD ["node", "live-relay.cjs"]
+CMD ["node", "agency-review/start.mjs"]
