@@ -283,19 +283,31 @@ export function render(view: View, options: Options = {}) {
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
  <title>${view === "home" ? "" : esc(hub.title) + " · "}One DSD People, Access and Culture</title>
  <meta name="description" content="${esc(hub.lead)}"><link rel="canonical" href="${canonical}">
- <link rel="stylesheet" href="/essentials/style.css"><script src="/essentials/app.js" defer></script></head>
- <body${portable ? " data-preview" : ""} data-view="${view}" data-path="${path}">
+ <link rel="stylesheet" href="/essentials/style.css"><link rel="stylesheet" href="/essentials/mmb.css"><script src="/essentials/app.js" defer></script></head>
+ <body class="mmb"${portable ? " data-preview" : ""} data-view="${view}" data-path="${path}">
  <a class="skip" href="#main">Skip to main content</a>
- <header class="mast"><div class="wrap top"><a href="${href("/")}" class="brand" aria-label="One DSD People, Access and Culture home">
+ <header class="mn-header"><div class="mn-top"><a href="${href("/")}" class="mn-brand" aria-label="One DSD People, Access and Culture home">
  <img src="/essentials/logo.webp" srcset="/essentials/logo.webp 1x, /essentials/logo-2x.webp 2x, /essentials/logo-3x.webp 3x" width="340" height="72" alt="Minnesota Department of Human Services">
  <span><b>One DSD</b>People, Access and Culture</span></a>
- <div class="tools"><a class="find media-link" href="${href("/audio-library")}" data-open="recordings" aria-label="Watch and listen" aria-haspopup="dialog">${icon("play")}<span>Watch and listen</span></a>
- <a class="tool ask-link" href="${href("/ask")}">Ask</a>
- <a class="tool" data-open="search" href="${href(paths.library)}" aria-label="Search One DSD" aria-haspopup="dialog">Search</a>
- ${owner ? link("Manage", "/manage") : ""}<button type="button" class="tool" data-open="program-menu" aria-haspopup="dialog" aria-controls="program-menu">Menu</button></div></div>
-  <nav aria-label="Main navigation"><div class="wrap nav">${navigation.map(([key, label]) => `<a href="${href(paths[key])}"${key === view ? ' aria-current="page"' : inWorkplace && key === "workplace" ? ' aria-current="true"' : ""}>${label}</a>`).join("")}</div></nav></header>
+ <div class="mn-tools"><a class="mn-media" href="${href("/audio-library")}" data-open="recordings" aria-label="Watch and listen" aria-haspopup="dialog">${icon("play")}<span>Watch and listen</span></a>
+ <a class="mn-ask" href="${href("/ask")}">Ask</a>
+ <a class="mn-tool" data-open="search" href="${href(paths.library)}" aria-label="Search One DSD" aria-haspopup="dialog">Search</a>
+ ${owner ? link("Manage", "/manage") : ""}<button type="button" class="mn-tool" data-open="program-menu" aria-haspopup="dialog" aria-controls="program-menu">Menu</button></div>
+ <form class="mn-search" role="search" action="${href(paths.library)}"><input name="q" type="search" aria-label="Search the library" placeholder="Search"><button aria-label="Submit search">${icon("search")}</button></form></div>
+  <nav aria-label="Main navigation"><div class="mn-links">${navigation.map(([key, label]) => `<a href="${href(paths[key])}"${key === view ? ' aria-current="page"' : inWorkplace && key === "workplace" ? ' aria-current="true"' : ""}>${label}</a>`).join("")}</div></nav></header>
  ${options.pathways ? `<aside hidden class="wrap return" id="trail" aria-label="Return to learning pathway" data-paths="${esc(JSON.stringify(Object.fromEntries(options.pathways.map((p) => [p.id, p.title]))))}" data-families="${JOB_FAMILIES.map((j) => j.id).join(",")}"><a href="/learn">Return to learning pathway</a></aside>` : ""}
- <main tabindex="-1" id="main">${view === "home" ? `<section class="program-hero" aria-label="People, Access and Culture">
+ <div class="mn-grid">
+ <aside class="mn-side"><nav aria-label="Program resources">
+ <strong>One DSD</strong>
+ ${link("Begin with equity", paths.start)}${link("Culture Navigator", "/culture-navigator")}
+ ${link("Library", paths.library)}${link("Culture Calendar", "/calendar")}
+ ${link("How to use this site", "/user-guide")}${link("Support", "/support")}
+ </nav></aside>
+ <main tabindex="-1" id="main">${view === "home" ? `<section class="program-hero" aria-label="People, Access and Culture"> <div class="program-title"><h1>${esc(hub.title)}</h1>
+ <p class="tagline">A place to learn, plan and act.</p>
+ <p>Learning, guidance and practical tools to support equity in how we work together and serve Minnesotans.</p>
+ <a class="primary" href="${href(target)}">${icon("grid")}${cta}</a></div>
+
  <div class="welcome-media">
  <div class="welcome-bar"><button type="button" data-open="transcript" aria-haspopup="dialog">Transcript</button><span>Welcome!</span></div>
  <div class="welcome-frame">
@@ -305,10 +317,6 @@ export function render(view: View, options: Options = {}) {
  <span class="avatar-label" hidden>This is an avatar</span>
  <button type="button" hidden class="close-video">Close video ×</button>
  </div></div>
- <div class="program-title"><h1>${esc(hub.title)}</h1>
- <p class="tagline">A place to learn, plan and act.</p>
- <p>Learning, guidance and practical tools to support equity in how we work together and serve Minnesotans.</p>
- <a class="primary" href="${href(target)}">${icon("grid")}${cta}</a></div>
  </section>` : `<div class="banner"><div class="wrap hero">
  <div class="intro"><div class="eyebrow">${subnav}</div><h1>${esc(hub.title)}</h1>
  <p>${esc(hub.lead)}</p><a class="primary" href="${view === "inside" ? full + "#inside-idea" : href(target)}"${view === "inside" ? ' data-open="idea" aria-haspopup="dialog"' : ""}>${icon(view === "inside" ? "idea" : view === "library" ? "search" : view === "work" ? "brief" : view === "learn" ? "book" : "grid")}${cta}</a></div>
@@ -320,7 +328,7 @@ export function render(view: View, options: Options = {}) {
  <p class="note">Edit this question or write your own before sending.</p></div>
  <a class="primary" href="${href("/ask?draft=" + encodeURIComponent(questions[view]))}">${icon("ask")}Review in Ask</a>
  </section></div>
- </main>
+ </main></div>
  <footer><div class="wrap"><div class="footer-row"><strong>One DSD <span>People, Access and Culture</span></strong>
  ${link("Support", "/support")}${link("Accessibility", "/accessibility")}<a href="${full}">Full page</a>
  ${feedback ? '<button data-open="feedback-dialog">Page feedback</button>' : ""}
