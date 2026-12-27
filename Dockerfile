@@ -26,5 +26,8 @@ ENV DHS_DSD_ZONE_ORIGIN=$DHS_DSD_ZONE_ORIGIN
 ARG PAC_UNIT=dhs
 ENV PAC_UNIT=$PAC_UNIT
 COPY --from=build --chown=node:node /app/output/runtime/ ./
+COPY --chown=node:node agency-review/ ./agency-review/
+RUN npm ci --prefix agency-review --omit=dev --no-audit --no-fund
+ENV AGENCY_REVIEW=1
 USER node
-CMD ["node", "live-relay.cjs"]
+CMD ["node", "agency-review/start.mjs"]

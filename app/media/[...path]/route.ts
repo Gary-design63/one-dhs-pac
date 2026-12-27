@@ -9,6 +9,14 @@ export async function GET(request: Request, ctx: { params: Promise<{ path: strin
   const { path } = await ctx.params;
   const key = mediaKey(path);
   if (!key) return new NextResponse("Not found", { status: 404 });
+  // Public preview only. Resolve validated media paths without storing bucket credentials.
+  if (process.env.AGENCY_REVIEW === "1") {
+    const url = "https://dsd.peopleaccessculture.com/media/" + key;
+    const type = TEXT_TYPES[key.split(".").pop() ?? ""];
+    if (!type) return NextResponse.redirect(url, 302);
+    const upstream = await fetch(url, { signal: AbortSignal.timeout(15000) });
+    return new NextResponse(upstream.body, { status: upstream.status, headers: { "Content-Type": type } });
+  }
   const googleBucket = process.env.GOOGLE_MEDIA_BUCKET;
   if (googleBucket) {
     try {
