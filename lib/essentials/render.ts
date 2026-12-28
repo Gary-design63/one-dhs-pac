@@ -19,6 +19,7 @@ import { WORKPLACE_PRACTICES } from "../workplace-practice/practices.ts";
 import { AREAS } from "../workforce/areas.ts";
 import { values } from "./values.ts";
 import { JOB_FAMILIES } from "../workforce/matrix.ts";
+import { NARRATED_COURSES, narratedCourse } from "../learning/narrated-courses.ts";
 import { feedbackTarget, FEEDBACK_CATEGORIES } from "../quality/model.ts";
 import topics from "../../data/discovery/topics.json" with { type: "json" };
 
@@ -182,11 +183,23 @@ export function render(view: View, options: Options = {}) {
     "Leave out names, client, case, health and personnel details.";
   const rows = (data: readonly (readonly string[])[]) =>
     data
-      .map(
-        ([title, url, extra]) =>
-          `<li data-key="${esc(extra || "")}">${link(title, url)}</li>`,
-      )
+      .map(([title, url, extra]) => {
+        const course = view === "communities" && extra && url === "/minnesota-communities/" + extra
+          ? narratedCourse(extra) : undefined;
+        const entry = course
+          ? `<div>${link(title, url)}${link("Narrated course · " + course.title, course.href)}</div>`
+          : link(title, url);
+        return `<li data-key="${esc(extra || "")}">${entry}</li>`;
+      })
       .join("");
+  const narrated = view === "learn"
+    ? `<section class="section" id="narrated-courses" aria-labelledby="narrated-title">
+ <h2 id="narrated-title">Narrated courses</h2>
+ <p>Listen or read at your own pace. Choose a chapter to explore a decision you might face in your work.</p>
+ <ul class="rows">${NARRATED_COURSES.map(course =>
+   `<li><div><h3>${link(course.title, course.href)}</h3><p>${esc(course.summary)}</p><p class="note">${course.chapters} chapters · ${esc(course.duration)}</p></div></li>`
+ ).join("")}</ul></section>`
+    : "";
   const catalog = directory
     ? `<section class="section" id="directory">
  <h2>${view === "areas" ? "Administrations, offices and divisions" : view === "topics" ? "Topics A–Z" : "Community briefs"}</h2>
@@ -310,7 +323,7 @@ export function render(view: View, options: Options = {}) {
  <p>${esc(hub.lead)}</p><a class="primary" href="${view === "inside" ? full + "#inside-idea" : href(target)}"${view === "inside" ? ' data-open="idea" aria-haspopup="dialog"' : ""}>${icon(view === "inside" ? "idea" : view === "library" ? "search" : view === "work" ? "brief" : view === "learn" ? "book" : "grid")}${cta}</a></div>
  <div class="picture"><img src="/essentials/${hub.image}.avif" srcset="${bannerSet(hub.image)}" sizes="(max-width: 52rem) 92vw, 60vw" fetchpriority="high" width="888" height="592" alt="${hub.image === "team" ? "Nine colleagues gathered around a table." : ""}"></div>
  </div></div>`}
- <div class="wrap content">${news}${catalog}${fiveValues}${roles}${library}${view === "practice" ? practice() : ""}${cards}${tasks}
+ <div class="wrap content">${news}${catalog}${fiveValues}${roles}${library}${view === "practice" ? practice() : ""}${cards}${narrated}${tasks}
  <section class="ask-panel" aria-labelledby="prompt-title">
  <div><h2 id="prompt-title">Ask about this page</h2><p>“${esc(questions[view])}”</p>
  <p class="note">Edit this question or write your own before sending.</p></div>

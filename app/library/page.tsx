@@ -12,6 +12,13 @@ import { staffVisible } from "@/lib/kb/staff-visibility";
 import { kindLabel, tierLabel } from "@/lib/labels";
 import { Unavailable } from "@/components/unavailable";
 import { LeadershipSearchResults } from "@/components/leadership-search-results";
+import { narratedCourse } from "@/lib/learning/narrated-courses";
+
+function BriefCompanion({ slug }: { slug: string }) {
+  if (!slug.startsWith("community-")) return null;
+  const course = narratedCourse(slug.slice("community-".length));
+  return course ? <p><a href={course.href} aria-label={`Open narrated course · ${course.title}`}>Open narrated course{course.briefId === "american" ? ` · ${course.title}` : ""}</a></p> : null;
+}
 
 type LibraryQuery = { q?: string | string[]; collection?: string | string[]; page?: string | string[]; scope?: string | string[] };
 const single = (value: string | string[] | undefined) => typeof value === "string" ? value : "";
@@ -90,6 +97,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
         <Link href={`/r/${hit.slug}`}><strong>{hit.parentTitle ? `${hit.parentTitle} › ` : ""}{hit.title}</strong></Link>
         <div><span className="pill">{kindLabel(hit.kind)}</span>{hit.tier ? <span className={`pill ${hit.tier}`}>{tierLabel(hit.tier)}</span> : null}</div>
         <p>{hit.content.slice(0, 280)}…</p>
+        <BriefCompanion slug={hit.slug} />
       </li>)}</ul>
     </> : selected ? <section id="collection-results" className="library-results" aria-labelledby="collection-results-title">
       <h2 id="collection-results-title">Resources in this collection</h2>
@@ -99,6 +107,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
         <Link href={`/r/${item.slug}`}><strong>{item.title}</strong></Link>
         <div><span className="pill">{kindLabel(item.kind)}</span>{item.tier ? <span className={`pill ${item.tier}`}>{tierLabel(item.tier)}</span> : null}</div>
         <p>{item.summary.slice(0, 240)}</p>
+        <BriefCompanion slug={item.slug} />
       </li>)}</ul>
       {pagination}
     </section> : <>

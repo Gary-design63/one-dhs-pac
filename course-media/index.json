@@ -1,0 +1,2396 @@
+[
+  {
+    "key": "african-american/0cfa4883eb0e6b51ee7d.mp3",
+    "parts": 4,
+    "files": [
+      {
+        "path": "african-american/media/0cfa4883eb0e6b51ee7d.mp3",
+        "bytes": 50054289,
+        "sha256": "0cfa4883eb0e6b51ee7d0d54001530b91dbcf153adbabbb718df6dc8f4ce5af1"
+      }
+    ]
+  },
+  {
+    "key": "african-american/59f11c54a64f1520944a.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "african-american/media/59f11c54a64f1520944a.mp3",
+        "bytes": 29197836,
+        "sha256": "59f11c54a64f1520944a281f27793a6a42279b7ee5a3d6c03734d760bc5a4550"
+      }
+    ]
+  },
+  {
+    "key": "african-american/visuals",
+    "parts": 1,
+    "files": [
+      {
+        "path": "african-american/media/0103bf8a14c6d2d7028b.webp",
+        "bytes": 62824,
+        "sha256": "0103bf8a14c6d2d7028bec4d8c1a544b0791fcd1f8f076be729ea6f1b95063d4"
+      },
+      {
+        "path": "african-american/media/010b7549c2170511fbe5.webp",
+        "bytes": 47130,
+        "sha256": "010b7549c2170511fbe512eb96e33eabb063476990058c366d3e117f21d9e240"
+      },
+      {
+        "path": "african-american/media/018d661cd6cf08d04b0e.webp",
+        "bytes": 137884,
+        "sha256": "018d661cd6cf08d04b0e048ee16d9ec85906c46357b6c6898237a4828435f0fa"
+      },
+      {
+        "path": "african-american/media/027d54b210c9530557de.webp",
+        "bytes": 196462,
+        "sha256": "027d54b210c9530557de59c5f6bc9d8f9bdcbb7f785abc0d1891b73d88dd4836"
+      },
+      {
+        "path": "african-american/media/03f03fd6b4b67cf7cb4f.svg",
+        "bytes": 11260,
+        "sha256": "03f03fd6b4b67cf7cb4fbbef62e1fd7a885cf662f69210e1d437ad2cc05f40d6"
+      },
+      {
+        "path": "african-american/media/04026dcf62e7c86f9015.webp",
+        "bytes": 118744,
+        "sha256": "04026dcf62e7c86f901508a8ddd7cd59c705bab83a45adbe0cd332ad0bbaad1a"
+      },
+      {
+        "path": "african-american/media/04d70b41e7acadbe6fa0.jpg",
+        "bytes": 276098,
+        "sha256": "04d70b41e7acadbe6fa05dabdfb5dc45b89040e96c2bd855687bb33434c127f3"
+      },
+      {
+        "path": "african-american/media/0782c4bf5fb6cead91fb.svg",
+        "bytes": 10267,
+        "sha256": "0782c4bf5fb6cead91fb0361f0e2ef66aee2c0cb6f1d640858852e224cd3da80"
+      },
+      {
+        "path": "african-american/media/0a1cc322e8dcd8179e9c.svg",
+        "bytes": 30418,
+        "sha256": "0a1cc322e8dcd8179e9c93a8db709c4d8904daf50d808c802125f35856b70b01"
+      },
+      {
+        "path": "african-american/media/0c5b9ddfe564bcf22490.svg",
+        "bytes": 8486,
+        "sha256": "0c5b9ddfe564bcf2249014a6583d8e8c2a63ca4ead04fb70c2968082e87237bd"
+      },
+      {
+        "path": "african-american/media/0d824d2cdbdfd3ed732d.webp",
+        "bytes": 152038,
+        "sha256": "0d824d2cdbdfd3ed732dcf092feec1603c3ed2e11ee9ce321ee70d924541073e"
+      },
+      {
+        "path": "african-american/media/15680746968b927b87d5.webp",
+        "bytes": 467256,
+        "sha256": "15680746968b927b87d57117a0bbdfc66f5638bdabe2a363a9b1d2436e1aa940"
+      },
+      {
+        "path": "african-american/media/1570a204f06a3ec9d713.jpg",
+        "bytes": 300244,
+        "sha256": "1570a204f06a3ec9d713865a5a4e3541fa8edc474929e8d17af31ec245a38e43"
+      },
+      {
+        "path": "african-american/media/174e49a8bc77f6c2160d.webp",
+        "bytes": 123942,
+        "sha256": "174e49a8bc77f6c2160dbc1762e41fc31e4b1dcf4ca6279d2213ea182a7ca138"
+      },
+      {
+        "path": "african-american/media/18785c0cd2caec2eac94.webp",
+        "bytes": 31516,
+        "sha256": "18785c0cd2caec2eac946db64141f83b4fa87424fdfc50de5b3d60ee0d32b1b0"
+      },
+      {
+        "path": "african-american/media/1d83e02c940a0f020ee7.svg",
+        "bytes": 16988,
+        "sha256": "1d83e02c940a0f020ee7e79b818da5bae238ead292a3fc350e5e3884fc88d43f"
+      },
+      {
+        "path": "african-american/media/1da0fc94625217645ed6.webp",
+        "bytes": 112278,
+        "sha256": "1da0fc94625217645ed6fe122515c54f6f726a3b12fc4d258268266696a892cf"
+      },
+      {
+        "path": "african-american/media/24fd87beef7835e40488.webp",
+        "bytes": 57892,
+        "sha256": "24fd87beef7835e404886e24f710a7a719964ac1e80410fdea82c4b4b3a1e843"
+      },
+      {
+        "path": "african-american/media/2639cb54430aacafd892.svg",
+        "bytes": 6586,
+        "sha256": "2639cb54430aacafd89280de5ea26c828003f64fdb1c7d53678969c6668b85c0"
+      },
+      {
+        "path": "african-american/media/265ba865342c3679f845.svg",
+        "bytes": 10669,
+        "sha256": "265ba865342c3679f845318cee4506f28974183e853240441a7a20bb30c2191f"
+      },
+      {
+        "path": "african-american/media/2d60cd51c0ed2ccd68fa.webp",
+        "bytes": 65288,
+        "sha256": "2d60cd51c0ed2ccd68fa75f17da2098572126065a623b453c5d48d8a702f9d37"
+      },
+      {
+        "path": "african-american/media/30126c200afad3fad23b.webp",
+        "bytes": 91280,
+        "sha256": "30126c200afad3fad23b590cd61bf9f55dc189130a1e66eac75129e080efa6b5"
+      },
+      {
+        "path": "african-american/media/32ea9fb24eb62144bcbe.webp",
+        "bytes": 65268,
+        "sha256": "32ea9fb24eb62144bcbec1dc38d6e51b91675b481f1cf5ca7960709d868247a7"
+      },
+      {
+        "path": "african-american/media/35126a031e95acd66bd7.webp",
+        "bytes": 238676,
+        "sha256": "35126a031e95acd66bd70f760d52edb61816f772319a2415e1abe885b70f5ae6"
+      },
+      {
+        "path": "african-american/media/355e52fc480ec4b80786.webp",
+        "bytes": 49120,
+        "sha256": "355e52fc480ec4b8078624f454bdacaa0ecfb885859d9c22494e4845d12d496a"
+      },
+      {
+        "path": "african-american/media/3960f23246268764cb22.svg",
+        "bytes": 12565,
+        "sha256": "3960f23246268764cb228e7b4ea49330530660fe9fcdf9d62e3356a4f36d55c4"
+      },
+      {
+        "path": "african-american/media/3a9ec93cfab6bf4f6fc7.svg",
+        "bytes": 39745,
+        "sha256": "3a9ec93cfab6bf4f6fc77aab104d61b2715a42cfbd7301799115d1eeec2fd6d8"
+      },
+      {
+        "path": "african-american/media/494fd94dbda96f46964e.webp",
+        "bytes": 56644,
+        "sha256": "494fd94dbda96f46964eab59ba34097e325cab6c38f163bfb78276f4733e903f"
+      },
+      {
+        "path": "african-american/media/4abc7cc86edd1c8efd78.webp",
+        "bytes": 56114,
+        "sha256": "4abc7cc86edd1c8efd781ea365667c2788e6c62eb57badc8ea83e23a70745499"
+      },
+      {
+        "path": "african-american/media/4b5076369a7ac0f41351.svg",
+        "bytes": 8790,
+        "sha256": "4b5076369a7ac0f4135126339a2125c1bb1bfb1a1f00a51cffbce7b6d4cb35e6"
+      },
+      {
+        "path": "african-american/media/4d56a80351666b8e85af.jpg",
+        "bytes": 278120,
+        "sha256": "4d56a80351666b8e85afecf98f4e9d5a6c12e243e555422149bcf5b6b54d3089"
+      },
+      {
+        "path": "african-american/media/4d647a39f757c35adeac.webp",
+        "bytes": 56558,
+        "sha256": "4d647a39f757c35adeacfcc999e1f034fa0cac7a9023399a79409bae8b672e1b"
+      },
+      {
+        "path": "african-american/media/4fb5af3f68d1ba57e93c.webp",
+        "bytes": 138350,
+        "sha256": "4fb5af3f68d1ba57e93c33d3cebe640fa2eb7f3468079d0da05418196589ec92"
+      },
+      {
+        "path": "african-american/media/525ea06a37df1d7444f3.jpg",
+        "bytes": 112963,
+        "sha256": "525ea06a37df1d7444f3df0bd22c103a6cacff3d64c7dd768cfcd5632c6662aa"
+      },
+      {
+        "path": "african-american/media/52baa0ea5496a3cec7f7.jpg",
+        "bytes": 109590,
+        "sha256": "52baa0ea5496a3cec7f7ad53f0650f869956c965c24572263c59cb7221f829e8"
+      },
+      {
+        "path": "african-american/media/5474a0a4b2a42f761b99.svg",
+        "bytes": 6915,
+        "sha256": "5474a0a4b2a42f761b9901440bcad12940201b1f47124f5bc3283443bedf2a2c"
+      },
+      {
+        "path": "african-american/media/58545019bc7a3b884b18.webp",
+        "bytes": 405238,
+        "sha256": "58545019bc7a3b884b1853c2db5c46f723933be832298bba13103efc22c687d6"
+      },
+      {
+        "path": "african-american/media/64f8f59088d6363d522b.webp",
+        "bytes": 64078,
+        "sha256": "64f8f59088d6363d522b639f6d8f1e2eeef281da893f1fe65d27aee6f8bc2238"
+      },
+      {
+        "path": "african-american/media/65574226627dcb7c2e7e.svg",
+        "bytes": 20052,
+        "sha256": "65574226627dcb7c2e7e505ecce3609a0d6c2ebbcd262e89d62a4251d963fa93"
+      },
+      {
+        "path": "african-american/media/688839cb5ea59ab2daad.svg",
+        "bytes": 22501,
+        "sha256": "688839cb5ea59ab2daad04972b3710dbc4ac53b97ff311b145d3d83060f55c65"
+      },
+      {
+        "path": "african-american/media/69ab63bea294153918d8.svg",
+        "bytes": 14139,
+        "sha256": "69ab63bea294153918d8b04a5ee7ed32ea8958550ec336f0def91d48ba90e251"
+      },
+      {
+        "path": "african-american/media/6a9fdc1ec791d99a72c4.svg",
+        "bytes": 14605,
+        "sha256": "6a9fdc1ec791d99a72c45b0fa34f7c76704c561d32f1d9d108e67e9ebe465a5a"
+      },
+      {
+        "path": "african-american/media/6ba7adab52a50be9eb10.svg",
+        "bytes": 10456,
+        "sha256": "6ba7adab52a50be9eb1013ad6d90fd016e944cf34e4509c1a2112ef0bb9a8852"
+      },
+      {
+        "path": "african-american/media/6bb1e6feee21c2fcc3a3.webp",
+        "bytes": 113212,
+        "sha256": "6bb1e6feee21c2fcc3a38d1b501c7b12c919bfb82eb480c1f4101a64deaf20c5"
+      },
+      {
+        "path": "african-american/media/70a521771a4731e5f518.webp",
+        "bytes": 90520,
+        "sha256": "70a521771a4731e5f5186d7c542cdfd91423ef825443c83b2f990ec1e3bf3191"
+      },
+      {
+        "path": "african-american/media/710e6dbc8fc8849d771c.svg",
+        "bytes": 10496,
+        "sha256": "710e6dbc8fc8849d771c7c1854b6bd94fcec95cc8f45d48487c187905b9bbba1"
+      },
+      {
+        "path": "african-american/media/715f653dca5dfd9422b8.webp",
+        "bytes": 24592,
+        "sha256": "715f653dca5dfd9422b8ffe5988bd50e31ac9692da03adefdffe81799322b5c3"
+      },
+      {
+        "path": "african-american/media/71df0aa84cd0e1d87b65.svg",
+        "bytes": 12700,
+        "sha256": "71df0aa84cd0e1d87b656a2ac97a93853dd2f319ce80bbaa92c3a01a8e65ff06"
+      },
+      {
+        "path": "african-american/media/7736029c7706b0781e70.svg",
+        "bytes": 16902,
+        "sha256": "7736029c7706b0781e70c8e84512ebe75efef7903aefc550806dffb37f829e63"
+      },
+      {
+        "path": "african-american/media/77504b8e34a02b909a8d.webp",
+        "bytes": 127238,
+        "sha256": "77504b8e34a02b909a8d5335be3ff42d46c0d699ea0e16d2971fb4bd66c2b89d"
+      },
+      {
+        "path": "african-american/media/7ec4880b469161cb6d22.jpg",
+        "bytes": 1296664,
+        "sha256": "7ec4880b469161cb6d22c5a4a443907a8077d0ab9e380c81c28a26cd10014817"
+      },
+      {
+        "path": "african-american/media/82d1b601e7e073de9437.webp",
+        "bytes": 226196,
+        "sha256": "82d1b601e7e073de94377048daf81375f84d9b238218c9c3616b9bdef49ee1c4"
+      },
+      {
+        "path": "african-american/media/8503d88bd3970a0c4ec7.svg",
+        "bytes": 7657,
+        "sha256": "8503d88bd3970a0c4ec7e93a157d3f087d51ece621c16d5e74b56e63b0866f0b"
+      },
+      {
+        "path": "african-american/media/880f0a650ea22dc2f5c7.svg",
+        "bytes": 12300,
+        "sha256": "880f0a650ea22dc2f5c70ab020f4312624e37781e4d91942e1191439c9aac666"
+      },
+      {
+        "path": "african-american/media/884bbcbde5c7570b3313.svg",
+        "bytes": 12265,
+        "sha256": "884bbcbde5c7570b3313e03c15a1fde6eaeba9292fcd642a635a1594ac95cc37"
+      },
+      {
+        "path": "african-american/media/88bce11fb2dfd2140af0.svg",
+        "bytes": 11071,
+        "sha256": "88bce11fb2dfd2140af0002faaa74e29cb89feeba701fce03d2585f8a6a40864"
+      },
+      {
+        "path": "african-american/media/8bf12ec291f15edb95ee.svg",
+        "bytes": 8904,
+        "sha256": "8bf12ec291f15edb95eed1b3bdaed500d04d09e6342c22af7f47d7fcef72f253"
+      },
+      {
+        "path": "african-american/media/8f75eda84b11046f4429.webp",
+        "bytes": 73498,
+        "sha256": "8f75eda84b11046f442958dfd421901f106807e83997d75c14738db6465769ed"
+      },
+      {
+        "path": "african-american/media/901234f0acf49b42a5b9.svg",
+        "bytes": 12630,
+        "sha256": "901234f0acf49b42a5b9b912beef91b89a22346b4c032e45707e9f065b3f6d9d"
+      },
+      {
+        "path": "african-american/media/970001757eae50424dc8.png",
+        "bytes": 2544740,
+        "sha256": "970001757eae50424dc8ad1a198e71c97eeb6e9fd90551c859e1da5e92b1a891"
+      },
+      {
+        "path": "african-american/media/9718a48b958c54bb35e5.svg",
+        "bytes": 10138,
+        "sha256": "9718a48b958c54bb35e5f93b5670ec906dc0d52abec31db833973b7d6ae6ef7b"
+      },
+      {
+        "path": "african-american/media/98acce657521a1b88756.svg",
+        "bytes": 12441,
+        "sha256": "98acce657521a1b88756132dd88752e01e66e0b780917de32f43a52bc544e245"
+      },
+      {
+        "path": "african-american/media/98b1f5e625a3de359281.webp",
+        "bytes": 168820,
+        "sha256": "98b1f5e625a3de359281a7b2282b3cd6aeec09e7f9c271dab6824d2c6799c266"
+      },
+      {
+        "path": "african-american/media/99c184cec4e2b0ceb72c.webp",
+        "bytes": 176756,
+        "sha256": "99c184cec4e2b0ceb72c9b100a2f2f25c88ee06e4cb6ce4d5a6164d4190ca13b"
+      },
+      {
+        "path": "african-american/media/9a12b0b7c876bda813be.webp",
+        "bytes": 160560,
+        "sha256": "9a12b0b7c876bda813bec81f3abad0d262bfd2bd7729f0d128a652413d81c91f"
+      },
+      {
+        "path": "african-american/media/9a9941ee7665e0aa5d72.svg",
+        "bytes": 11479,
+        "sha256": "9a9941ee7665e0aa5d7214cef1b567ac211646c94bd7dba303a66a970707cff9"
+      },
+      {
+        "path": "african-american/media/9af434b122b5a289624b.webp",
+        "bytes": 257410,
+        "sha256": "9af434b122b5a289624bc2750f3915461320ec62a5cbbd88555af0c8419dddc8"
+      },
+      {
+        "path": "african-american/media/9b09e47064a4c4c34258.svg",
+        "bytes": 13242,
+        "sha256": "9b09e47064a4c4c342585f1eff2f5f083a70ce61eb028fda6b543e50ae57ceab"
+      },
+      {
+        "path": "african-american/media/9bcb978031e5db8aeecc.svg",
+        "bytes": 22507,
+        "sha256": "9bcb978031e5db8aeecc41c0eba0ca9930d06f4edc5f8361f7613feb7cae730d"
+      },
+      {
+        "path": "african-american/media/9f2b24709bdcb6b5aa04.svg",
+        "bytes": 19139,
+        "sha256": "9f2b24709bdcb6b5aa04f4c1a1b1a890d0cff2d9ebf2e21ae3d2a9bb94f08077"
+      },
+      {
+        "path": "african-american/media/a1d49dd6a424eb551eac.webp",
+        "bytes": 83700,
+        "sha256": "a1d49dd6a424eb551eac0a5d17bc722af850d06a057bdc5de537250c6c7f54e4"
+      },
+      {
+        "path": "african-american/media/a29834f3833df199a9ef.jpg",
+        "bytes": 100577,
+        "sha256": "a29834f3833df199a9efb38d5b4b5c337b634ef22fd2b96099fa9fbba3daf418"
+      },
+      {
+        "path": "african-american/media/a3c8c295ba6ed7cae105.svg",
+        "bytes": 8779,
+        "sha256": "a3c8c295ba6ed7cae105ec2fb6899daea71b128bcfe2c1bebf75b3ef15b94f65"
+      },
+      {
+        "path": "african-american/media/a78ef14c3f05424ba7a7.webp",
+        "bytes": 180910,
+        "sha256": "a78ef14c3f05424ba7a7f6295581d13ef345f2fa7575b399c1dc87538ed5b6fd"
+      },
+      {
+        "path": "african-american/media/a8ee285feea7a5069a3f.webp",
+        "bytes": 131878,
+        "sha256": "a8ee285feea7a5069a3f29ffd71ac062ea3a9844f61e742f6208af0e7f9d4ff7"
+      },
+      {
+        "path": "african-american/media/a8f84bbec0003016e7b7.svg",
+        "bytes": 9573,
+        "sha256": "a8f84bbec0003016e7b7874e4ad29217ba1456fe8126dc6ae91ecac003c0678c"
+      },
+      {
+        "path": "african-american/media/aad95ef9a05d354b8a94.webp",
+        "bytes": 273818,
+        "sha256": "aad95ef9a05d354b8a9401588fbe9c8322c4730a01d76ddc273fd6101075912e"
+      },
+      {
+        "path": "african-american/media/ab6855bdc6ec4750ff93.svg",
+        "bytes": 27745,
+        "sha256": "ab6855bdc6ec4750ff9316ed3a1b2c73d1b067d386eddb7805d272b0597d0994"
+      },
+      {
+        "path": "african-american/media/aeaa8c569f45363fe882.webp",
+        "bytes": 59310,
+        "sha256": "aeaa8c569f45363fe8820f5bd1f4f940b3f1ebbed87aee721728edd479bbebf7"
+      },
+      {
+        "path": "african-american/media/af3bbc1d637171842ea0.webp",
+        "bytes": 209036,
+        "sha256": "af3bbc1d637171842ea0c8290df745ba756fd0b39eccc391b5def9e35a97680d"
+      },
+      {
+        "path": "african-american/media/b032cbaefd06e164b4b4.svg",
+        "bytes": 27006,
+        "sha256": "b032cbaefd06e164b4b4eddced613fac7d47ab7463525425fa73b9eb3796aedf"
+      },
+      {
+        "path": "african-american/media/b6251b6b27c70e761775.svg",
+        "bytes": 7705,
+        "sha256": "b6251b6b27c70e761775e2c2d90e22a3f5a8c3296fbe23110f4994316bbe9bd4"
+      },
+      {
+        "path": "african-american/media/ba0593909d760143cc98.webp",
+        "bytes": 40204,
+        "sha256": "ba0593909d760143cc98dc3ddb85a009a270aff75f6cdb4e0be295d4bda761ee"
+      },
+      {
+        "path": "african-american/media/bad19f39d76beb5257a4.webp",
+        "bytes": 92178,
+        "sha256": "bad19f39d76beb5257a44415572fd59114699a71db3608dee19962cb86b8eb3f"
+      },
+      {
+        "path": "african-american/media/bb747c1fd1e099935242.svg",
+        "bytes": 13559,
+        "sha256": "bb747c1fd1e0999352421c6ef030039f37dca2297c91a2ea53ed351b69cd705d"
+      },
+      {
+        "path": "african-american/media/bc84bc02ccec7f63211e.svg",
+        "bytes": 18358,
+        "sha256": "bc84bc02ccec7f63211ee0892519cdd5775ffaebe6ffcf015b786ca732579ee9"
+      },
+      {
+        "path": "african-american/media/c100e6fb7a80669aabf0.webp",
+        "bytes": 283856,
+        "sha256": "c100e6fb7a80669aabf0b8ec7af0416a30e6468bd2f0106753b466b3c37dd808"
+      },
+      {
+        "path": "african-american/media/c3db8d699f7f03908f37.webp",
+        "bytes": 229206,
+        "sha256": "c3db8d699f7f03908f373fab3e0bd094d807406622e90754bf61fa8bc668b4da"
+      },
+      {
+        "path": "african-american/media/c426eef5322501e174dc.webp",
+        "bytes": 194846,
+        "sha256": "c426eef5322501e174dcc10c5ca8dc5071dfaa36239fc174129f1a33be2c3391"
+      },
+      {
+        "path": "african-american/media/c709ad8b499b64907bfc.svg",
+        "bytes": 15963,
+        "sha256": "c709ad8b499b64907bfc9e437aadf999990b17996c8e659189316eed6b8832e7"
+      },
+      {
+        "path": "african-american/media/c81dafee93da907ca70f.webp",
+        "bytes": 38672,
+        "sha256": "c81dafee93da907ca70f74a38ce721773bb8ba5e3f33373dba3620374750d5de"
+      },
+      {
+        "path": "african-american/media/c83c5414fd47eb3d43d0.svg",
+        "bytes": 10232,
+        "sha256": "c83c5414fd47eb3d43d0f5dad85a71be690e650643a2edb2b971ede3c1ad285d"
+      },
+      {
+        "path": "african-american/media/cac7f4b05f5a36811020.jpg",
+        "bytes": 41196,
+        "sha256": "cac7f4b05f5a36811020310339e42250e8d3b20e09abed3bffbb7f13cd366a49"
+      },
+      {
+        "path": "african-american/media/d46c045519b10e0be972.svg",
+        "bytes": 7673,
+        "sha256": "d46c045519b10e0be972fd05a46d2f9c8259f7837b88587d401d14994310a8d1"
+      },
+      {
+        "path": "african-american/media/d4de4d321815b22bb2ad.jpg",
+        "bytes": 32575,
+        "sha256": "d4de4d321815b22bb2ad72ac3955f8423fa7a291ed330a275963dc19d9afe4fd"
+      },
+      {
+        "path": "african-american/media/d8702b180bfd5104846b.svg",
+        "bytes": 17623,
+        "sha256": "d8702b180bfd5104846b3cfc1002ffbb7224b6bcf3286ab17cbbd5988006ab58"
+      },
+      {
+        "path": "african-american/media/dad1240389bb9254d2dd.webp",
+        "bytes": 93356,
+        "sha256": "dad1240389bb9254d2dd490d3d369ebf33abf90eb108d42547bbf5bb506240ae"
+      },
+      {
+        "path": "african-american/media/db3048d068be65f18ee3.svg",
+        "bytes": 7323,
+        "sha256": "db3048d068be65f18ee39f058a5ab603fca70d21456681bca2de8028d4af04bb"
+      },
+      {
+        "path": "african-american/media/db42c0d8eb3d4886ebec.svg",
+        "bytes": 16894,
+        "sha256": "db42c0d8eb3d4886ebec5be4389305a714068c3bec89b4c0e7d431858c6ec710"
+      },
+      {
+        "path": "african-american/media/dd99db5aefb1e2ec44fb.webp",
+        "bytes": 6214,
+        "sha256": "dd99db5aefb1e2ec44fbba8972ee75e76ebbafe4ebac974a53c6c2ef35bfa7d1"
+      },
+      {
+        "path": "african-american/media/e125d988209bb10850df.webp",
+        "bytes": 155066,
+        "sha256": "e125d988209bb10850df094b6e2b2b68c3c95547075ae4fab7fc5a99bcb18d19"
+      },
+      {
+        "path": "african-american/media/e18690c01c02caa4a062.webp",
+        "bytes": 221154,
+        "sha256": "e18690c01c02caa4a0626a9a4cb78384ebb71f7c4a8d2f99e81c629943655f28"
+      },
+      {
+        "path": "african-american/media/e93239527567a6ec5a55.svg",
+        "bytes": 7611,
+        "sha256": "e93239527567a6ec5a55ebb3a1b4de1f5b73aee5e898a4780c6cfbea8d9d8479"
+      },
+      {
+        "path": "african-american/media/ec0cb035700a43eaf670.webp",
+        "bytes": 45968,
+        "sha256": "ec0cb035700a43eaf6701e32f416f05b2eb0c3c79a1288fc444a5968fa61f4ad"
+      },
+      {
+        "path": "african-american/media/ee026704feefb60cfc98.svg",
+        "bytes": 8172,
+        "sha256": "ee026704feefb60cfc9852137ce67a58c460dc9b4acf705fa4494d6fd1fae58b"
+      },
+      {
+        "path": "african-american/media/ee9e697ebbe1d16246e8.svg",
+        "bytes": 12089,
+        "sha256": "ee9e697ebbe1d16246e83a69fb4099022b573779b12c1a2b26d4e94b466c105d"
+      },
+      {
+        "path": "african-american/media/f25916ecd9e445a13139.webp",
+        "bytes": 96032,
+        "sha256": "f25916ecd9e445a131392b836b62b029aa4cffb06d3c39ccc22bfb584808ccd3"
+      },
+      {
+        "path": "african-american/media/f282e274e1935b3a9513.jpg",
+        "bytes": 320926,
+        "sha256": "f282e274e1935b3a951317f380468076adf4ba6d32fb3a75288841cab3e54da0"
+      },
+      {
+        "path": "african-american/media/f2d68a0f06dda2647fc1.svg",
+        "bytes": 11960,
+        "sha256": "f2d68a0f06dda2647fc132636a30e8a917a7011ddb67a078fdbe4dcce26f80c3"
+      },
+      {
+        "path": "african-american/media/f6e75b5595cba7ec2d80.webp",
+        "bytes": 185664,
+        "sha256": "f6e75b5595cba7ec2d807045e89d375f7c2258c61d12e41302e6bda0e670f134"
+      },
+      {
+        "path": "african-american/media/f97dd1c68d6cd2189cea.jpg",
+        "bytes": 130166,
+        "sha256": "f97dd1c68d6cd2189cea79654a07fdd1f32bc7db170dab83771d6b7087c35989"
+      },
+      {
+        "path": "african-american/media/ffd831d0e4a077ee52a1.webp",
+        "bytes": 364658,
+        "sha256": "ffd831d0e4a077ee52a1e670a3a537174ed7d6002986786efe7191ebe0da8a89"
+      }
+    ]
+  },
+  {
+    "key": "hmong/92f53735b6ee16de732d.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "hmong/media/92f53735b6ee16de732d.mp3",
+        "bytes": 26592402,
+        "sha256": "92f53735b6ee16de732d821a3c82cd732442ea4b58d29f2c75d4d1b3987f24bc"
+      }
+    ]
+  },
+  {
+    "key": "hmong/94026e28164fc30d63bb.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "hmong/media/94026e28164fc30d63bb.mp3",
+        "bytes": 17727831,
+        "sha256": "94026e28164fc30d63bb4be511d993e0c03cbfd116049203caa7bbe6960416ff"
+      }
+    ]
+  },
+  {
+    "key": "hmong/visuals",
+    "parts": 1,
+    "files": [
+      {
+        "path": "hmong/media/004fec73deb991e960df.svg",
+        "bytes": 16145,
+        "sha256": "004fec73deb991e960dfcf3fa511062fb71f494cd4e13579d9545af95d5ae9d6"
+      },
+      {
+        "path": "hmong/media/010ce6eb7c8222793f58.svg",
+        "bytes": 9758,
+        "sha256": "010ce6eb7c8222793f5869413a434f32b41ed1d3749348f579565634b63afb16"
+      },
+      {
+        "path": "hmong/media/06b9bd27475d088aefd7.svg",
+        "bytes": 17461,
+        "sha256": "06b9bd27475d088aefd762c01317533ba2d26295776cf845312796989968d7d0"
+      },
+      {
+        "path": "hmong/media/0efaa4fc5ba9e0116c39.svg",
+        "bytes": 11013,
+        "sha256": "0efaa4fc5ba9e0116c39e5a1807d61444440ecb57041cfeea31c079287c1c298"
+      },
+      {
+        "path": "hmong/media/13220a760acfd759da88.svg",
+        "bytes": 18436,
+        "sha256": "13220a760acfd759da88447da3944d68ccd06491a686328ebc6938fd92a1199f"
+      },
+      {
+        "path": "hmong/media/1586e7760b036bdc6908.webp",
+        "bytes": 52264,
+        "sha256": "1586e7760b036bdc6908cdaeb189a0babeb9caf5de566a425b6274e190a1c989"
+      },
+      {
+        "path": "hmong/media/1d147d513661d13f9faa.svg",
+        "bytes": 12073,
+        "sha256": "1d147d513661d13f9faa531c72f447c60cc872dad6df10a7417ed6c092d0951d"
+      },
+      {
+        "path": "hmong/media/1f641ef0ca61946d3741.svg",
+        "bytes": 21417,
+        "sha256": "1f641ef0ca61946d3741d6b96f4bee81ecfc588d4af0a1915023b88e3b147e69"
+      },
+      {
+        "path": "hmong/media/20344eb8ae2c95e03999.svg",
+        "bytes": 94209,
+        "sha256": "20344eb8ae2c95e03999a303f882c76fb8dc68ef49ef112ad90670d408eb073b"
+      },
+      {
+        "path": "hmong/media/24402acc4e10acfeac69.svg",
+        "bytes": 54537,
+        "sha256": "24402acc4e10acfeac69cd4578c95286ae5419c9d0626a3de0987ff6c1936629"
+      },
+      {
+        "path": "hmong/media/29b0637d15e0e777203a.svg",
+        "bytes": 19830,
+        "sha256": "29b0637d15e0e777203ab31d3dfcabd09518f1873602bb51bbd7507db9b1ff7c"
+      },
+      {
+        "path": "hmong/media/2a958a72d168b5c252fa.svg",
+        "bytes": 17173,
+        "sha256": "2a958a72d168b5c252fafc701c2bdbf21d0327cb5ca2378fb9a5f4326bd8c0cc"
+      },
+      {
+        "path": "hmong/media/2e3935236e5ab8c90f51.webp",
+        "bytes": 64402,
+        "sha256": "2e3935236e5ab8c90f51b9796a9ed48c76f7480172d87761a2dc374964e1644c"
+      },
+      {
+        "path": "hmong/media/2f01e9a9da7a96cddbbf.webp",
+        "bytes": 48406,
+        "sha256": "2f01e9a9da7a96cddbbf918c836ea5adf3d7e23816b207db7ba157cd64ed6eeb"
+      },
+      {
+        "path": "hmong/media/31edb6d62867ac4abce9.svg",
+        "bytes": 17595,
+        "sha256": "31edb6d62867ac4abce95a22838cf4d63d3aac9ad08e30b39e8578b55169faac"
+      },
+      {
+        "path": "hmong/media/372aebe8b8e38078f986.svg",
+        "bytes": 54651,
+        "sha256": "372aebe8b8e38078f98692c9458e2f1ca86b0e7c48df29aa82663b00da217e62"
+      },
+      {
+        "path": "hmong/media/39b3c7501d27329dec37.svg",
+        "bytes": 12651,
+        "sha256": "39b3c7501d27329dec37c333879bdae842143c03c0c03fda1d25941d1f040595"
+      },
+      {
+        "path": "hmong/media/39b82e23dc4a5b03b1f0.svg",
+        "bytes": 16435,
+        "sha256": "39b82e23dc4a5b03b1f0e695dfc14e0d49e1361467465e4590b23648aeef28eb"
+      },
+      {
+        "path": "hmong/media/3a015241773e99d13ad9.svg",
+        "bytes": 12125,
+        "sha256": "3a015241773e99d13ad9e72aa404de60cc447a6a414c8a0dfe8f7078aa4e47c3"
+      },
+      {
+        "path": "hmong/media/3bc7b18e5f1ea5618b28.svg",
+        "bytes": 47843,
+        "sha256": "3bc7b18e5f1ea5618b28c0fa5cd8017030c82823f8ef5243ca5ef85c48fa1b7f"
+      },
+      {
+        "path": "hmong/media/3e42304d238c867565a3.png",
+        "bytes": 2115378,
+        "sha256": "3e42304d238c867565a3a09e495650f57fffba2560c2fc4a3b0337d9308ca392"
+      },
+      {
+        "path": "hmong/media/450c2cf0121411853002.svg",
+        "bytes": 15809,
+        "sha256": "450c2cf0121411853002e4c3023207dafd183e7ea9144777eb0b76c3d1418d9e"
+      },
+      {
+        "path": "hmong/media/51dcbc70a3e4cec3771c.svg",
+        "bytes": 16886,
+        "sha256": "51dcbc70a3e4cec3771c8227d4428ec99c2980feadbebbac1d9ecc07c6ace194"
+      },
+      {
+        "path": "hmong/media/54c8a3aa9e111852c625.webp",
+        "bytes": 62504,
+        "sha256": "54c8a3aa9e111852c625c0acece7fe5ba6f46b2c8d263ace26b021265dd06f82"
+      },
+      {
+        "path": "hmong/media/55cfd03d395d8c18917d.svg",
+        "bytes": 7995,
+        "sha256": "55cfd03d395d8c18917d8c781cea08207eb7bdbe0762bd50766bf6aa668808d4"
+      },
+      {
+        "path": "hmong/media/58a26768b432bf5b2a9b.svg",
+        "bytes": 16942,
+        "sha256": "58a26768b432bf5b2a9b74a4a94a244ad148446f5de7009ed588c6f1bc345fb6"
+      },
+      {
+        "path": "hmong/media/58cec3a6da4007ec7a7d.webp",
+        "bytes": 143490,
+        "sha256": "58cec3a6da4007ec7a7de5fb4185cf65470c6c5c8a0576a5102fc70bdb3dd542"
+      },
+      {
+        "path": "hmong/media/5efe386be415434e3f60.webp",
+        "bytes": 65368,
+        "sha256": "5efe386be415434e3f60708f1f2c02d68dfd09ffc41371e4b2fbb65ccb610d0d"
+      },
+      {
+        "path": "hmong/media/5f293166d5781e19b146.svg",
+        "bytes": 18412,
+        "sha256": "5f293166d5781e19b1461dd9297001d04606ac050c16873f99dadd563d9a1aec"
+      },
+      {
+        "path": "hmong/media/66641e91ad5414c36bfa.webp",
+        "bytes": 83858,
+        "sha256": "66641e91ad5414c36bfa77c94d42f64ecfa226c8b646ba8cda3a1899f543faf5"
+      },
+      {
+        "path": "hmong/media/67b36f5cf18d3eefd437.svg",
+        "bytes": 14634,
+        "sha256": "67b36f5cf18d3eefd4374a076f814237089817f8d717dbb4bb6b702d09736e7b"
+      },
+      {
+        "path": "hmong/media/731c0cbae212cdaf66e6.svg",
+        "bytes": 10461,
+        "sha256": "731c0cbae212cdaf66e6499b830b4e5b8564cac12bc5ca22c935b71de25af593"
+      },
+      {
+        "path": "hmong/media/7581ef01ade74798afde.webp",
+        "bytes": 51118,
+        "sha256": "7581ef01ade74798afde7db972ef2dae94a4b7f9349383eaa0d2b1f7da081ff0"
+      },
+      {
+        "path": "hmong/media/7650544a5f7d73ba6e0b.jpg",
+        "bytes": 141311,
+        "sha256": "7650544a5f7d73ba6e0b3894776d8263e9b6266966cd4e04fb09f3a3ffc5079e"
+      },
+      {
+        "path": "hmong/media/7ecdb6deaad7d8dc14fb.svg",
+        "bytes": 24095,
+        "sha256": "7ecdb6deaad7d8dc14fb44c5cf1d67ef36d28b30baadcce723e3e75bbd4fbabf"
+      },
+      {
+        "path": "hmong/media/81cfc47fb7670bf6d32f.svg",
+        "bytes": 19832,
+        "sha256": "81cfc47fb7670bf6d32f7e286c1dc7a3783864615ca6ad85809bd0be4ea125e0"
+      },
+      {
+        "path": "hmong/media/8899d4013b13aa6cb381.webp",
+        "bytes": 70144,
+        "sha256": "8899d4013b13aa6cb38187ff9aca5ded1629e4339e18ad2f85c5cc3334a76947"
+      },
+      {
+        "path": "hmong/media/8d4cc1f3ad4fcf5aebaa.svg",
+        "bytes": 53830,
+        "sha256": "8d4cc1f3ad4fcf5aebaa4feac50c75ea877db8fe63bf4cd12bc0dc023c896917"
+      },
+      {
+        "path": "hmong/media/8eaed4b9418bc1cf2651.webp",
+        "bytes": 263810,
+        "sha256": "8eaed4b9418bc1cf265140d9ed0f546a8e0dd4842a457e2ff8625acdca79338e"
+      },
+      {
+        "path": "hmong/media/907000d6be41a985de9e.svg",
+        "bytes": 16884,
+        "sha256": "907000d6be41a985de9e2fc7d2ea5fd97f71e763280fa7eb12e34e5315b487bd"
+      },
+      {
+        "path": "hmong/media/90d8bf5943f80ef9ffef.svg",
+        "bytes": 16755,
+        "sha256": "90d8bf5943f80ef9ffef0793dfefbb2e5f928306c9dd650d404db8ef17e580a3"
+      },
+      {
+        "path": "hmong/media/94829f9f5fee49e3b1e5.svg",
+        "bytes": 8991,
+        "sha256": "94829f9f5fee49e3b1e5445d791f73321115c3af083e78a1affa41390a928e53"
+      },
+      {
+        "path": "hmong/media/98dbc1f6837361528677.svg",
+        "bytes": 9034,
+        "sha256": "98dbc1f6837361528677436fd8102cc1718d8665ec35691c162eddc7560081a0"
+      },
+      {
+        "path": "hmong/media/99ca96efd0262c98e5d1.svg",
+        "bytes": 10847,
+        "sha256": "99ca96efd0262c98e5d1de21366836e371d06318ad4aa6061e1f2279225ecca8"
+      },
+      {
+        "path": "hmong/media/9c7f8df27d869c9da71d.svg",
+        "bytes": 16573,
+        "sha256": "9c7f8df27d869c9da71d1a25989540fb6f9a926a2f36624a105264fd38ff033b"
+      },
+      {
+        "path": "hmong/media/a1fea0b7ca5540ee92fd.svg",
+        "bytes": 15669,
+        "sha256": "a1fea0b7ca5540ee92fd4f6e388d2c26792a1b675e3ee2b37785b73ca4ed8f52"
+      },
+      {
+        "path": "hmong/media/b0c9bf6770d8e7200fd8.jpg",
+        "bytes": 311212,
+        "sha256": "b0c9bf6770d8e7200fd85de25e87caf8b4753d8ab3d8de39ced4bf57731e7f32"
+      },
+      {
+        "path": "hmong/media/beb2010f1df6a177ed6c.svg",
+        "bytes": 55253,
+        "sha256": "beb2010f1df6a177ed6c589d02dee6e958525a47c6ba2142736edc232ba411f4"
+      },
+      {
+        "path": "hmong/media/c0bd10e51c7f7ccdff74.svg",
+        "bytes": 28171,
+        "sha256": "c0bd10e51c7f7ccdff7466ad3af19f1e10096686bc74b2ee21019c289a7dea22"
+      },
+      {
+        "path": "hmong/media/c12ef0e41b4d5751a594.svg",
+        "bytes": 17893,
+        "sha256": "c12ef0e41b4d5751a594305f7fe65c9dea28795f100902ae2fa5952c97751299"
+      },
+      {
+        "path": "hmong/media/c5ecf0bf0d7f25dca683.svg",
+        "bytes": 49135,
+        "sha256": "c5ecf0bf0d7f25dca683fa8e3bf76c6c6dd4101bbf04c690e370f6f98c52b41a"
+      },
+      {
+        "path": "hmong/media/c7c2e9f07cb7eaab6d05.svg",
+        "bytes": 45644,
+        "sha256": "c7c2e9f07cb7eaab6d0593ba25a8639ac225bdee3cdcae340c2c93625b8f1d71"
+      },
+      {
+        "path": "hmong/media/ca0fe520fb4a0f2ecaca.jpg",
+        "bytes": 901588,
+        "sha256": "ca0fe520fb4a0f2ecacaa716c1065b10603928ee196b4713c88aa5090a412756"
+      },
+      {
+        "path": "hmong/media/cc7123c64458cedbf212.svg",
+        "bytes": 45725,
+        "sha256": "cc7123c64458cedbf212badf50bda43227f49dcd4ada7a4acefb0de7dcc821ba"
+      },
+      {
+        "path": "hmong/media/cdb11f4131141d81bfe4.webp",
+        "bytes": 39834,
+        "sha256": "cdb11f4131141d81bfe49465bf0f2227d065b0e621b6a72c47f3afc40f78237b"
+      },
+      {
+        "path": "hmong/media/cdf1c7c756fac46d6ce9.svg",
+        "bytes": 58360,
+        "sha256": "cdf1c7c756fac46d6ce9250c7f73ea45e31e733e8031f8e648df213f712309a6"
+      },
+      {
+        "path": "hmong/media/cee5880ba8e71275e95e.svg",
+        "bytes": 14748,
+        "sha256": "cee5880ba8e71275e95ec69bc0865f2de7c06e4f610ca23fa3b00ecfafa42026"
+      },
+      {
+        "path": "hmong/media/d2222a5f0a710cb34b25.svg",
+        "bytes": 21440,
+        "sha256": "d2222a5f0a710cb34b25f2af6a23ed29c1eca4b5f974ccd768ef673581de7164"
+      },
+      {
+        "path": "hmong/media/d24a1a6c7965cc94e3c7.webp",
+        "bytes": 761612,
+        "sha256": "d24a1a6c7965cc94e3c7d2db56caaeac47cedcc97013d0d230904a3766bbd97f"
+      },
+      {
+        "path": "hmong/media/d34aabccbf7d2bce7a54.svg",
+        "bytes": 18036,
+        "sha256": "d34aabccbf7d2bce7a54ec6fe7758692fe802b833b94896cb9ad4fc4c2ae047f"
+      },
+      {
+        "path": "hmong/media/dd99db5aefb1e2ec44fb.webp",
+        "bytes": 6214,
+        "sha256": "dd99db5aefb1e2ec44fbba8972ee75e76ebbafe4ebac974a53c6c2ef35bfa7d1"
+      },
+      {
+        "path": "hmong/media/deeb9f3eed0970f20861.webp",
+        "bytes": 65122,
+        "sha256": "deeb9f3eed0970f208613f0d494db26dfecd9c499b52a8c0e9f4ca60f4d70830"
+      },
+      {
+        "path": "hmong/media/e40f3a4f66ea4ae9b645.webp",
+        "bytes": 165744,
+        "sha256": "e40f3a4f66ea4ae9b6456cee817d870e97388e19b6f2ea961631c6bc5a7a4cc5"
+      },
+      {
+        "path": "hmong/media/e4468a61040d0a66c079.svg",
+        "bytes": 28403,
+        "sha256": "e4468a61040d0a66c079bbf4155637df0a5a7fb7cee8256f0ddc1de040a271d0"
+      },
+      {
+        "path": "hmong/media/eb08b175629ff6aa9337.svg",
+        "bytes": 8345,
+        "sha256": "eb08b175629ff6aa9337fe18f8195ce9f6e2a0c82a577c90649e96954abce261"
+      },
+      {
+        "path": "hmong/media/eb95c1a46a42d4cca5ca.svg",
+        "bytes": 12045,
+        "sha256": "eb95c1a46a42d4cca5ca3537ee94cc5cd9e7d25b6287f4661be0e0bfa3c2a433"
+      },
+      {
+        "path": "hmong/media/eddce78f7d1c4dc67f65.webp",
+        "bytes": 41184,
+        "sha256": "eddce78f7d1c4dc67f6599975d5cc3e3f3b8be32c77e497a484a75d02de7c187"
+      },
+      {
+        "path": "hmong/media/f27895434be18c9a91bb.svg",
+        "bytes": 13888,
+        "sha256": "f27895434be18c9a91bb52dd4336d84c48f683f13cc1de569b5136f263c55d51"
+      },
+      {
+        "path": "hmong/media/f3749f47e9f459a0414e.svg",
+        "bytes": 47776,
+        "sha256": "f3749f47e9f459a0414e32ffecb92e36973893ed11b36225bb53ffe40f7e446c"
+      },
+      {
+        "path": "hmong/media/f3b305ee18dfa9f1b45d.webp",
+        "bytes": 63300,
+        "sha256": "f3b305ee18dfa9f1b45de5ce63eb9ca57da969552e880b8aaa96e4e741081319"
+      },
+      {
+        "path": "hmong/media/f86b1e28402cd9fde4f6.jpg",
+        "bytes": 363325,
+        "sha256": "f86b1e28402cd9fde4f6be30953f420e156c71b6c12b4c5e78972b1d48cd0834"
+      }
+    ]
+  },
+  {
+    "key": "minnesota/1a2347a4c48c5ee56446.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "minnesota/media/1a2347a4c48c5ee56446.mp3",
+        "bytes": 27187965,
+        "sha256": "1a2347a4c48c5ee5644677aa654a4f606f0b82aaf54cc3810529e1b308e353bd"
+      }
+    ]
+  },
+  {
+    "key": "minnesota/79ba5518f5f20d9b6117.mp3",
+    "parts": 3,
+    "files": [
+      {
+        "path": "minnesota/media/79ba5518f5f20d9b6117.mp3",
+        "bytes": 40782085,
+        "sha256": "79ba5518f5f20d9b61174e60ef57bb9bb16616bb18e74592a93ced8398861370"
+      }
+    ]
+  },
+  {
+    "key": "minnesota/visuals",
+    "parts": 1,
+    "files": [
+      {
+        "path": "minnesota/media/02624e2cf67c0523058f.svg",
+        "bytes": 17859,
+        "sha256": "02624e2cf67c0523058f7bd4e43754c681a87035c097a0ebcaf0d6288d0a8920"
+      },
+      {
+        "path": "minnesota/media/02a8f5e6c6a5164330b3.svg",
+        "bytes": 15592,
+        "sha256": "02a8f5e6c6a5164330b3938723f09c87131c9cf6827c23a716b5ecb6dc99bf08"
+      },
+      {
+        "path": "minnesota/media/05b904ca3e0fde3c4ed9.svg",
+        "bytes": 35355,
+        "sha256": "05b904ca3e0fde3c4ed9253afc7f109984f9ab3f44f407d016c44c4c125b8809"
+      },
+      {
+        "path": "minnesota/media/072f8cd371e26fb6b16d.svg",
+        "bytes": 17175,
+        "sha256": "072f8cd371e26fb6b16da59f34bd98541bb5234e03b904944de63c75c55329e5"
+      },
+      {
+        "path": "minnesota/media/0a56040a41cf3dd49395.svg",
+        "bytes": 54293,
+        "sha256": "0a56040a41cf3dd4939580076b842e8ac218563bb245ba9c03bc009f9d6641f0"
+      },
+      {
+        "path": "minnesota/media/0ff914dabfdd377a0737.svg",
+        "bytes": 18643,
+        "sha256": "0ff914dabfdd377a0737ae61cd35154d87db99c61f3b72f1d96ca7ec68a9fa47"
+      },
+      {
+        "path": "minnesota/media/1753ccb5583a87b1d2d4.svg",
+        "bytes": 18067,
+        "sha256": "1753ccb5583a87b1d2d4fa2e9809f6263fe1850a01c61388d15ce2c513f9b3a6"
+      },
+      {
+        "path": "minnesota/media/1e4956f36a997f78a2dc.svg",
+        "bytes": 17739,
+        "sha256": "1e4956f36a997f78a2dc154eee23043dc95c29984ff7c5adf79c4dd7862f56c5"
+      },
+      {
+        "path": "minnesota/media/247d97b84ad4196f002f.svg",
+        "bytes": 19871,
+        "sha256": "247d97b84ad4196f002fcc9b8f3946ab109a2b48bdf4b149d2fb19da327b3fe8"
+      },
+      {
+        "path": "minnesota/media/268d268e594589946325.svg",
+        "bytes": 22601,
+        "sha256": "268d268e594589946325cf6e6f0596f46694432bbfced1f11bf249c750f4bfcc"
+      },
+      {
+        "path": "minnesota/media/2a97f1a7fc271c6f3d2a.svg",
+        "bytes": 23707,
+        "sha256": "2a97f1a7fc271c6f3d2a68cd472097eaa815b11ea4057c7514bc9134ae8e21f7"
+      },
+      {
+        "path": "minnesota/media/2c0581d689e5e4df0140.svg",
+        "bytes": 20256,
+        "sha256": "2c0581d689e5e4df014086863a40b96b7c50fb0f61aec5ba86aca7c92c1feeb8"
+      },
+      {
+        "path": "minnesota/media/2f31d955597249321bf9.svg",
+        "bytes": 17149,
+        "sha256": "2f31d955597249321bf9a01f11d5e821d0541ee0b713bf1e33795c99db33e92a"
+      },
+      {
+        "path": "minnesota/media/30eed765fea0599128e6.svg",
+        "bytes": 37420,
+        "sha256": "30eed765fea0599128e65008dd50bc02abb61a64394467053b4638a5cb654430"
+      },
+      {
+        "path": "minnesota/media/31056049e26bf1532dd6.svg",
+        "bytes": 20631,
+        "sha256": "31056049e26bf1532dd63bf825b46698becb2829a29de7ddf8fd8128c515e2d9"
+      },
+      {
+        "path": "minnesota/media/36572e0e456389563c68.svg",
+        "bytes": 18960,
+        "sha256": "36572e0e456389563c684c1a5cf79cda937ee57137d76f5d8894725a1f354228"
+      },
+      {
+        "path": "minnesota/media/375af5e3f1132480d6df.svg",
+        "bytes": 16073,
+        "sha256": "375af5e3f1132480d6df79da0917c11c244e775121821a18c76f606bdb73b14c"
+      },
+      {
+        "path": "minnesota/media/3c34fc8775d3c91780de.svg",
+        "bytes": 17569,
+        "sha256": "3c34fc8775d3c91780defb5aebd6cb8530e5b45c896a1fb12bfb38a7496b46b3"
+      },
+      {
+        "path": "minnesota/media/3fe797981c14ca67cca0.svg",
+        "bytes": 22296,
+        "sha256": "3fe797981c14ca67cca03cb3bbb2bfeb9d0f25dbc109e2910a25dbd6e3989436"
+      },
+      {
+        "path": "minnesota/media/42d550a7f41dcbc8700c.svg",
+        "bytes": 19171,
+        "sha256": "42d550a7f41dcbc8700c295200d2b8c2bf8732c2cb3aac6d52709ce290feb6f3"
+      },
+      {
+        "path": "minnesota/media/45226fb9f8edaab57929.svg",
+        "bytes": 18803,
+        "sha256": "45226fb9f8edaab57929d861e213c96bc4f26235003d266e5b3d6a3be357e54f"
+      },
+      {
+        "path": "minnesota/media/464c74da45ab95b988b5.webp",
+        "bytes": 56120,
+        "sha256": "464c74da45ab95b988b5508e079c5f8f280bb4cac90045cbe3ff99141e2b2dff"
+      },
+      {
+        "path": "minnesota/media/52a52a048633d0d85f1f.webp",
+        "bytes": 65108,
+        "sha256": "52a52a048633d0d85f1ffaba79ed8996223a24d2a67e6c945bc11915bc5f2848"
+      },
+      {
+        "path": "minnesota/media/530fea617c60f9059645.svg",
+        "bytes": 20417,
+        "sha256": "530fea617c60f905964596b1676fa49da6ceafa1b3564be897f47b9f97279e63"
+      },
+      {
+        "path": "minnesota/media/53b6998b5976f2dbcef9.svg",
+        "bytes": 23969,
+        "sha256": "53b6998b5976f2dbcef98cdb57c3c02eee4847f3ac8ea15250da4590e5939d7a"
+      },
+      {
+        "path": "minnesota/media/5fe14b60056121ee7212.svg",
+        "bytes": 55407,
+        "sha256": "5fe14b60056121ee72127e07d736a1a04db5753cbcf770c59f4db6a95dc99669"
+      },
+      {
+        "path": "minnesota/media/60e4c35fccfefd70f3d2.svg",
+        "bytes": 15941,
+        "sha256": "60e4c35fccfefd70f3d24eca60c9e4dad04c5dfaa3418150551e8cb16b71b81a"
+      },
+      {
+        "path": "minnesota/media/63c0a063675cafce753b.svg",
+        "bytes": 16452,
+        "sha256": "63c0a063675cafce753bda163638f48c821343601266704a6805ab9ccd9e3aed"
+      },
+      {
+        "path": "minnesota/media/677a93e4f018ee600809.svg",
+        "bytes": 31009,
+        "sha256": "677a93e4f018ee6008098b2de8c37e5180369e940dec2e267c7eaec24b4c903e"
+      },
+      {
+        "path": "minnesota/media/69a3e725ebf6a77cf39a.svg",
+        "bytes": 33071,
+        "sha256": "69a3e725ebf6a77cf39ac66ca3e0b27dfe69af52f9adcdeb43e52fe9803c8437"
+      },
+      {
+        "path": "minnesota/media/6a8a9c827f4e1aabb6cf.svg",
+        "bytes": 24061,
+        "sha256": "6a8a9c827f4e1aabb6cf4f87d3cf50c576d99b05aba016d2cbf3a61d2d1dfe26"
+      },
+      {
+        "path": "minnesota/media/6b4973cdd4eff660c5ce.svg",
+        "bytes": 14409,
+        "sha256": "6b4973cdd4eff660c5ce066a9486b6acc4be4ac9b648a804e4e8674509ec22cb"
+      },
+      {
+        "path": "minnesota/media/6d4d435948bf4fa3d2f8.svg",
+        "bytes": 18677,
+        "sha256": "6d4d435948bf4fa3d2f8f636455f48af832a06f3e440dad0e14198cff9135b61"
+      },
+      {
+        "path": "minnesota/media/6e3319ae3ecfcb5202d7.svg",
+        "bytes": 16525,
+        "sha256": "6e3319ae3ecfcb5202d758b69d0fb49c3fef6e2e44e1c5deeebd87298a5ef476"
+      },
+      {
+        "path": "minnesota/media/7040b4d2775a117fce82.svg",
+        "bytes": 15757,
+        "sha256": "7040b4d2775a117fce820db10451b35780c2fbaabdf2b3148861634d509d4da5"
+      },
+      {
+        "path": "minnesota/media/78cab3e7b96822da5631.svg",
+        "bytes": 18672,
+        "sha256": "78cab3e7b96822da5631e0f6bbfafb5196e0d0e465eed1194736718b44009c95"
+      },
+      {
+        "path": "minnesota/media/7a9d2ced5247ce5957b8.svg",
+        "bytes": 20143,
+        "sha256": "7a9d2ced5247ce5957b863cfd951dd6a3ac1fdb8163ccfd19b9b661902a0b8b7"
+      },
+      {
+        "path": "minnesota/media/7f961969c4139fe094b9.svg",
+        "bytes": 14833,
+        "sha256": "7f961969c4139fe094b9212a5e09f95bfc8a193939a77e0aebf4a7ba51cf0728"
+      },
+      {
+        "path": "minnesota/media/80416dd7e73554c426aa.webp",
+        "bytes": 56386,
+        "sha256": "80416dd7e73554c426aa5963defba08412053b6d0043c436396c77b837a3ad14"
+      },
+      {
+        "path": "minnesota/media/898e240b3ac85842fce8.svg",
+        "bytes": 26718,
+        "sha256": "898e240b3ac85842fce8b5c5d24136d4024aabb4568ca47c2ef89d7b33dfdeaf"
+      },
+      {
+        "path": "minnesota/media/8d863ddf6820c6089556.svg",
+        "bytes": 21554,
+        "sha256": "8d863ddf6820c6089556436d0d54ded4a52e3556b71b067fb720db87f0b8e4af"
+      },
+      {
+        "path": "minnesota/media/914b3e1d7a36c5ba6ae8.svg",
+        "bytes": 14813,
+        "sha256": "914b3e1d7a36c5ba6ae8926e3a21b4da6bba87e669824319425cc2168ee12c5d"
+      },
+      {
+        "path": "minnesota/media/920ecf168056ff5cc7f2.svg",
+        "bytes": 16587,
+        "sha256": "920ecf168056ff5cc7f2519c1ad4db7c6d63e78467f609f245cb36470df18b44"
+      },
+      {
+        "path": "minnesota/media/9296f99362d9612b9f32.svg",
+        "bytes": 15866,
+        "sha256": "9296f99362d9612b9f32e2916d630b7bd1e41982cab103175ffe4fbb2c5c9a4d"
+      },
+      {
+        "path": "minnesota/media/985dd4ae3ce13f79765a.svg",
+        "bytes": 38936,
+        "sha256": "985dd4ae3ce13f79765a0fc270aad4c81cddd3ecaa8ecd6ce14cb3b4f5838be1"
+      },
+      {
+        "path": "minnesota/media/a1f36e3f35a60dd435d5.svg",
+        "bytes": 19517,
+        "sha256": "a1f36e3f35a60dd435d59211e4657da74096c046e894e9e37b6012e5698300ee"
+      },
+      {
+        "path": "minnesota/media/a4f828470b853ccb09c0.svg",
+        "bytes": 41316,
+        "sha256": "a4f828470b853ccb09c0123d56f83412b3d0839ddb1125afca1459ab61a7ae51"
+      },
+      {
+        "path": "minnesota/media/a70c2adf0ba90a967374.svg",
+        "bytes": 17317,
+        "sha256": "a70c2adf0ba90a9673743dc6f838677b9dbf49a93d635a36175832f3459f335c"
+      },
+      {
+        "path": "minnesota/media/aa2b9ef128bb3af905bd.svg",
+        "bytes": 15214,
+        "sha256": "aa2b9ef128bb3af905bdee1ff6a99d7c08743a3cdb6bda276b0e1b446253157a"
+      },
+      {
+        "path": "minnesota/media/afbe502a9ce3e0f4ec3d.svg",
+        "bytes": 16172,
+        "sha256": "afbe502a9ce3e0f4ec3d1216347c16f0d54ca4b076ba6e166b9a71dcaba1fd2a"
+      },
+      {
+        "path": "minnesota/media/b18a9363711e5eba502d.svg",
+        "bytes": 20420,
+        "sha256": "b18a9363711e5eba502d5958a21a5ee1c98069a757a5db8bed836857b9babb4f"
+      },
+      {
+        "path": "minnesota/media/b5597ad2cfbbe0bd3ceb.svg",
+        "bytes": 28138,
+        "sha256": "b5597ad2cfbbe0bd3cebe03784f161fa8aa53de649aea20523f783d9feee0e50"
+      },
+      {
+        "path": "minnesota/media/b85c00f1053f1dd9323a.svg",
+        "bytes": 16785,
+        "sha256": "b85c00f1053f1dd9323a495ada7d50e2a65d9440f3252dd3d67babd0bb57165b"
+      },
+      {
+        "path": "minnesota/media/b937660ae34307239872.svg",
+        "bytes": 27499,
+        "sha256": "b937660ae34307239872e8a571397fa1464b65d2c9349a2019681ffb5c72d74f"
+      },
+      {
+        "path": "minnesota/media/ba9b2442df406d94b185.svg",
+        "bytes": 14743,
+        "sha256": "ba9b2442df406d94b1859ea7fc9e9b086f05ec6bce9ed94ee3d71434f5df0405"
+      },
+      {
+        "path": "minnesota/media/bdb64df7cfc59b53f0d4.svg",
+        "bytes": 76740,
+        "sha256": "bdb64df7cfc59b53f0d4ddfb55121651557ad074c0f6f947a87a1b2c52d5fdac"
+      },
+      {
+        "path": "minnesota/media/c2178e1b0dc7ed609a8d.svg",
+        "bytes": 19038,
+        "sha256": "c2178e1b0dc7ed609a8d9e1e68ca82bf98da6be81aebdc18d6ae1f028fe4e416"
+      },
+      {
+        "path": "minnesota/media/c6a713df0a3713872221.svg",
+        "bytes": 37296,
+        "sha256": "c6a713df0a3713872221432d123ea329de4188de86c980de2b14eb009790756a"
+      },
+      {
+        "path": "minnesota/media/c74bd6c8edcccc8b35ec.svg",
+        "bytes": 21072,
+        "sha256": "c74bd6c8edcccc8b35ec2dc6fc6dcd17647093ccf2d3517d47fca91960ba1a69"
+      },
+      {
+        "path": "minnesota/media/c984fb83a7c1ffb4d220.webp",
+        "bytes": 48678,
+        "sha256": "c984fb83a7c1ffb4d220c24ccc3c1b5e38da133637ad85509bfab0663952c836"
+      },
+      {
+        "path": "minnesota/media/d30ba64bef0f779bd9bd.svg",
+        "bytes": 22841,
+        "sha256": "d30ba64bef0f779bd9bd43215cf995aafb0a499591c57ec28a782a619f245942"
+      },
+      {
+        "path": "minnesota/media/d3e625e1fa5d6f3c18cf.svg",
+        "bytes": 17272,
+        "sha256": "d3e625e1fa5d6f3c18cf85b3f2f4f0ec4fbc783e50386e0cf95f55f80aa79b1a"
+      },
+      {
+        "path": "minnesota/media/d6b37b1abd1f778e8018.svg",
+        "bytes": 21711,
+        "sha256": "d6b37b1abd1f778e8018d8bdb9f48124329c05a3ed8060611def0ae6241aedc1"
+      },
+      {
+        "path": "minnesota/media/dc3c53b8ee13cc9ecab6.svg",
+        "bytes": 42467,
+        "sha256": "dc3c53b8ee13cc9ecab62d7717c0ff4e9aafd3cab8efa623d5276c97eff964c9"
+      },
+      {
+        "path": "minnesota/media/dd98fb8ff3bd2ea37031.svg",
+        "bytes": 18917,
+        "sha256": "dd98fb8ff3bd2ea37031f38cfe744ba8d8c5d0671101d4533695fc50315ee44c"
+      },
+      {
+        "path": "minnesota/media/dd99db5aefb1e2ec44fb.webp",
+        "bytes": 6214,
+        "sha256": "dd99db5aefb1e2ec44fbba8972ee75e76ebbafe4ebac974a53c6c2ef35bfa7d1"
+      },
+      {
+        "path": "minnesota/media/e76f7518569e11063bce.svg",
+        "bytes": 21256,
+        "sha256": "e76f7518569e11063bce9d1e9e440dda2f652f5260193c88b54bbd21dea2a680"
+      },
+      {
+        "path": "minnesota/media/e9695d66c83717ddab3d.svg",
+        "bytes": 39804,
+        "sha256": "e9695d66c83717ddab3d627ef1bed9bebb0395752e11c51df58de645f0173be8"
+      },
+      {
+        "path": "minnesota/media/ebf210e3d879eea2d313.webp",
+        "bytes": 58554,
+        "sha256": "ebf210e3d879eea2d313b7a7b3900db49d11da5038c5e9fb16367dd692a7bc4a"
+      },
+      {
+        "path": "minnesota/media/eca93fd9fdfc0daac5f9.svg",
+        "bytes": 63237,
+        "sha256": "eca93fd9fdfc0daac5f90e4a59223115ced83e92a10a39db395e691bcef8b349"
+      },
+      {
+        "path": "minnesota/media/ef6caee403f6f8c27473.svg",
+        "bytes": 43067,
+        "sha256": "ef6caee403f6f8c2747376341d30effa4b0858dcd6ae36f9d9024ff1dd4451a0"
+      },
+      {
+        "path": "minnesota/media/f1237675038c4365995b.svg",
+        "bytes": 46593,
+        "sha256": "f1237675038c4365995bc51e6be9f632d8295ca6146de2d863a89754dc636f22"
+      },
+      {
+        "path": "minnesota/media/f57b2ff3cea0dec47264.webp",
+        "bytes": 80330,
+        "sha256": "f57b2ff3cea0dec47264778b7df111c73060abd567db1a3aab708dc3e357a7ee"
+      },
+      {
+        "path": "minnesota/media/f7415c4b7dbd1841a6cc.svg",
+        "bytes": 21806,
+        "sha256": "f7415c4b7dbd1841a6cca5aea1fb57ff06f442e9f7162a7de7246a0e2455c522"
+      },
+      {
+        "path": "minnesota/media/f9b80cf93322337e00d2.webp",
+        "bytes": 79006,
+        "sha256": "f9b80cf93322337e00d27b3d8dab0e76d870507eb490269efdbec63482778296"
+      },
+      {
+        "path": "minnesota/media/fc46939a2129c8726514.svg",
+        "bytes": 16808,
+        "sha256": "fc46939a2129c872651454e9476c88837808d50083a5d600e54914bdedfd3d56"
+      },
+      {
+        "path": "minnesota/media/fcbdf49fb4b627411138.webp",
+        "bytes": 75174,
+        "sha256": "fcbdf49fb4b62741113851af543a09e8b55066af371541cdd8c95777f0981c17"
+      },
+      {
+        "path": "minnesota/media/fd112d1c1b661f510f91.webp",
+        "bytes": 651618,
+        "sha256": "fd112d1c1b661f510f913178a8cbf5f94498ba2251a4dd6ee73e90b2787dc879"
+      },
+      {
+        "path": "minnesota/media/ff43cd747229d9ad4f7e.svg",
+        "bytes": 47647,
+        "sha256": "ff43cd747229d9ad4f7eb7d051e7288acac752f1278f04e6eb40607ae29f5d14"
+      }
+    ]
+  },
+  {
+    "key": "racism-and-anti-racism/Explore-Voice.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "racism-and-anti-racism/Audio/Explore-Voice.mp3",
+        "bytes": 16918029,
+        "sha256": "aa199ed1f3038d2785491924c85c634366cd2f5ee4fdd7802a350bfe2f294169"
+      }
+    ]
+  },
+  {
+    "key": "racism-and-anti-racism/Explore.mp3",
+    "parts": 3,
+    "files": [
+      {
+        "path": "racism-and-anti-racism/Audio/Explore.mp3",
+        "bytes": 33836013,
+        "sha256": "5632e849f1d6e392a31ec263d235bc16c1621919498560d2ab39f4341c0c1f0f"
+      }
+    ]
+  },
+  {
+    "key": "racism-and-anti-racism/Racism-and-Anti-Racism.mp3",
+    "parts": 3,
+    "files": [
+      {
+        "path": "racism-and-anti-racism/Audio/Racism-and-Anti-Racism.mp3",
+        "bytes": 32327469,
+        "sha256": "65b61d5bb58383203fa0b6309a9d6cf15a23ad71ef75ae2334b23593530d2f36"
+      }
+    ]
+  },
+  {
+    "key": "racism-and-anti-racism/visuals",
+    "parts": 2,
+    "files": [
+      {
+        "path": "racism-and-anti-racism/media/0a371872b7c378c08c36.jpg",
+        "bytes": 258600,
+        "sha256": "0a371872b7c378c08c361813a2889e76ae5e70ef00f05770f12546fcf8969b15"
+      },
+      {
+        "path": "racism-and-anti-racism/media/10860777f5e11f220104.jpg",
+        "bytes": 77222,
+        "sha256": "10860777f5e11f220104eab654e8d31bb3184ca2849a50f04439c635438c1c5a"
+      },
+      {
+        "path": "racism-and-anti-racism/media/1332a1037da98033a318.jpg",
+        "bytes": 232028,
+        "sha256": "1332a1037da98033a318b93b6881208ac2a3c5088ac6260d1c606774a1707c81"
+      },
+      {
+        "path": "racism-and-anti-racism/media/14d5e8f2838d5e27a2f7.jpg",
+        "bytes": 193904,
+        "sha256": "14d5e8f2838d5e27a2f7e461e0718875f8069fd3b1e0062c8e5ea69f98a5ec9c"
+      },
+      {
+        "path": "racism-and-anti-racism/media/1ec8aa664f472c625f48.jpg",
+        "bytes": 145217,
+        "sha256": "1ec8aa664f472c625f48fafa5120d6f09466bae928068dd77beba4777a8c95d1"
+      },
+      {
+        "path": "racism-and-anti-racism/media/20e9babedc325a4f527c.jpg",
+        "bytes": 105828,
+        "sha256": "20e9babedc325a4f527c092f52817a57cbb379a6b3490f36db7d36e148784b9b"
+      },
+      {
+        "path": "racism-and-anti-racism/media/24122cba07bd908856c2.jpg",
+        "bytes": 328062,
+        "sha256": "24122cba07bd908856c236c7640637a127494addc34e08d7bf10b3fe354377c0"
+      },
+      {
+        "path": "racism-and-anti-racism/media/2e5e7581930842a5e0e6.jpg",
+        "bytes": 122474,
+        "sha256": "2e5e7581930842a5e0e67b27de8d2f192ad3b7da35b9ca4fad9c8cc825d38969"
+      },
+      {
+        "path": "racism-and-anti-racism/media/34d5e875fd2d314153fc.jpg",
+        "bytes": 146010,
+        "sha256": "34d5e875fd2d314153fcba075e28f22b1126a8630b1dc048d49e7a13f185a0fb"
+      },
+      {
+        "path": "racism-and-anti-racism/media/3a6f15b5134e94191f3e.jpg",
+        "bytes": 245994,
+        "sha256": "3a6f15b5134e94191f3e923ca68c5c0a2851ea50357f3670aa5ebbea5fdc636f"
+      },
+      {
+        "path": "racism-and-anti-racism/media/3ad8e1e0198bef6578f7.png",
+        "bytes": 10343788,
+        "sha256": "3ad8e1e0198bef6578f72d063fef78e2ab09579913d7364d71471ff2caad026b"
+      },
+      {
+        "path": "racism-and-anti-racism/media/4c28fb30258687165b77.jpg",
+        "bytes": 192297,
+        "sha256": "4c28fb30258687165b7752dd59cb23e421fcad8fc9eeb712c81e442d51dd8ec9"
+      },
+      {
+        "path": "racism-and-anti-racism/media/4fac09ac0358ebe82a46.jpg",
+        "bytes": 115494,
+        "sha256": "4fac09ac0358ebe82a46c0c8ac6e927360f61ce51c7d7e8f02bdcce2d80b1a5f"
+      },
+      {
+        "path": "racism-and-anti-racism/media/5740b65cdd0c33b4e658.jpg",
+        "bytes": 205871,
+        "sha256": "5740b65cdd0c33b4e6587d5ca70c8f573283948bfcebe382a9461175380824bc"
+      },
+      {
+        "path": "racism-and-anti-racism/media/5c6f82ec8487404ee7e3.jpg",
+        "bytes": 103796,
+        "sha256": "5c6f82ec8487404ee7e30ae865d0e94f5e2d7ee8f53394c51fb4878d6d9d9603"
+      },
+      {
+        "path": "racism-and-anti-racism/media/6f227c4de16e4c334bb2.jpg",
+        "bytes": 156780,
+        "sha256": "6f227c4de16e4c334bb28f194ec858aa67c630fef013d6545e1900988a9d1b9e"
+      },
+      {
+        "path": "racism-and-anti-racism/media/80b871da17c24e6609cf.jpg",
+        "bytes": 310933,
+        "sha256": "80b871da17c24e6609cf4850acfdd55bda56ee4db62ce898760166d9a85bac9a"
+      },
+      {
+        "path": "racism-and-anti-racism/media/89a401e4f69ee0b2e344.jpg",
+        "bytes": 178086,
+        "sha256": "89a401e4f69ee0b2e3444257f202e0dbcf30c4b8b523c88bff11c56ec862fbc5"
+      },
+      {
+        "path": "racism-and-anti-racism/media/8a3dcea0e171167daa7b.jpg",
+        "bytes": 5818073,
+        "sha256": "8a3dcea0e171167daa7b5006953b773df911a2670f5dfd076d54beadbf0ce4d9"
+      },
+      {
+        "path": "racism-and-anti-racism/media/9eb817d79a784fe53220.jpg",
+        "bytes": 215913,
+        "sha256": "9eb817d79a784fe532209885e55c685c667913044a78e69aec72d6ff6eecad6e"
+      },
+      {
+        "path": "racism-and-anti-racism/media/a260941c062acf6553da.jpg",
+        "bytes": 184467,
+        "sha256": "a260941c062acf6553dac96a7c68ec5d968c4dc7457479fd4f3f20f09a0e8b19"
+      },
+      {
+        "path": "racism-and-anti-racism/media/b2cbbe9c6a9591f35b1d.jpg",
+        "bytes": 167832,
+        "sha256": "b2cbbe9c6a9591f35b1d2adc16f093a3136629468a22e188f4ea5fc1b3e202f4"
+      },
+      {
+        "path": "racism-and-anti-racism/media/b5692a44dc2b4c5641d6.jpg",
+        "bytes": 162295,
+        "sha256": "b5692a44dc2b4c5641d67e1455f18989cb4432c5aacea926cec437f5b0cfa7e8"
+      },
+      {
+        "path": "racism-and-anti-racism/media/bbfd1f1f49af79cb1eb8.jpg",
+        "bytes": 40020,
+        "sha256": "bbfd1f1f49af79cb1eb848185347ea6f34c7fa3222d2e377c179082ae42cc80a"
+      },
+      {
+        "path": "racism-and-anti-racism/media/c13a6e408b70743915c5.jpg",
+        "bytes": 148926,
+        "sha256": "c13a6e408b70743915c545951f60d842ccd81ee5d5dd7d15d9a61ba3d765d865"
+      },
+      {
+        "path": "racism-and-anti-racism/media/c4a67bf6caf88852f8e1.jpg",
+        "bytes": 190896,
+        "sha256": "c4a67bf6caf88852f8e13ee37e2a3809b401531221cb470474b6146d4081509c"
+      },
+      {
+        "path": "racism-and-anti-racism/media/c9443a37395f2571497f.jpg",
+        "bytes": 180573,
+        "sha256": "c9443a37395f2571497f285d6cbf19f8b40caf86d696735a1436dd591fb0550e"
+      },
+      {
+        "path": "racism-and-anti-racism/media/cfec22afbfe761732538.jpg",
+        "bytes": 92806,
+        "sha256": "cfec22afbfe761732538e4a51e32400889a3887de2fba15d609d5f086253cf42"
+      },
+      {
+        "path": "racism-and-anti-racism/media/dd99db5aefb1e2ec44fb.webp",
+        "bytes": 6214,
+        "sha256": "dd99db5aefb1e2ec44fbba8972ee75e76ebbafe4ebac974a53c6c2ef35bfa7d1"
+      },
+      {
+        "path": "racism-and-anti-racism/media/e361542e163aac9c5269.jpg",
+        "bytes": 265943,
+        "sha256": "e361542e163aac9c5269f80f49ff57500f26ed8a9a0a9f3f91649579d10cc5f1"
+      },
+      {
+        "path": "racism-and-anti-racism/media/e43358abe8adf7910c46.jpg",
+        "bytes": 2586333,
+        "sha256": "e43358abe8adf7910c46de10c92f27f042d3b3a329b13148afc5c7e31c3471eb"
+      },
+      {
+        "path": "racism-and-anti-racism/media/ea198cc178752905ba20.jpg",
+        "bytes": 209527,
+        "sha256": "ea198cc178752905ba20fdd4cbca6c96f26aee62fa6a61afddd66af6ca95f328"
+      },
+      {
+        "path": "racism-and-anti-racism/media/f0017bd4ee324d553a29.jpg",
+        "bytes": 220436,
+        "sha256": "f0017bd4ee324d553a29cff60fe4931cb7b0ba4f5153ae30245e61f514a8699a"
+      },
+      {
+        "path": "racism-and-anti-racism/media/f67f97e6cfd2b0d3b2f2.jpg",
+        "bytes": 153364,
+        "sha256": "f67f97e6cfd2b0d3b2f22ed6f80d2f5193699e2a28609f5b67d69064b88e26b6"
+      }
+    ]
+  },
+  {
+    "key": "rural/3b84785c39be0bd8db2b.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "rural/media/3b84785c39be0bd8db2b.mp3",
+        "bytes": 29434816,
+        "sha256": "3b84785c39be0bd8db2bdbdc6c658dc310c764dfee8a79e255cb674960227cde"
+      }
+    ]
+  },
+  {
+    "key": "rural/9aa21a0bf96d0c5ca000.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "rural/media/9aa21a0bf96d0c5ca000.mp3",
+        "bytes": 19623090,
+        "sha256": "9aa21a0bf96d0c5ca000efd0a6aa201266c36d47d2380be3cd21052146286076"
+      }
+    ]
+  },
+  {
+    "key": "rural/visuals",
+    "parts": 1,
+    "files": [
+      {
+        "path": "rural/media/0231788ece9ebebd3cd9.webp",
+        "bytes": 69420,
+        "sha256": "0231788ece9ebebd3cd9bf9b8972a483ef644823b413f653f3b1b2e8eb984b08"
+      },
+      {
+        "path": "rural/media/05936c663ded38722cbd.webp",
+        "bytes": 29486,
+        "sha256": "05936c663ded38722cbd906faed3c9e5b401d5ff722aa18cf34dd4e2c00d53c5"
+      },
+      {
+        "path": "rural/media/08a9c42e97015c697847.webp",
+        "bytes": 44818,
+        "sha256": "08a9c42e97015c697847309f7603a43b4f4347836e2fd8008779d0ea609ae2fe"
+      },
+      {
+        "path": "rural/media/0c9aca679ee0ad8c895a.webp",
+        "bytes": 73680,
+        "sha256": "0c9aca679ee0ad8c895aac742e467dfcbfcdabea57a950fc241974209ada56d3"
+      },
+      {
+        "path": "rural/media/1aee2c399c1f5f73177c.webp",
+        "bytes": 63214,
+        "sha256": "1aee2c399c1f5f73177c016c23b843bf77e258e664ee415fc555d28582b50d08"
+      },
+      {
+        "path": "rural/media/1c840017f5bcc3b085cf.webp",
+        "bytes": 87362,
+        "sha256": "1c840017f5bcc3b085cfcddc25310be5d9b474b776b97cb11b86bf146e099430"
+      },
+      {
+        "path": "rural/media/3008b3565ba6b144414f.webp",
+        "bytes": 56102,
+        "sha256": "3008b3565ba6b144414f3b1283fc3d6d1c0e1397861551750289d664d59c3d06"
+      },
+      {
+        "path": "rural/media/34e495bf465f1f4dd21f.webp",
+        "bytes": 53738,
+        "sha256": "34e495bf465f1f4dd21f9bf8f8e4e1aba4ce0039a40250a559cf4eb4c155f6b0"
+      },
+      {
+        "path": "rural/media/3dfc49c4328011080eeb.webp",
+        "bytes": 69616,
+        "sha256": "3dfc49c4328011080eebf84eb89aa3a25645bd2afbaed5d99287a8c3fdfc849e"
+      },
+      {
+        "path": "rural/media/41bb81ffef11cdf8b273.webp",
+        "bytes": 484636,
+        "sha256": "41bb81ffef11cdf8b273a1071127875cae4e810cf2dc508b46aaa91d6db98fc8"
+      },
+      {
+        "path": "rural/media/44b1ad20f87c04de79f1.webp",
+        "bytes": 51500,
+        "sha256": "44b1ad20f87c04de79f1a94dc188bf6d044a56b18abb7537a7a3fe3cc9318fa4"
+      },
+      {
+        "path": "rural/media/4977b3482bc62281530a.webp",
+        "bytes": 40208,
+        "sha256": "4977b3482bc62281530aab592a6d89c08d4e817bb43dee079bba2ea0f108fc57"
+      },
+      {
+        "path": "rural/media/4aa5137ed230bcc77805.webp",
+        "bytes": 57384,
+        "sha256": "4aa5137ed230bcc77805381f20da91e1fc78a7090b51dfd91af8928857f0a3c5"
+      },
+      {
+        "path": "rural/media/4c41f7abd7acc108ef97.webp",
+        "bytes": 43178,
+        "sha256": "4c41f7abd7acc108ef97db73bd83881c8ad3214a99e87377a021a68d4b2e411d"
+      },
+      {
+        "path": "rural/media/4f1daf52ca4eb4ec4e86.webp",
+        "bytes": 72210,
+        "sha256": "4f1daf52ca4eb4ec4e86457272352bfde136029fd74ef545bcee59d77a1d54a1"
+      },
+      {
+        "path": "rural/media/4f6caca1c6a2eee43cad.webp",
+        "bytes": 20524,
+        "sha256": "4f6caca1c6a2eee43cadda80deddc16a3f9aa4d02f1e69f2149f28e260417f07"
+      },
+      {
+        "path": "rural/media/52a9a8582330298c34ec.webp",
+        "bytes": 53974,
+        "sha256": "52a9a8582330298c34ecf6984b066d995b8ca05538d8f531527380310422c3d7"
+      },
+      {
+        "path": "rural/media/53f342acc4de003c04ea.webp",
+        "bytes": 57428,
+        "sha256": "53f342acc4de003c04ea0890610eedad79f2ce972fe72c92303ba098be12ef4d"
+      },
+      {
+        "path": "rural/media/54ed9ede5f48cf2837c0.webp",
+        "bytes": 133282,
+        "sha256": "54ed9ede5f48cf2837c0d584fd192277e8aa3b96088a36dc0fb209dcffc4bb3e"
+      },
+      {
+        "path": "rural/media/6084ebd0714d7f9858f2.webp",
+        "bytes": 33608,
+        "sha256": "6084ebd0714d7f9858f21e4b90230d45d35160292c4db325f5c3d3d0c8f8788d"
+      },
+      {
+        "path": "rural/media/684b46c492e1f8185db5.webp",
+        "bytes": 83322,
+        "sha256": "684b46c492e1f8185db5d2842d02edaabba0555ccd50ef92ef76fbce92f6f9cf"
+      },
+      {
+        "path": "rural/media/75259d7bd23fe9ad8f9f.webp",
+        "bytes": 43174,
+        "sha256": "75259d7bd23fe9ad8f9f016a5560f8d7d631b7c40e06579cc86197d54704d12c"
+      },
+      {
+        "path": "rural/media/790700355416184fffc0.webp",
+        "bytes": 54100,
+        "sha256": "790700355416184fffc090125f054aae7b4f75887b9a5059fda09bcdd09c921b"
+      },
+      {
+        "path": "rural/media/79108486a9667fe88891.webp",
+        "bytes": 39608,
+        "sha256": "79108486a9667fe88891ac2c6ec83079a69be733ce31e269e79bb38c7b04846b"
+      },
+      {
+        "path": "rural/media/7fcc835f337345c74a01.webp",
+        "bytes": 45564,
+        "sha256": "7fcc835f337345c74a01df77857a2365bcf72f8a851bde1a09cafdcf6df1f2c0"
+      },
+      {
+        "path": "rural/media/8038dbf74adbedb9c753.webp",
+        "bytes": 66994,
+        "sha256": "8038dbf74adbedb9c753941dc77da2e2f53cf6402d43229a0855d468a62271fb"
+      },
+      {
+        "path": "rural/media/8178c95bd43787b78b70.webp",
+        "bytes": 80648,
+        "sha256": "8178c95bd43787b78b70fe904a2a108af0e6631d61cee8e3e987956eab54044c"
+      },
+      {
+        "path": "rural/media/82955a5ec41150550603.webp",
+        "bytes": 58122,
+        "sha256": "82955a5ec4115055060367553de9d74d1c85372069c6faf035bac2d1d0f26364"
+      },
+      {
+        "path": "rural/media/84ca4267dea629a5aafa.webp",
+        "bytes": 37458,
+        "sha256": "84ca4267dea629a5aafa2d1fe9a3d682aacd6474d9b468db174acc4006c556e7"
+      },
+      {
+        "path": "rural/media/85d5da8806cef141d318.webp",
+        "bytes": 58034,
+        "sha256": "85d5da8806cef141d31888d37a981ea2c9399001c8ef5964a40e2fbc9f52d69e"
+      },
+      {
+        "path": "rural/media/8ee13e35196b4e53d65b.webp",
+        "bytes": 68730,
+        "sha256": "8ee13e35196b4e53d65b82d5a6e66dc10d76e443f62554efdd90ccb1ba5e8107"
+      },
+      {
+        "path": "rural/media/90ef3a2b6d1594707fd5.webp",
+        "bytes": 61220,
+        "sha256": "90ef3a2b6d1594707fd5fc08823edaba9fb6e9ceebf0b4c3a1fc7d5d38bf05f5"
+      },
+      {
+        "path": "rural/media/93dd2b109bbcd82c9f80.webp",
+        "bytes": 60808,
+        "sha256": "93dd2b109bbcd82c9f80a938f0576f01b0960529a9fbbd666bf652e435068ed4"
+      },
+      {
+        "path": "rural/media/97ad81660585ab95f214.webp",
+        "bytes": 25740,
+        "sha256": "97ad81660585ab95f214490988cc3deecf7f01220e09137cea66523f14f290c7"
+      },
+      {
+        "path": "rural/media/9e93b199eebf932b9af3.webp",
+        "bytes": 43324,
+        "sha256": "9e93b199eebf932b9af38674b28ee33d3b5d61e6ae1d6ec58394814c9c4dfd3c"
+      },
+      {
+        "path": "rural/media/a0ed12895712e36ae9e6.webp",
+        "bytes": 62040,
+        "sha256": "a0ed12895712e36ae9e63f71d0df5f36f684dd179dbbdc5b19eedf0d16822a7f"
+      },
+      {
+        "path": "rural/media/a9a251265fafd4f6919c.webp",
+        "bytes": 35708,
+        "sha256": "a9a251265fafd4f6919c6f05b33203f8c44c8fc596f889c7af0756b09c52ebdb"
+      },
+      {
+        "path": "rural/media/aa1f0f869a9ef9df2c62.webp",
+        "bytes": 74562,
+        "sha256": "aa1f0f869a9ef9df2c621bd8eaa6f7a17f52d3303cd355dbfced6856dad1191f"
+      },
+      {
+        "path": "rural/media/ac5c13001978271eb147.webp",
+        "bytes": 56552,
+        "sha256": "ac5c13001978271eb14729253ddca0b01971424c4b9d0d2297cc3cfc1b8cc60a"
+      },
+      {
+        "path": "rural/media/b52601394984b4aac324.webp",
+        "bytes": 52012,
+        "sha256": "b52601394984b4aac324b72424fc7c503d0ef57e31afd428eb1e78de5ca3c6c7"
+      },
+      {
+        "path": "rural/media/bbe982b9745edbcc6d46.webp",
+        "bytes": 97364,
+        "sha256": "bbe982b9745edbcc6d467b208b6bd27b7c4490c61c1954481285a450372b2d9c"
+      },
+      {
+        "path": "rural/media/c3c3de82a6d4944851c8.webp",
+        "bytes": 95282,
+        "sha256": "c3c3de82a6d4944851c89c55a4964aed62d974652c62a63b50f27f23f30d2bd2"
+      },
+      {
+        "path": "rural/media/c3dd79db6a4550fef734.webp",
+        "bytes": 52444,
+        "sha256": "c3dd79db6a4550fef734a13c68a625193a636e9369e48ab7c297d7f8f776695f"
+      },
+      {
+        "path": "rural/media/dd99db5aefb1e2ec44fb.webp",
+        "bytes": 6214,
+        "sha256": "dd99db5aefb1e2ec44fbba8972ee75e76ebbafe4ebac974a53c6c2ef35bfa7d1"
+      },
+      {
+        "path": "rural/media/e0acc84f64e06101a1c5.webp",
+        "bytes": 96498,
+        "sha256": "e0acc84f64e06101a1c5de615e86c85eb89be8ed8d594a442545430885d1bb58"
+      },
+      {
+        "path": "rural/media/e2982a69e94ca23c4d21.webp",
+        "bytes": 42532,
+        "sha256": "e2982a69e94ca23c4d21e5858324fa4b5495dc874327ce2704a9481a6400e717"
+      },
+      {
+        "path": "rural/media/e3ce4a7f389a9a0e4023.webp",
+        "bytes": 18810,
+        "sha256": "e3ce4a7f389a9a0e40237e9794eb5bb2e240a93d515bf7e192784f1ff3bc7d0a"
+      },
+      {
+        "path": "rural/media/e66e8c0f933618c711ed.webp",
+        "bytes": 63754,
+        "sha256": "e66e8c0f933618c711ed1baf3a13385ecee539eed9a7c86634f89463f5831dc9"
+      },
+      {
+        "path": "rural/media/ea00df56349b5a8ec7d5.webp",
+        "bytes": 47798,
+        "sha256": "ea00df56349b5a8ec7d5f1edac2c48bab2195e796a95636cc032dc3347d5da7f"
+      },
+      {
+        "path": "rural/media/eaeec81d10d6f055c373.webp",
+        "bytes": 53636,
+        "sha256": "eaeec81d10d6f055c373e90433782ed2d3e6cf4da918fe0c8a35b6af5b85ecf2"
+      },
+      {
+        "path": "rural/media/ec4d3cb87eb6a9228dc6.webp",
+        "bytes": 44602,
+        "sha256": "ec4d3cb87eb6a9228dc6262a33c4ce2e0041a7603c5d3cddaf08106ac2fb3aa5"
+      },
+      {
+        "path": "rural/media/f16b4864b19a940f5fc1.webp",
+        "bytes": 52066,
+        "sha256": "f16b4864b19a940f5fc14388395403b1195181a2053a5164604a32af90a7ad3a"
+      },
+      {
+        "path": "rural/media/f78bce940d026b94df2a.webp",
+        "bytes": 70674,
+        "sha256": "f78bce940d026b94df2a7cd6e40b7e76f3c0c6f1e3884eef9f360b14526e4ce3"
+      },
+      {
+        "path": "rural/media/fc28960ab22b64fb3baa.webp",
+        "bytes": 39988,
+        "sha256": "fc28960ab22b64fb3baa6077c477331935c0466ffbd32213f5acdad2b0c3e501"
+      },
+      {
+        "path": "rural/media/fe44b10edd5a243dd32e.webp",
+        "bytes": 59282,
+        "sha256": "fe44b10edd5a243dd32ef6173079626609af4ef88654bb5ce9d20c8ce55897db"
+      },
+      {
+        "path": "rural/media/ff673a527b79545b1d12.webp",
+        "bytes": 78312,
+        "sha256": "ff673a527b79545b1d122a61f1bae3d1c0752a993a258d87137e95aab6907b92"
+      }
+    ]
+  },
+  {
+    "key": "somali/0850e6b0993c7a389733.mp3",
+    "parts": 2,
+    "files": [
+      {
+        "path": "somali/media/0850e6b0993c7a389733.mp3",
+        "bytes": 23355907,
+        "sha256": "0850e6b0993c7a3897336faabdba5d16f2204c7af0d3a811d9c1f6b4cc86c4a4"
+      }
+    ]
+  },
+  {
+    "key": "somali/d866df7cce8aa2ec8fc6.mp3",
+    "parts": 3,
+    "files": [
+      {
+        "path": "somali/media/d866df7cce8aa2ec8fc6.mp3",
+        "bytes": 35033709,
+        "sha256": "d866df7cce8aa2ec8fc63666045c5268c432ecf1b05828c0e5f8c7d61c0a438a"
+      }
+    ]
+  },
+  {
+    "key": "somali/visuals",
+    "parts": 1,
+    "files": [
+      {
+        "path": "somali/media/0160dec85a20fa9d9ea8.webp",
+        "bytes": 70346,
+        "sha256": "0160dec85a20fa9d9ea877f88b122672cf71da86ffeaa868df6362078298548d"
+      },
+      {
+        "path": "somali/media/024e05d19352fb30aaaa.webp",
+        "bytes": 53162,
+        "sha256": "024e05d19352fb30aaaa62b86a1b2c08b0dcd54a400ed0e21ddc7f34393c3f2d"
+      },
+      {
+        "path": "somali/media/064c08f580966627d17c.webp",
+        "bytes": 51654,
+        "sha256": "064c08f580966627d17c47f0e729c9aecb2c7f9c4af80e6c5dd9c87f70eca501"
+      },
+      {
+        "path": "somali/media/069305e3efbb53ee33f2.webp",
+        "bytes": 75404,
+        "sha256": "069305e3efbb53ee33f2c6622dc63893fe239c54fe05c2c855af745b5d9058a5"
+      },
+      {
+        "path": "somali/media/074a4308652910e7badc.webp",
+        "bytes": 38816,
+        "sha256": "074a4308652910e7badccbc2c9bf2846d7f09f2fbd144248271d8538adc09096"
+      },
+      {
+        "path": "somali/media/089fb99053a72536d202.webp",
+        "bytes": 88860,
+        "sha256": "089fb99053a72536d20298c0104182dbdc67b96fba64e6842fcb3039f2aaee4a"
+      },
+      {
+        "path": "somali/media/0cc77729ea3d443ea8bd.webp",
+        "bytes": 311336,
+        "sha256": "0cc77729ea3d443ea8bd8c58a82d54a68cca765717b3bd0f51a07f1965ba27dc"
+      },
+      {
+        "path": "somali/media/0e1c859c0a8ca67ceac1.webp",
+        "bytes": 54782,
+        "sha256": "0e1c859c0a8ca67ceac1958cd4b1a673b31b9ee995d725c3704fc469577340eb"
+      },
+      {
+        "path": "somali/media/10150b4a1cf48fb2c01e.webp",
+        "bytes": 60756,
+        "sha256": "10150b4a1cf48fb2c01e48931234c2e2b5c2dcee65db9630672915b313c66b4e"
+      },
+      {
+        "path": "somali/media/12625e736bb0d6f368b3.jpg",
+        "bytes": 205965,
+        "sha256": "12625e736bb0d6f368b3afeeb68f1fbb04106643d7b7b549c47add9047044cca"
+      },
+      {
+        "path": "somali/media/12d7dda207f566880aca.webp",
+        "bytes": 63294,
+        "sha256": "12d7dda207f566880aca2599febaa14595fd8f4ec70165ca494abe576b9325c1"
+      },
+      {
+        "path": "somali/media/1a6c8e67c47f341523f2.webp",
+        "bytes": 67176,
+        "sha256": "1a6c8e67c47f341523f29012e3cf50a0120b8bc337a395636897aef4a8333055"
+      },
+      {
+        "path": "somali/media/1fe86266ce896b9376cc.webp",
+        "bytes": 64698,
+        "sha256": "1fe86266ce896b9376cc11c0248e80c4bb18553bb893dca7ed09052aecff278d"
+      },
+      {
+        "path": "somali/media/20bca690fda70441a0af.webp",
+        "bytes": 88592,
+        "sha256": "20bca690fda70441a0afb50981659af3ac48839b77f4bca9c624267efbd4d1c8"
+      },
+      {
+        "path": "somali/media/221fcfb94f46d8f99b64.webp",
+        "bytes": 261026,
+        "sha256": "221fcfb94f46d8f99b64b9a6fc4f2a2e9abd0e8f7592f872c0a6dc87641d9b73"
+      },
+      {
+        "path": "somali/media/253e4098a5dda3505e02.webp",
+        "bytes": 35946,
+        "sha256": "253e4098a5dda3505e02dbdc8c2fb8392d971afd743d24879a42b54e1729747a"
+      },
+      {
+        "path": "somali/media/266f0997c2cb0b0dc252.webp",
+        "bytes": 39054,
+        "sha256": "266f0997c2cb0b0dc2527d3c4c141e0dac5bd6d096b1d406dff173eb61dd4257"
+      },
+      {
+        "path": "somali/media/2da84e9ee4b69fad6dfb.webp",
+        "bytes": 311804,
+        "sha256": "2da84e9ee4b69fad6dfb67bea3aee3026221821e1a180d95e72f8681c445cef5"
+      },
+      {
+        "path": "somali/media/2f7b05f5b83e4edee66f.webp",
+        "bytes": 216526,
+        "sha256": "2f7b05f5b83e4edee66f63ebda397fd9e1818cc9276fb30628bde9acaf502c21"
+      },
+      {
+        "path": "somali/media/310d78ae348582ad2dad.webp",
+        "bytes": 83778,
+        "sha256": "310d78ae348582ad2dad4022249739100bb04af54adc0200fe25d7e1e5a60263"
+      },
+      {
+        "path": "somali/media/31fbb809148bc94342ab.webp",
+        "bytes": 55258,
+        "sha256": "31fbb809148bc94342aba9b4b7d058631f7d0d737622693e00870fb3da7704d6"
+      },
+      {
+        "path": "somali/media/3390922554170f23104d.webp",
+        "bytes": 54896,
+        "sha256": "3390922554170f23104df8896624f125f42245c2fd0c2962afe52fb229bb8ab2"
+      },
+      {
+        "path": "somali/media/3565cea04fe5b12ad5b0.webp",
+        "bytes": 56990,
+        "sha256": "3565cea04fe5b12ad5b0eae443f6edcea7684199d1896050a18e4740968d6370"
+      },
+      {
+        "path": "somali/media/371b808842277268f4c9.jpg",
+        "bytes": 44682,
+        "sha256": "371b808842277268f4c9d8d0c3850a4d1beaecda7f2c4aa64019e8961c7d9372"
+      },
+      {
+        "path": "somali/media/388cfc4a5194bb3e81c3.webp",
+        "bytes": 80032,
+        "sha256": "388cfc4a5194bb3e81c37451dbda3160e872467053a437858dac0b8f1736c1cf"
+      },
+      {
+        "path": "somali/media/3be3d938370939e14727.webp",
+        "bytes": 875826,
+        "sha256": "3be3d938370939e14727596f6d9006d359c7a18d82f3c946876025c63186483f"
+      },
+      {
+        "path": "somali/media/3be5ee2a7f5a1a277911.webp",
+        "bytes": 73582,
+        "sha256": "3be5ee2a7f5a1a2779115645ce2f2379ad70b590eb5d68e3527478f3e361b9e5"
+      },
+      {
+        "path": "somali/media/3c576c211ee21a30dcd1.webp",
+        "bytes": 70496,
+        "sha256": "3c576c211ee21a30dcd1588b401855ada7d08344d569d1604451d082766ed925"
+      },
+      {
+        "path": "somali/media/3d7dc30c97b5f1dce6f2.webp",
+        "bytes": 61088,
+        "sha256": "3d7dc30c97b5f1dce6f2fec92be32c70234ff2becc5298062bfe46cf3dc8db5f"
+      },
+      {
+        "path": "somali/media/3eec8ffc8e62002930c3.webp",
+        "bytes": 51522,
+        "sha256": "3eec8ffc8e62002930c37f1fa9d65fd4f48e7a6267380ee40f5b9de86514850a"
+      },
+      {
+        "path": "somali/media/49a46f5d48a53bcf578b.webp",
+        "bytes": 41486,
+        "sha256": "49a46f5d48a53bcf578b3fe6f1550ba949883882d64140fcb58c9306342dc942"
+      },
+      {
+        "path": "somali/media/4a1b3d6b38eaf2c49a64.webp",
+        "bytes": 38580,
+        "sha256": "4a1b3d6b38eaf2c49a644877843d05a2df28886d2bafe53f97ea7a2d78d28621"
+      },
+      {
+        "path": "somali/media/4a7c1b4f5c77250067c8.webp",
+        "bytes": 95348,
+        "sha256": "4a7c1b4f5c77250067c8423075e0847fb6d928cd20c4d5d0c0850cf734b6329d"
+      },
+      {
+        "path": "somali/media/4b41ebf8d7382f4c89f8.jpg",
+        "bytes": 177134,
+        "sha256": "4b41ebf8d7382f4c89f8593487fb89bee5a1a15ade075a5b1ca3c69158ce19e6"
+      },
+      {
+        "path": "somali/media/4c22402d16d5bd00614f.webp",
+        "bytes": 47638,
+        "sha256": "4c22402d16d5bd00614f80fd050f553aa92bfd5d28b14502bef32e49b6ab266d"
+      },
+      {
+        "path": "somali/media/5081de910cd87d5a2a48.webp",
+        "bytes": 424122,
+        "sha256": "5081de910cd87d5a2a48d3466891fc5666dea9708e2593c04076ba383f0ea5f7"
+      },
+      {
+        "path": "somali/media/5852a6873d455048a607.webp",
+        "bytes": 55378,
+        "sha256": "5852a6873d455048a607a039f52ed7e5b52a3e983e3a33ddee79cfb2a5553210"
+      },
+      {
+        "path": "somali/media/58df5dc178796f4ec6b0.webp",
+        "bytes": 45696,
+        "sha256": "58df5dc178796f4ec6b0c69af1b0be170990c97f530502ec9e52c4efcba83208"
+      },
+      {
+        "path": "somali/media/5926f778b16edd9ef3a3.webp",
+        "bytes": 48634,
+        "sha256": "5926f778b16edd9ef3a33c3b7eb6ecddf4d9368a8d1cbb1435e8535efdc0e5e2"
+      },
+      {
+        "path": "somali/media/5937f41bf6806ca468c8.webp",
+        "bytes": 53482,
+        "sha256": "5937f41bf6806ca468c81d14c90500033161fd80d9996bbf78940ef2b96a78a7"
+      },
+      {
+        "path": "somali/media/593e68a6ba37ed87b7a8.jpg",
+        "bytes": 129625,
+        "sha256": "593e68a6ba37ed87b7a8c64fd4a24f40b73004586a97714ef9d0a89e4a6aca05"
+      },
+      {
+        "path": "somali/media/5dc5e6da9a3260e79805.webp",
+        "bytes": 61534,
+        "sha256": "5dc5e6da9a3260e79805881ffbe39d15bfd4990fa0b83e047ea752bc8212e673"
+      },
+      {
+        "path": "somali/media/61d516b29da0b2a31251.webp",
+        "bytes": 87290,
+        "sha256": "61d516b29da0b2a312517cec4934dc4b59b4243d42067d13d36f681bc58ef14e"
+      },
+      {
+        "path": "somali/media/6c0351e96f85bd10bd6d.webp",
+        "bytes": 331060,
+        "sha256": "6c0351e96f85bd10bd6de1456b50953974b2da6a97e49bf86c6d91b4eb09e34c"
+      },
+      {
+        "path": "somali/media/6f2e7c3913d3dde3e94e.webp",
+        "bytes": 68176,
+        "sha256": "6f2e7c3913d3dde3e94e10032009b0f6966f2bd3b03e262ed5344f47b6e6682c"
+      },
+      {
+        "path": "somali/media/71e33d846a7c44fa64f3.webp",
+        "bytes": 59232,
+        "sha256": "71e33d846a7c44fa64f37650d5c8d9385374373486f4c39684186c549f10095c"
+      },
+      {
+        "path": "somali/media/71e9b8a98650c8066b3e.webp",
+        "bytes": 40866,
+        "sha256": "71e9b8a98650c8066b3e6b858a83e17d8664a34555977a12c1fd7e04d6c0009c"
+      },
+      {
+        "path": "somali/media/73357cf9a6bd153013e7.webp",
+        "bytes": 1030398,
+        "sha256": "73357cf9a6bd153013e70c565c2c7731ceb0d6c17c36cacae529ae2ccc673240"
+      },
+      {
+        "path": "somali/media/75fdad4c6ecb06bedd0b.webp",
+        "bytes": 407240,
+        "sha256": "75fdad4c6ecb06bedd0b4a95d0730391a75a7ba98a98d8bee3991f8dfd5b05b3"
+      },
+      {
+        "path": "somali/media/7a213f6679883785f5e3.webp",
+        "bytes": 30362,
+        "sha256": "7a213f6679883785f5e36cc4ac135b4a2e4c584c8a717ee3ac2b5f4302b4662f"
+      },
+      {
+        "path": "somali/media/8002ab91d09657bcda28.webp",
+        "bytes": 62438,
+        "sha256": "8002ab91d09657bcda28158821a62e8d7938135914917e7f53a3f248e3389f67"
+      },
+      {
+        "path": "somali/media/858c034715b2b828df8d.webp",
+        "bytes": 68882,
+        "sha256": "858c034715b2b828df8d3fdda9b5e9811306b8175e3e543c2e2e63f43873c83a"
+      },
+      {
+        "path": "somali/media/8f8e246314df99d1c0de.webp",
+        "bytes": 59814,
+        "sha256": "8f8e246314df99d1c0de42ef063d0a83afe240df1863a4a8092ef6fed7782a18"
+      },
+      {
+        "path": "somali/media/90f863fe06c9064807f5.jpg",
+        "bytes": 212459,
+        "sha256": "90f863fe06c9064807f5befd2af06a7a3c7f302a5b0c56b1d60a42d7d4fde4b5"
+      },
+      {
+        "path": "somali/media/91a24f83e7e5ce980892.webp",
+        "bytes": 438588,
+        "sha256": "91a24f83e7e5ce98089258a136ac1af397afb8bf19571b35580b49e1ce4c106b"
+      },
+      {
+        "path": "somali/media/93983e66e6f6e64618c7.webp",
+        "bytes": 441076,
+        "sha256": "93983e66e6f6e64618c71513c44c99db3492ef9d271191faafc2ff8884ba19ba"
+      },
+      {
+        "path": "somali/media/95ce674e38fa2c8f28f4.webp",
+        "bytes": 67548,
+        "sha256": "95ce674e38fa2c8f28f4832fc98f216e42a729d3d1d41377e6e9ead439f0b58c"
+      },
+      {
+        "path": "somali/media/9c6dc39a8fdee37eb4c5.webp",
+        "bytes": 134676,
+        "sha256": "9c6dc39a8fdee37eb4c59ad1032064e99ea33554bf64315dcbc04e9b176fea01"
+      },
+      {
+        "path": "somali/media/a0858f896c90d346ac0e.webp",
+        "bytes": 78672,
+        "sha256": "a0858f896c90d346ac0e2ac667b81aba4073f18ae3a64de51161858c25d7112f"
+      },
+      {
+        "path": "somali/media/a142ddbf079f80ca70d5.webp",
+        "bytes": 53588,
+        "sha256": "a142ddbf079f80ca70d5f4cb1951e3d734465d6a8aa456786a2b97296a3df2a4"
+      },
+      {
+        "path": "somali/media/a481588511f5d3da780f.webp",
+        "bytes": 111880,
+        "sha256": "a481588511f5d3da780f260514cb4f517e33aa67ebaf9c30ac28c9f5c0c2b38f"
+      },
+      {
+        "path": "somali/media/a51641827ab436945a0c.webp",
+        "bytes": 63434,
+        "sha256": "a51641827ab436945a0cc0b55340ed3ccf063275783b6cf6fd1903077ea990e8"
+      },
+      {
+        "path": "somali/media/a6a2213a7061a8ddf820.webp",
+        "bytes": 50048,
+        "sha256": "a6a2213a7061a8ddf8203a6b1674ac649aac40ce23ce64a5a0ea136ba7f9fa38"
+      },
+      {
+        "path": "somali/media/a6a531e78e1f05722214.webp",
+        "bytes": 37860,
+        "sha256": "a6a531e78e1f0572221426b4626228be4d9a69f9cd9e314d196bf36468cd0a87"
+      },
+      {
+        "path": "somali/media/a8060753ccc7c94183f9.webp",
+        "bytes": 59258,
+        "sha256": "a8060753ccc7c94183f941712fd19e26d64c6dba29cbe3a65d036b0db9985355"
+      },
+      {
+        "path": "somali/media/ab8d00ed5dbca1e2a104.webp",
+        "bytes": 327414,
+        "sha256": "ab8d00ed5dbca1e2a1046c94669ef1aaed8d79abdadb4fbc438b8985b45c3138"
+      },
+      {
+        "path": "somali/media/abce971b1782bd48256d.webp",
+        "bytes": 64754,
+        "sha256": "abce971b1782bd48256d3efabd313da276542fc7ec14367e13f077058392ab3b"
+      },
+      {
+        "path": "somali/media/ac525f53bdb30cc8b445.webp",
+        "bytes": 109852,
+        "sha256": "ac525f53bdb30cc8b44583b7429afae1c3b9cdda1c7503df55e1ee54522f8609"
+      },
+      {
+        "path": "somali/media/b0ded065b2264e59d3a7.webp",
+        "bytes": 57996,
+        "sha256": "b0ded065b2264e59d3a7c270813c916cacd80f465dbec7238fddec6e65300846"
+      },
+      {
+        "path": "somali/media/b2b4dbedfdc0cc2bdddd.webp",
+        "bytes": 46590,
+        "sha256": "b2b4dbedfdc0cc2bddddf0899a793d95bb916b036568857a122e8a8d2b56e581"
+      },
+      {
+        "path": "somali/media/b86a42701bce312f1e4a.webp",
+        "bytes": 49146,
+        "sha256": "b86a42701bce312f1e4afc2879612c4095da09d7774edbbe209c991b6b68fad0"
+      },
+      {
+        "path": "somali/media/bf778ccfde04d19300a6.webp",
+        "bytes": 340086,
+        "sha256": "bf778ccfde04d19300a664e7102fa73da19655e7ec8ba865db4a541c57b59820"
+      },
+      {
+        "path": "somali/media/c8aca3e6efe2305287bf.webp",
+        "bytes": 58830,
+        "sha256": "c8aca3e6efe2305287bf8961c19c856ca24bafd9fa3a7c8a89125aeea6696182"
+      },
+      {
+        "path": "somali/media/ca8a1c11f946803ddfe2.jpg",
+        "bytes": 253263,
+        "sha256": "ca8a1c11f946803ddfe23996629f6a27cc6467337e26f670f9606cb3534ac123"
+      },
+      {
+        "path": "somali/media/cdc83b27ee01281b4661.webp",
+        "bytes": 39404,
+        "sha256": "cdc83b27ee01281b46613ac693e6d12bb175d9be65288816f568488d1d49d3b2"
+      },
+      {
+        "path": "somali/media/d87ba45b3b30a08dcc58.webp",
+        "bytes": 62498,
+        "sha256": "d87ba45b3b30a08dcc5822c15a2d783653d2bc4578a27cff4cab7d5c8b70bdcb"
+      },
+      {
+        "path": "somali/media/dcbe64d7cc7500bf6195.webp",
+        "bytes": 754978,
+        "sha256": "dcbe64d7cc7500bf6195e64e31a4603d35e1dfa7d541ac4720a70585fa849bd4"
+      },
+      {
+        "path": "somali/media/dcdacb082c192ec7f164.webp",
+        "bytes": 31162,
+        "sha256": "dcdacb082c192ec7f16472c692d71706ec2fe4286fab33697b7f0e4921baafa0"
+      },
+      {
+        "path": "somali/media/dd99db5aefb1e2ec44fb.webp",
+        "bytes": 6214,
+        "sha256": "dd99db5aefb1e2ec44fbba8972ee75e76ebbafe4ebac974a53c6c2ef35bfa7d1"
+      },
+      {
+        "path": "somali/media/e211d0faebad4114e522.jpg",
+        "bytes": 147084,
+        "sha256": "e211d0faebad4114e52227d8094d8e040992c8e1e3574e4413e78a843fce6f4b"
+      },
+      {
+        "path": "somali/media/e83e2d9bce7a2a2c8f45.webp",
+        "bytes": 69346,
+        "sha256": "e83e2d9bce7a2a2c8f45f5e44aa12a01af059fd5caf3457b552e5c692a1175aa"
+      },
+      {
+        "path": "somali/media/e8c9b108e0c42951b833.webp",
+        "bytes": 392308,
+        "sha256": "e8c9b108e0c42951b8334f1c14cf4b52710d92740cd6843035e8ed0cc5960bc1"
+      },
+      {
+        "path": "somali/media/eb1024e7cbe9c59b5e82.webp",
+        "bytes": 702566,
+        "sha256": "eb1024e7cbe9c59b5e82e6b7243393c10002d274f5985dd8ca233533dd20b865"
+      },
+      {
+        "path": "somali/media/ec444072896a09beee65.jpg",
+        "bytes": 216350,
+        "sha256": "ec444072896a09beee65a8ca37efbedc8cc2956a6d1dcddf8e67195a4c9ee4b4"
+      },
+      {
+        "path": "somali/media/f5cb3b26ef4e79e0faa9.webp",
+        "bytes": 27538,
+        "sha256": "f5cb3b26ef4e79e0faa93ba5122d9d60fa242c6303fb12ecc5d1c01d816126aa"
+      },
+      {
+        "path": "somali/media/f6f2deaa7310fef2debc.webp",
+        "bytes": 25246,
+        "sha256": "f6f2deaa7310fef2debc2e2c684049affc7f38563c79e7c1c52e006f6af311ed"
+      },
+      {
+        "path": "somali/media/f793aa572f912bb3c88c.webp",
+        "bytes": 55922,
+        "sha256": "f793aa572f912bb3c88cdd434292c5d7121802dab03a3e754300e5230971c105"
+      },
+      {
+        "path": "somali/media/f93c8503a9ccdf5f593f.webp",
+        "bytes": 54042,
+        "sha256": "f93c8503a9ccdf5f593f677f489f794edde9a4b883cf775684bb0b4a81e4fd58"
+      },
+      {
+        "path": "somali/media/fa25655b6eeb4d5ddb4a.webp",
+        "bytes": 54106,
+        "sha256": "fa25655b6eeb4d5ddb4af07313aac9b80f39f0844c80e020fb78b3e9f69a8f11"
+      },
+      {
+        "path": "somali/media/fb235c63406183a6d728.webp",
+        "bytes": 56982,
+        "sha256": "fb235c63406183a6d728122e0b9b2c3f4833399bc8563d528c9be3a3cec37049"
+      },
+      {
+        "path": "somali/media/ffd0cef0b1d1e862007e.webp",
+        "bytes": 71016,
+        "sha256": "ffd0cef0b1d1e862007e512c9160888f59ec77a1e6ac07a298f1245611760f0b"
+      }
+    ]
+  }
+]

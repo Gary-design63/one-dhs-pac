@@ -181,6 +181,21 @@ function readingText(body){
  return /^#{1,5}\s/.test(str)?'<h4>'+str.replace(/^#{1,5}\s/,'')+'</h4>':'<p>'+str+'</p>'
  }).join('')
 }
+const narratedBriefs = new Map([
+ ['african-american', ['african-american', 'African American and Black Minnesotans']],
+ ['hmong', ['hmong', 'Hmong Minnesotans']],
+ ['somali', ['somali', 'Somali Minnesotans']],
+ ['minnesota', ['minnesota', 'Minnesota culture']],
+ ['rural', ['rural', 'Rural and Greater Minnesota (place, not a race)']],
+ ['american', ['racism-and-anti-racism', 'Racism and Anti-Racism']]
+]);
+function narratedBriefLink(id) {
+ const course = narratedBriefs.get(id);
+ if (!course) return '';
+ const [slug, title] = course;
+ return `<p><a href="/learning/${slug}/index.html" aria-label="Open narrated course · ${esc(title)}">Open narrated course${id === 'american' ? ' · ' + esc(title) : ''}</a></p>`;
+}
+
 function brief(b){
  if(b.gated){setView(b.title,'<div class="wrap narrow"><a href="#briefs">All cultural briefs</a><h1>'+esc(b.title)+'</h1><h2>Tribal relations and consultation</h2>'+para(window.READINGS[b.slug][0].body)+returnLink()+'</div>');return}
  const i=B.indexOf(b),data=state.brief[b.slug]??={stage:0,notes:{}},steps=['Learn','Practice','Act','Reflect'];
@@ -189,7 +204,7 @@ function brief(b){
  setView(b.title,`<div class="wrap brief">
  <nav class="crumbs" aria-label="Brief navigation"><a href="#briefs">All cultural briefs</a><span>${i+1} of 42</span>${returnLink()}</nav>
  <div class="briefhero"><div class="briefcopy"><div class="eyebrow">Minnesota communities</div>
- <h1>${esc(b.title)}</h1><button id="read" class="primary">Read the brief</button></div>
+ <h1>${esc(b.title)}</h1><button id="read" class="primary">Read the brief</button>${narratedBriefLink(b.slug)}</div>
  <button class="openphoto" aria-label="View full-size image" title="View full-size image"><img src="${pic(b)}" fetchpriority="high" width="3840" height="2160" alt="${esc(b.alt)}"><span>View full image</span></button></div>
  <div class="briefcols"><div class="guide">
  <div class="eyebrow">Conversation guide · Fictional example</div><h2>What would you ask?</h2>
