@@ -3263,5 +3263,49 @@
         "sha256": "94ed41e166cbbdbf8bf0065c9b703ea003a35ad3ae56ab6a7852b4ccf7d5c66c"
       }
     ]
+  },
+  {
+    "key": "hmong/82e4360d9109dfab8b2c.mp3",
+    "parts": 2.0,
+    "files": [
+      {
+        "path": "hmong/media/82e4360d9109dfab8b2c.mp3",
+        "bytes": 26592402,
+        "sha256": "82e4360d9109dfab8b2c725efba55b16e3a56b124a1f1056d14c34b803bab707"
+      }
+    ]
+  },
+  {
+    "key": "somali/1d93c914b2b5f352a4a8.mp3",
+    "parts": 3.0,
+    "files": [
+      {
+        "path": "somali/media/1d93c914b2b5f352a4a8.mp3",
+        "bytes": 35033709,
+        "sha256": "1d93c914b2b5f352a4a87de63a47d1fae10bb03e2a7389e85dc82841f5721f7d"
+      }
+    ]
+  },
+  {
+    "key": "minnesota/38b30518a57198ce0884.mp3",
+    "parts": 3.0,
+    "files": [
+      {
+        "path": "minnesota/media/38b30518a57198ce0884.mp3",
+        "bytes": 40781751,
+        "sha256": "38b30518a57198ce0884a9f3f0dc8be43deb0f71e691f103637891e49b1a6606"
+      }
+    ]
+  },
+  {
+    "key": "rural/f9a76650dfcbb0f5f62c.mp3",
+    "parts": 2.0,
+    "files": [
+      {
+        "path": "rural/media/f9a76650dfcbb0f5f62c.mp3",
+        "bytes": 29434501,
+        "sha256": "f9a76650dfcbb0f5f62c9ff4b4744fb6ec63251bce90dfaafa66965d09bac778"
+      }
+    ]
   }
 ]
