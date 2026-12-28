@@ -27,6 +27,7 @@ import { trainingResourceHref } from "@/lib/kb/training-resources";
 import { trainings } from "@/lib/trainings/catalog";
 import { LearningContext } from "@/components/learning-context";
 import { resourceAskHref } from "@/lib/learning/ask-links";
+import { narratedCourse } from "@/lib/learning/narrated-courses";
 import { AppliedLearning } from "@/components/applied-learning";
 import { PracticeMoment } from "@/components/practice-moment";
 import { COMMUNITY_PRACTICE_SKILL, practiceForSlug } from "@/lib/community-practice/practices";
@@ -59,6 +60,9 @@ export default async function ResourcePage({ params, searchParams }: { params: P
   if(loaded.slug!==requestedSlug)permanentRedirect(`/r/${loaded.slug}`);
   // Owner decision 2026-11-22: community readings show community content only; researchers' notes are left out.
   const community = loaded.slug.startsWith("community-");
+  const briefSlug = loaded.parent_slug || loaded.slug;
+  const course = briefSlug.startsWith("community-") ? narratedCourse(briefSlug.slice("community-".length)) : undefined;
+  const companion = course ? <p><a className="button secondary" href={course.href} aria-label={`Open narrated course · ${course.title}`}>Open narrated course{course.briefId === "american" ? ` · ${course.title}` : ""}</a></p> : null;
   // Owner rule 2026-11-18: retired leader-competency labels never show, even in text loaded before the rule.
   const labeled = { ...loaded, title: withoutRetiredLabels(loaded.title), body: withoutRetiredLabels(loaded.body), summary: withoutRetiredLabels(loaded.summary).replace(/^\s*[-*•]\s+/, "") };
   const resource = community ? { ...labeled, body: withoutResearchNotes(labeled.body), summary: withoutResearchNotes(labeled.summary) } : labeled;
@@ -113,6 +117,7 @@ export default async function ResourcePage({ params, searchParams }: { params: P
     return <div className="shell">
       <p className="crumbs"><Link href="/library?collection=minnesota-communities">Minnesota communities</Link></p>
       <h1>{resource.title}</h1>
+      {companion}
       {learningContext}
       <BlackMinnesotans />
       <details className="transcript">
@@ -144,6 +149,7 @@ export default async function ResourcePage({ params, searchParams }: { params: P
       {resource.parent_slug ? <> › <Link href={`/r/${resource.parent_slug}${sequenceQuery}`}>{resource.parent_title}</Link></> : null}
     </p>
     <PageBand title={resource.title} lead={intro.lead.trim() === resource.title.trim() ? "" : intro.lead} image={hero?.src ?? null}>{intro.rest ? <p className="reading">{intro.rest}</p> : null}</PageBand>
+    {companion}
     {resource.slug === "dc-t23-writing-a-team-agreement" && <AgreementSlips unit={currentUnit().id} />}
     {resource.slug === "dc-t14-welcoming-new-team-members" && <NewcomerConversations unit={currentUnit().id} />}
     {resource.parent_slug === "dc-t14-welcoming-new-team-members" && <p><Link href={`/r/dc-t14-welcoming-new-team-members${sequenceQuery}#newcomer-conversations`}>Use the newcomer conversations guide</Link></p>}

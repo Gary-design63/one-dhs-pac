@@ -81,6 +81,21 @@ function bindStory(b) {
  };
 }
 
+const narratedBriefs = new Map([
+ ['african-american', ['african-american', 'African American and Black Minnesotans']],
+ ['hmong', ['hmong', 'Hmong Minnesotans']],
+ ['somali', ['somali', 'Somali Minnesotans']],
+ ['minnesota', ['minnesota', 'Minnesota culture']],
+ ['rural', ['rural', 'Rural and Greater Minnesota (place, not a race)']],
+ ['american', ['racism-and-anti-racism', 'Racism and Anti-Racism']]
+]);
+function narratedBriefLink(id) {
+ const course = narratedBriefs.get(id);
+ if (!course) return '';
+ const [slug, title] = course;
+ return `<a href="/learning/${slug}/index.html" aria-label="Open narrated course · ${esc(title)}">Open narrated course${id === 'american' ? ' · ' + esc(title) : ''}</a>`;
+}
+
 function storyIntro(b) {
  const x=storyFor(b),p=byPath(x.area),denise=b.slug==='african-american';
  const lead=denise?deniseLead:('“'+x.words+'”');
@@ -94,6 +109,7 @@ function storyIntro(b) {
     <button type="button" class="primary" data-story-focus="story-title">Meet ${esc(x.name)}</button>
     <button type="button" data-story-focus="conversation-title">Conversation guide</button>
     <button type="button" id="read" data-story-focus="read-title">${denise?'Minnesota stories':b.gated?'Consultation guidance':'Community context'}</button>
+    ${narratedBriefLink(b.slug)}
     ${kellyControls(storyText(x),'Listen to the story with Kelly',storyAudio(b))}</div>
    </div>
    ${b.gated?'<div class="authority"><strong>Tribal relations and consultation</strong>'+para(window.READINGS[b.slug][0].body)+'<p>This practice story cannot establish consultation or authority to speak for a Nation.</p></div>':''}

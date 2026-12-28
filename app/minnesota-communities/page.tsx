@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { currentUnit } from "@/lib/unit";
+import { narratedCourse, narratedCoursesFor } from "@/lib/learning/narrated-courses";
 import { FEATURED_COMMUNITY_IDS, NATIVE_DEFERENCE_COMMUNITY_IDS, publishedCommunities, type CommunityEntry } from "@/lib/communities/briefs";
 
 export const dynamic = "force-dynamic";
@@ -15,13 +16,18 @@ export default async function CommunitiesPage({ searchParams }: { searchParams: 
   const query = ((await searchParams).q ?? "").trim().slice(0, 80);
   const entries = await publishedCommunities();
   const normalized = query.toLocaleLowerCase();
-  const matching = entries.filter(entry => `${entry.title} ${entry.id}`.toLocaleLowerCase().includes(normalized));
+  const companionIds = new Set(narratedCoursesFor(query).map(course => course.briefId));
+  const matching = entries.filter(entry => `${entry.title} ${entry.id}`.toLocaleLowerCase().includes(normalized) || companionIds.has(entry.id));
   const featured = FEATURED_COMMUNITY_IDS.flatMap(id => matching.filter(entry => entry.id === id));
   const more = matching.filter(entry => !FEATURED_COMMUNITY_IDS.includes(entry.id));
-  const list = (items: CommunityEntry[]) => <ul className="list">{items.map(entry => <li key={entry.id}>
-    <a href={`/learn/equity-toolkit#brief/${entry.id}`}>{entry.title}</a>
-    {NATIVE_DEFERENCE_COMMUNITY_IDS.includes(entry.id) ? <span className="meta"> (we defer to the Office of Indian Affairs and the Department of Human Services offices that handle Tribal relations and consultation)</span> : null}
-  </li>)}</ul>;
+  const list = (items: CommunityEntry[]) => <ul className="list">{items.map(entry => {
+    const course = narratedCourse(entry.id);
+    return <li key={entry.id}>
+      <a href={`/learn/equity-toolkit#brief/${entry.id}`}>{entry.title}</a>
+      {NATIVE_DEFERENCE_COMMUNITY_IDS.includes(entry.id) ? <span className="meta"> (we defer to the Office of Indian Affairs and the Department of Human Services offices that handle Tribal relations and consultation)</span> : null}
+      {course ? <p><a href={course.href} aria-label={`Open narrated course · ${course.title}`}>Open narrated course{entry.id === "american" ? ` · ${course.title}` : ""}</a></p> : null}
+    </li>;
+  })}</ul>;
   return <div className="shell">
     <p className="eyebrow">People, place, and perspective</p>
     <h1>Minnesota Communities</h1>

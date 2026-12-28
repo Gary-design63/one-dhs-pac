@@ -9,3 +9,24 @@ public/media/
 public/audio/dhs-equity-policy-and-toolkit.mp3
 data/workforce/work/
 output/
+
+# Reassembled by scripts/media/assemble-course-media.mjs
+/public/learning/african-american/media/*
+/public/learning/african-american/media/0cfa4883eb0e6b51ee7d.mp3
+/public/learning/african-american/media/59f11c54a64f1520944a.mp3
+/public/learning/hmong/media/*
+/public/learning/hmong/media/92f53735b6ee16de732d.mp3
+/public/learning/hmong/media/94026e28164fc30d63bb.mp3
+/public/learning/minnesota/media/*
+/public/learning/minnesota/media/1a2347a4c48c5ee56446.mp3
+/public/learning/minnesota/media/79ba5518f5f20d9b6117.mp3
+/public/learning/racism-and-anti-racism/Audio/Explore-Voice.mp3
+/public/learning/racism-and-anti-racism/Audio/Explore.mp3
+/public/learning/racism-and-anti-racism/Audio/Racism-and-Anti-Racism.mp3
+/public/learning/racism-and-anti-racism/media/*
+/public/learning/rural/media/*
+/public/learning/rural/media/3b84785c39be0bd8db2b.mp3
+/public/learning/rural/media/9aa21a0bf96d0c5ca000.mp3
+/public/learning/somali/media/*
+/public/learning/somali/media/0850e6b0993c7a389733.mp3
+/public/learning/somali/media/d866df7cce8aa2ec8fc6.mp3

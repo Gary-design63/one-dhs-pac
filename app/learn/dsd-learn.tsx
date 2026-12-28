@@ -1,4 +1,6 @@
 import { PageBand } from "@/components/page-band";
+import { NarratedCourses } from "@/components/NarratedCourses";
+import { narratedCoursesFor } from "@/lib/learning/narrated-courses";
 import Link from "next/link";
 import { DsdPracticeLinks } from "@/components/dsd-practice-links";
 import { guides } from "@/lib/dsd-practice/guides";
@@ -16,7 +18,7 @@ import { learningCatalog, learningCounts, pathwayCourses, COURSE_PAGE_SIZE } fro
 export type Query = Record<string, string | string[] | undefined>;
 
 export async function DsdLearn({ searchParams }: { searchParams: Promise<Query> }) {
-  if (!databaseConfigured()) return <><Unavailable what="The course catalog" /><div className="shell"><Link href="/learn/leadership">Open the leadership development program</Link></div></>;
+  if (!databaseConfigured()) return <><Unavailable what="The course catalog" /><div className="shell"><NarratedCourses /><Link href="/learn/leadership">Open the leadership development program</Link></div></>;
   const params = await searchParams;
   const value = (key: string) => typeof params[key] === "string" ? params[key] as string : "";
   const family = JOB_FAMILIES.find(f => f.id === value("family"));
@@ -31,6 +33,9 @@ export async function DsdLearn({ searchParams }: { searchParams: Promise<Query> 
   const invalid = Boolean(value("family") && !family || value("task") && !task || value("tier") && !tier || value("outcome") && !area);
   const selected = { family: family?.id, q, tier, outcome: area?.id, browse: "all" };
   const catalog = browsing ? await learningCatalog({ q, tier, outcome: area?.id, family: family?.id, page: /^\d{1,6}$/.test(value("page")) ? Number(value("page")) : 1 }) : null;
+  // The standalone recordings have no catalog tier or topic. List them once, outside its result count.
+  const narrated = !task && !area && !tier && (catalog ? catalog.page === 1 : !family && !value("view"))
+    ? narratedCoursesFor(q) : [];
   const steps = task ? await pathwayCourses(task.steps.map(s => s.slug)) : [];
   const heading = task?.title || (browsing ? area?.title || "Browse courses" : family?.title || "Learning that supports choice and belonging");
   return <div className={`shell learning-page${landing ? " learn-landing" : ""}`}>
@@ -69,14 +74,15 @@ export async function DsdLearn({ searchParams }: { searchParams: Promise<Query> 
     {landing ? <nav className="learn-practice-row" aria-labelledby="learn-practice-title"><h2 id="learn-practice-title">Disability services in practice</h2>
       <ul>{guides.slice(0, 3).map(g => <li key={g.id}><Link href={`/practice/disability/${g.id}`}>{g.title}</Link></li>)}<li><Link href="/practice/disability">All practice guides</Link></li></ul>
     </nav> : null}
+    <NarratedCourses courses={narrated} />
     {q && !area && !tier ? <LeadershipSearchResults query={q} /> : null}
     {catalog ? <section aria-labelledby="results-title">
-      <h2 id="results-title">{catalog.total} {catalog.total === 1 ? "course" : "courses"}{q ? ` matching “${q}”` : ""}</h2>
+      <h2 id="results-title">{narrated.length ? "Course catalog · " : ""}{catalog.total} {catalog.total === 1 ? "course" : "courses"}{q ? ` matching “${q}”` : ""}</h2>
       <p className="meta">{[area?.title, tier ? tierLabel(tier) : "All levels", family ? `${family.title} recommendations first` : "All roles"].filter(Boolean).join(" · ")}</p>
       <p><Link href={learningHref({ family: family?.id, browse: "all" })}>Clear filters</Link> · <Link href="/learn">Choose a role or task</Link></p>
       <details className="learning-levels"><summary>Choosing a level for your learning</summary><p>Foundational courses introduce key concepts and context. Intermediate courses focus on applying those ideas in practice. Advanced courses examine complex decisions and organizational responsibilities. Choose the level that fits what you want to learn; it does not depend on your job title.</p></details>
       {catalog.total ? <><p className="meta">Showing {(catalog.page - 1) * COURSE_PAGE_SIZE + 1}–{Math.min(catalog.page * COURSE_PAGE_SIZE, catalog.total)} of {catalog.total}</p><ul className="list">{catalog.courses.map(c => <li key={c.slug}><h3><Link href={`/r/${c.slug}`}>{c.title}</Link></h3><div>{c.tier ? <span className={`pill ${c.tier}`}>{tierLabel(c.tier)}</span> : null}{c.written_for && family ? <span className="pill">Written for {family.title}</span> : null}</div><p>{c.summary}</p></li>)}</ul>
-      <nav className="learning-pagination" aria-label="Course result pages">{catalog.page > 1 ? <Link href={learningHref({ ...selected, page: String(catalog.page - 1) })}>Previous</Link> : <span />}<span>Page {catalog.page} of {catalog.pages}</span>{catalog.page < catalog.pages ? <Link href={learningHref({ ...selected, page: String(catalog.page + 1) })}>Next</Link> : <span />}</nav></> : <p>No courses match these filters. Try a broader term or clear the filters.</p>}
+      <nav className="learning-pagination" aria-label="Course result pages">{catalog.page > 1 ? <Link href={learningHref({ ...selected, page: String(catalog.page - 1) })}>Previous</Link> : <span />}<span>Page {catalog.page} of {catalog.pages}</span>{catalog.page < catalog.pages ? <Link href={learningHref({ ...selected, page: String(catalog.page + 1) })}>Next</Link> : <span />}</nav></> : <p>{narrated.length ? "No additional courses match these filters." : "No courses match these filters. Try a broader term or clear the filters."}</p>}
     </section> : !task ? <>{family ? <LearningPathways family={family.id} /> : <>{view === "role" ? <LearningRoleFinder /> : value("view") === "task" ? <LearningPathways /> : null}</>}
       {family || view === "topic" ? <section className="learn-topics" aria-labelledby="topics-title"><h2 id="topics-title">Browse courses by topic</h2><p>Explore the full collection by subject or level. You can follow a pathway or choose an individual course that addresses your current needs.</p><ul className="cards learning-cards">{areas.filter(a => counts.some(c => c.outcome_area_id === a.id && c.count)).map(a => <li className="card" key={a.id}><h3><Link href={learningHref({ outcome: a.id, family: family?.id })}>{a.title}</Link></h3><p>{a.description}</p><span className="meta">{counts.find(c => c.outcome_area_id === a.id)?.count} courses</span></li>)}</ul><p><Link href={learningHref({ family: family?.id, browse: "all" })}>Browse all courses</Link></p></section> : null}
     </> : null}
