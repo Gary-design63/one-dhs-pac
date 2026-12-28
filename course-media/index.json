@@ -2395,7 +2395,7 @@
   },
   {
     "key": "african-american/flow-4k",
-    "parts": 21,
+    "parts": 30,
     "files": [
       {
         "path": "african-american/media/flow-0103bf8a14c6d2d702-4k.webp",
@@ -2606,7 +2606,7 @@
   },
   {
     "key": "hmong/flow-4k",
-    "parts": 12,
+    "parts": 18,
     "files": [
       {
         "path": "hmong/media/flow-1586e7760b036bdc69-4k.webp",
@@ -2712,7 +2712,7 @@
   },
   {
     "key": "somali/flow-4k",
-    "parts": 14,
+    "parts": 20,
     "files": [
       {
         "path": "somali/media/flow-0160dec85a20fa9d9e-4k.webp",
@@ -2873,7 +2873,7 @@
   },
   {
     "key": "minnesota/flow-4k",
-    "parts": 9,
+    "parts": 13,
     "files": [
       {
         "path": "minnesota/media/flow-035b374a2cd9217a42-4k.webp",
@@ -2959,7 +2959,7 @@
   },
   {
     "key": "rural/flow-4k",
-    "parts": 10,
+    "parts": 14,
     "files": [
       {
         "path": "rural/media/flow-1aee2c399c1f5f7317-4k.webp",
@@ -3090,7 +3090,7 @@
   },
   {
     "key": "racism-and-anti-racism/flow-4k",
-    "parts": 25,
+    "parts": 37,
     "files": [
       {
         "path": "racism-and-anti-racism/media/flow-0a371872b7c378c08c-4k.webp",
