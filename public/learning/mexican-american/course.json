@@ -1,0 +1,1465 @@
+{
+  "id": "mexican-american-minnesotans",
+  "title": "Mexican American Minnesotans",
+  "summary": "Explore the histories, identities, contributions and everyday service decisions of Mexican American Minnesotans, with room for each person to define what matters to them.",
+  "intro": "A map, a name, a family calendar and one missed call can each tell us where a service process needs a better question.",
+  "sourceBrief": "/r/community-mexican",
+  "cover": {
+    "src": "media/mx-flow-9dc2e57e8590170709-4k.webp",
+    "alt": "Three family members review an old family photograph and a current Saint Paul neighborhood map with an archivist.",
+    "width": 3840,
+    "height": 2160
+  },
+  "chapters": [
+    {
+      "id": "place-and-memory",
+      "title": "Place and memory",
+      "story": "The map starts too late",
+      "opening": "A local history exhibit begins with the places Mexican American Minnesotans live and work today. Someone brings a family photograph from a Minnesota beet field. Where would you begin?",
+      "narration": "A family photograph from a Minnesota beet field can be a starting point. It is not the whole story. Before anyone labels it by an occupation or a decade, ask the family what they remember and where they want the story to begin. The map might include a field, a winter address in Saint Paul, a church, a school, a neighbor, or a place that is still part of their lives.\n\nMexican Minnesotans have lived in this state for generations. Early histories include workers recruited to sugar-beet fields and canneries, families who settled in Saint Paul, and communities that built institutions of their own. The West Side Flats were cleared in the middle of the twentieth century. The congregation that became Our Lady of Guadalupe moved as the neighborhood changed. These histories help explain place, but they do not make every person’s route the same.\n\nToday’s map is broader than one neighborhood or one kind of work. Minnesota Compass estimates about two hundred thirty-two thousand people of Mexican origin in Minnesota. Roughly six in ten live in the Twin Cities and about four in ten live in Greater Minnesota. Those are population estimates, not a description of the person sitting with you. A family in Worthington, Willmar, Austin, Albert Lea, Rochester or Saint Paul may have different ties, languages and reasons for being there.\n\nThe practice story asks what to do with a photograph and a current address. A filing label can preserve one fact while leaving out the relationships that shaped where a family settled. A better first question is, “What would you like me to understand about this place?” Then listen for the route the person wants you to see. A map is useful when it gives the person room to add meaning.",
+      "beats": [
+        {
+          "image": {
+            "src": "media/mx-flow-2e00fd96a77a7d0df3-4k.webp",
+            "alt": "A preserved family photograph rests on a handwritten ledger and a map during a history review.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "A family record",
+          "text": "A photograph is evidence of a moment. The family can tell you what belongs around it.",
+          "marker": "",
+          "startAt": 0
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-157424ba7769124346-4k.webp",
+            "alt": "A snow-cleared residential street and brick storefronts on a contemporary Saint Paul neighborhood block.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Many Minnesota places",
+          "text": "The community’s present-day map includes city neighborhoods and Greater Minnesota.",
+          "marker": "Today’s map is broader than one neighborhood",
+          "startAt": 40.678
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.256,
+          "end": 2.389,
+          "text": "A family photograph from a Minnesota beet field can"
+        },
+        {
+          "start": 2.432,
+          "end": 3.029,
+          "text": "be a starting point."
+        },
+        {
+          "start": 3.499,
+          "end": 4.395,
+          "text": "It is not the whole story."
+        },
+        {
+          "start": 4.907,
+          "end": 6.9547,
+          "text": "Before anyone labels it by an occupation or a"
+        },
+        {
+          "start": 6.997,
+          "end": 9.344,
+          "text": "decade, ask the family what they remember and where"
+        },
+        {
+          "start": 9.387,
+          "end": 10.112,
+          "text": "they want the story to begin."
+        },
+        {
+          "start": 10.576,
+          "end": 12.752,
+          "text": "The map might include a field, a winter address"
+        },
+        {
+          "start": 12.838,
+          "end": 15.568,
+          "text": "in Saint Paul, a church, a school, a neighbor,"
+        },
+        {
+          "start": 15.782,
+          "end": 17.446,
+          "text": "or a place that is still part of their lives."
+        },
+        {
+          "start": 18,
+          "end": 20.219,
+          "text": "Mexican Minnesotans have lived in this state for generations."
+        },
+        {
+          "start": 20.94,
+          "end": 23.713,
+          "text": "Early histories include workers recruited to sugar-beet fields and"
+        },
+        {
+          "start": 23.756,
+          "end": 26.6998,
+          "text": "canneries, families who settled in Saint Paul, and communities"
+        },
+        {
+          "start": 26.998,
+          "end": 28.364,
+          "text": "that built institutions of their own."
+        },
+        {
+          "start": 28.952,
+          "end": 30.488,
+          "text": "The West Side Flats were cleared in the middle"
+        },
+        {
+          "start": 30.573,
+          "end": 31.384,
+          "text": "of the twentieth century."
+        },
+        {
+          "start": 31.811,
+          "end": 34.456,
+          "text": "The congregation that became Our Lady of Guadalupe moved"
+        },
+        {
+          "start": 34.627,
+          "end": 35.48,
+          "text": "as the neighborhood changed."
+        },
+        {
+          "start": 36.155,
+          "end": 38.715,
+          "text": "These histories help explain place, but they do not"
+        },
+        {
+          "start": 38.758,
+          "end": 40.251,
+          "text": "make every person’s route the same."
+        },
+        {
+          "start": 40.678,
+          "end": 43.622,
+          "text": "Today’s map is broader than one neighborhood or one kind of work."
+        },
+        {
+          "start": 44.16,
+          "end": 47.1036,
+          "text": "Minnesota Compass estimates about two hundred thirty-two thousand people"
+        },
+        {
+          "start": 47.274,
+          "end": 48.81,
+          "text": "of Mexican origin in Minnesota."
+        },
+        {
+          "start": 49.322,
+          "end": 51.157,
+          "text": "Roughly six in ten live in the Twin Cities"
+        },
+        {
+          "start": 51.37,
+          "end": 53.76,
+          "text": "and about four in ten live in Greater Minnesota."
+        },
+        {
+          "start": 54.292,
+          "end": 56.767,
+          "text": "Those are population estimates, not a description of the"
+        },
+        {
+          "start": 56.81,
+          "end": 57.578,
+          "text": "person sitting with you."
+        },
+        {
+          "start": 58.047,
+          "end": 61.759,
+          "text": "A family in Worthington, Willmar, Austin, Albert Lea, Rochester"
+        },
+        {
+          "start": 61.93,
+          "end": 64.7458,
+          "text": "or Saint Paul may have different ties, languages and"
+        },
+        {
+          "start": 64.788,
+          "end": 65.599,
+          "text": "reasons for being there."
+        },
+        {
+          "start": 66.171,
+          "end": 67.9628,
+          "text": "The practice story asks what to do with a"
+        },
+        {
+          "start": 68.005,
+          "end": 69.243,
+          "text": "photograph and a current address."
+        },
+        {
+          "start": 70.011,
+          "end": 72.1868,
+          "text": "A filing label can preserve one fact while leaving"
+        },
+        {
+          "start": 72.315,
+          "end": 74.576,
+          "text": "out the relationships that shaped where a family settled."
+        },
+        {
+          "start": 78.792,
+          "end": 80.712,
+          "text": "” Then listen for the route the person wants you to see."
+        },
+        {
+          "start": 81.48,
+          "end": 83.0588,
+          "text": "A map is useful when it gives the person"
+        },
+        {
+          "start": 83.229,
+          "end": 83.955,
+          "text": "room to add meaning."
+        }
+      ],
+      "practice": {
+        "prompt": "A family offers a photograph of relatives in Minnesota beet fields. What should you ask before filing it?",
+        "options": [
+          {
+            "text": "File it under seasonal work and add the family’s current address.",
+            "feedback": "That records two details but leaves the family’s own account out."
+          },
+          {
+            "text": "Ask what the family remembers about the route between work and home, and what they want to share.",
+            "feedback": "That gives the family room to define the photograph’s meaning and the story’s starting point.",
+            "correct": true
+          }
+        ],
+        "close": "Check the map with the family. Which stop needs a story alongside its location?"
+      },
+      "references": [
+        "MNopedia: Minnesotanos — Latino Journeys in Minnesota",
+        "Minnesota Compass: Mexican Minnesotans (ACS 2020–2024)",
+        "Minnesota Historical Society: Mexican American Community in St. Paul Collections"
+      ],
+      "audio": {
+        "full": "media/chapter-01-full.mp3",
+        "dry": "media/chapter-01-dry.mp3",
+        "captions": "media/chapter-01.vtt",
+        "duration": 84.67192743764171,
+        "openingOffset": 10.5
+      }
+    },
+    {
+      "id": "identity-and-belonging",
+      "title": "Identity and belonging",
+      "story": "A surname goes missing",
+      "opening": "A school record lists Ana Ruiz López. The ride service lists Ana López. A driver cannot find the booking. Which record should guide the next call?",
+      "narration": "The mismatch looks small on the screen. For Ana, it means a ride may not arrive. The school record has two surnames; the booking has one. Before editing either record, confirm how Ana wants her name written and how the transportation provider can find the reservation. Ask permission before sharing information across systems. Then verify the next pickup using the name everyone agreed on.\n\nNames are not a clue that lets staff infer a person’s language, immigration history, family relationships or preferences. Mexican American Minnesotans may identify through family ancestry, a place in Mexico, a community in Minnesota, or words they choose for themselves. “Latino,” “Hispanic” and “Mexican American” can overlap in people’s lives, but they are not interchangeable labels for every person. Use the person’s own terms when they offer them.\n\nMexico itself includes many peoples. Some Minnesota families speak Spanish; some speak Mixtec, Zapotec or another Indigenous language. Mixtec and Zapotec are languages in their own right, not varieties of Spanish. A person may speak Spanish at home and prefer English for a meeting, or may be fluent in conversation but want help with agency forms. A Spanish interpreter cannot fill a request for a different language.\n\nThat is why the small record check matters. It is a chance to ask rather than guess. If a name has more than one part, do not drop one to make a form easier. If a language request is unclear, ask what language and variety will work for this conversation. If a family member is present, ask the person receiving services who they want involved. Those questions keep a system from turning a label into a decision about someone.",
+      "beats": [
+        {
+          "image": {
+            "src": "media/mx-flow-e8986e40d40673314b-4k.webp",
+            "alt": "A service worker and an adult client compare two records and confirm the client's preferred name.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "The name on the record",
+          "text": "A quick confirmation can prevent the next handoff from repeating the mismatch.",
+          "marker": "",
+          "startAt": 0
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-b7629a021de62f334f-4k.webp",
+            "alt": "A clinician speaks directly with an adult client while a remote interpreter joins on a monitor.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Ask what works here",
+          "text": "The person can name the language and support they need for this conversation.",
+          "marker": "Mexican American Minnesotans may identify",
+          "startAt": 25.737
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.341,
+          "end": 1.749,
+          "text": "The mismatch looks small on the screen."
+        },
+        {
+          "start": 2.133,
+          "end": 3.968,
+          "text": "For Ana, it means a ride may not arrive."
+        },
+        {
+          "start": 4.352,
+          "end": 6.699,
+          "text": "The school record has two surnames; the booking has one."
+        },
+        {
+          "start": 7,
+          "end": 9.7308,
+          "text": "Before editing either record, confirm how Ana wants her"
+        },
+        {
+          "start": 9.773,
+          "end": 12.632,
+          "text": "name written and how the transportation provider can find the reservation."
+        },
+        {
+          "start": 13.315,
+          "end": 15.661,
+          "text": "Ask permission before sharing information across systems."
+        },
+        {
+          "start": 16.2,
+          "end": 18.803,
+          "text": "Then verify the next pickup using the name everyone agreed on."
+        },
+        {
+          "start": 19.528,
+          "end": 21.192,
+          "text": "Names are not a clue that lets staff infer"
+        },
+        {
+          "start": 21.235,
+          "end": 25.16,
+          "text": "a person’s language, immigration history, family relationships or preferences."
+        },
+        {
+          "start": 25.737,
+          "end": 29.2359,
+          "text": "Mexican American Minnesotans may identify through family ancestry, a"
+        },
+        {
+          "start": 29.279,
+          "end": 32.222,
+          "text": "place in Mexico, a community in Minnesota, or words"
+        },
+        {
+          "start": 32.308,
+          "end": 33.161,
+          "text": "they choose for themselves."
+        },
+        {
+          "start": 33.848,
+          "end": 37.3039,
+          "text": "“Latino,” “Hispanic” and “Mexican American” can overlap in people’s"
+        },
+        {
+          "start": 37.346,
+          "end": 40.248,
+          "text": "lives, but they are not interchangeable labels for every person."
+        },
+        {
+          "start": 41.016,
+          "end": 42.978,
+          "text": "Use the person’s own terms when they offer them."
+        },
+        {
+          "start": 43.32,
+          "end": 45.026,
+          "text": "Mexico itself includes many peoples."
+        },
+        {
+          "start": 45.614,
+          "end": 49.6678,
+          "text": "Some Minnesota families speak Spanish; some speak Mixtec, Zapotec"
+        },
+        {
+          "start": 49.796,
+          "end": 50.948,
+          "text": "or another Indigenous language."
+        },
+        {
+          "start": 51.758,
+          "end": 54.191,
+          "text": "Mixtec and Zapotec are languages in their own right,"
+        },
+        {
+          "start": 54.447,
+          "end": 55.727,
+          "text": "not varieties of Spanish."
+        },
+        {
+          "start": 56.354,
+          "end": 58.402,
+          "text": "A person may speak Spanish at home and prefer"
+        },
+        {
+          "start": 58.488,
+          "end": 60.45,
+          "text": "English for a meeting, or may be fluent in"
+        },
+        {
+          "start": 60.493,
+          "end": 62.456,
+          "text": "conversation but want help with agency forms."
+        },
+        {
+          "start": 63.309,
+          "end": 65.826,
+          "text": "A Spanish interpreter cannot fill a request for a different language."
+        },
+        {
+          "start": 66.495,
+          "end": 68.116,
+          "text": "That is why the small record check matters."
+        },
+        {
+          "start": 68.543,
+          "end": 70.548,
+          "text": "It is a chance to ask rather than guess."
+        },
+        {
+          "start": 71.188,
+          "end": 73.0229,
+          "text": "If a name has more than one part, do"
+        },
+        {
+          "start": 73.066,
+          "end": 74.602,
+          "text": "not drop one to make a form easier."
+        },
+        {
+          "start": 75.332,
+          "end": 77.764,
+          "text": "If a language request is unclear, ask what language"
+        },
+        {
+          "start": 77.935,
+          "end": 79.471,
+          "text": "and variety will work for this conversation."
+        },
+        {
+          "start": 79.983,
+          "end": 82.0306,
+          "text": "If a family member is present, ask the person"
+        },
+        {
+          "start": 82.159,
+          "end": 83.737,
+          "text": "receiving services who they want involved."
+        },
+        {
+          "start": 84.547,
+          "end": 86.7658,
+          "text": "Those questions keep a system from turning a label"
+        },
+        {
+          "start": 86.894,
+          "end": 88.131,
+          "text": "into a decision about someone."
+        }
+      ],
+      "practice": {
+        "prompt": "The ride service has one of Ana’s two surnames. What will help resolve the booking and reduce another mismatch?",
+        "options": [
+          {
+            "text": "Use the spelling and order Ana confirms, then reconcile the booking with her permission.",
+            "feedback": "That solves the immediate booking while respecting Ana’s own name and privacy.",
+            "correct": true
+          },
+          {
+            "text": "Use whichever surname appears first in the service’s database.",
+            "feedback": "The database order may be the source of the problem, so it does not confirm Ana’s preference."
+          }
+        ],
+        "close": "Confirm the next pickup under the agreed name before Ana leaves."
+      },
+      "references": [
+        "Minnesota Compass: Mexican Minnesotans (identity, language and demographics)",
+        "MNopedia: Minnesotanos — Latino Journeys in Minnesota",
+        "One DSD Mexican community brief: language and naming traditions"
+      ],
+      "audio": {
+        "full": "media/chapter-02-full.mp3",
+        "dry": "media/chapter-02-dry.mp3",
+        "captions": "media/chapter-02.vtt",
+        "duration": 88.8042403628118,
+        "openingOffset": 10.5
+      }
+    },
+    {
+      "id": "family-and-community",
+      "title": "Family and community",
+      "story": "December plans",
+      "opening": "A family asks to move a December 12 visit. Another opening falls during a daughter’s shift. Which option leaves the right people able to take part?",
+      "narration": "A calendar can show an appointment time. It cannot tell you who needs to be there, what the family is preparing for, or whether the person receiving services wants a relative in the room. Ask those questions directly. The person may name a parent, sibling, grandparent, friend, partner or another trusted person. A family’s shape is not a form field, and relationships do not tell you who has decision-making authority.\n\nThe practice story mentions a December 12 celebration of Our Lady of Guadalupe. That date matters deeply to some people and not to others. Mexican Minnesotans have different faith traditions and some have no religious practice. Other observances, including Día de los Muertos and Las Posadas, have their own meanings and are not interchangeable. Ask about the commitment that affects this appointment rather than assuming a holiday speaks for the whole family.\n\nMinnesota’s Mexican community has built places for worship, education, mutual support, art and organizing. Our Lady of Guadalupe began as a Mexican mission on Saint Paul’s West Side in 1931. Centro Tyrone Guzmán began in a Minneapolis living room in 1974 as people organized around schooling, health care and community concerns; it later grew into an intergenerational organization. These are community histories, not invitations to treat an institution as a spokesperson for every household.\n\nFor the visit, ask whose presence matters and what times could work around their commitments. Confirm the choice with the person receiving services. If a family member offers care, be specific about what they agreed to do and check what they can manage. A respectful plan recognizes relationships without assuming them. It lets the person choose how their family and community participate.",
+      "beats": [
+        {
+          "image": {
+            "src": "media/mx-flow-f1d705494db4c407d4-4k.webp",
+            "alt": "A family discusses a care visit around a calendar as the adult using a cane leads the conversation.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Who should be there?",
+          "text": "The person receiving services chooses who to involve and how.",
+          "marker": "",
+          "startAt": 0
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-0565d766f3492005d0-4k.webp",
+            "alt": "Neighbors and an organizer prepare a multipurpose community room and review an event schedule.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Community life is varied",
+          "text": "Organizations and relationships matter, but no one institution speaks for every family.",
+          "marker": "Minnesota’s Mexican community has built places",
+          "startAt": 42.614
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.299,
+          "end": 1.707,
+          "text": "A calendar can show an appointment time."
+        },
+        {
+          "start": 2.091,
+          "end": 3.541,
+          "text": "It cannot tell you who needs to be there,"
+        },
+        {
+          "start": 3.925,
+          "end": 5.888,
+          "text": "what the family is preparing for, or whether the"
+        },
+        {
+          "start": 5.931,
+          "end": 7.936,
+          "text": "person receiving services wants a relative in the room."
+        },
+        {
+          "start": 8.405,
+          "end": 9.6,
+          "text": "Ask those questions directly."
+        },
+        {
+          "start": 10.168,
+          "end": 12.728,
+          "text": "The person may name a parent, sibling, grandparent, friend,"
+        },
+        {
+          "start": 13.027,
+          "end": 14.563,
+          "text": "partner or another trusted person."
+        },
+        {
+          "start": 15.245,
+          "end": 17.2508,
+          "text": "A family’s shape is not a form field, and"
+        },
+        {
+          "start": 17.293,
+          "end": 19.768,
+          "text": "relationships do not tell you who has decision-making authority."
+        },
+        {
+          "start": 20.301,
+          "end": 22.9889,
+          "text": "The practice story mentions a December 12 celebration of"
+        },
+        {
+          "start": 23.032,
+          "end": 23.928,
+          "text": "Our Lady of Guadalupe."
+        },
+        {
+          "start": 24.61,
+          "end": 27.042,
+          "text": "That date matters deeply to some people and not to others."
+        },
+        {
+          "start": 27.768,
+          "end": 31.352,
+          "text": "Mexican Minnesotans have different faith traditions and some have no religious practice."
+        },
+        {
+          "start": 32.013,
+          "end": 34.487,
+          "text": "Other observances, including Día de los Muertos and Las"
+        },
+        {
+          "start": 34.53,
+          "end": 37.218,
+          "text": "Posadas, have their own meanings and are not interchangeable."
+        },
+        {
+          "start": 37.943,
+          "end": 40.162,
+          "text": "Ask about the commitment that affects this appointment rather"
+        },
+        {
+          "start": 40.247,
+          "end": 42.082,
+          "text": "than assuming a holiday speaks for the whole family."
+        },
+        {
+          "start": 42.614,
+          "end": 46.155,
+          "text": "Minnesota’s Mexican community has built places for worship, education,"
+        },
+        {
+          "start": 46.71,
+          "end": 48.715,
+          "text": "mutual support, art and organizing."
+        },
+        {
+          "start": 49.27,
+          "end": 51.275,
+          "text": "Our Lady of Guadalupe began as a Mexican mission"
+        },
+        {
+          "start": 51.489,
+          "end": 53.664,
+          "text": "on Saint Paul’s West Side in 1931."
+        },
+        {
+          "start": 54.294,
+          "end": 57.1528,
+          "text": "Centro Tyrone Guzmán began in a Minneapolis living room"
+        },
+        {
+          "start": 57.195,
+          "end": 60.8648,
+          "text": "in 1974 as people organized around schooling, health care"
+        },
+        {
+          "start": 60.993,
+          "end": 64.662,
+          "text": "and community concerns; it later grew into an intergenerational organization."
+        },
+        {
+          "start": 65.322,
+          "end": 67.967,
+          "text": "These are community histories, not invitations to treat an"
+        },
+        {
+          "start": 68.01,
+          "end": 70.101,
+          "text": "institution as a spokesperson for every household."
+        },
+        {
+          "start": 70.655,
+          "end": 73.002,
+          "text": "For the visit, ask whose presence matters and what"
+        },
+        {
+          "start": 73.045,
+          "end": 74.367,
+          "text": "times could work around their commitments."
+        },
+        {
+          "start": 74.952,
+          "end": 76.787,
+          "text": "Confirm the choice with the person receiving services."
+        },
+        {
+          "start": 77.512,
+          "end": 79.901,
+          "text": "If a family member offers care, be specific about"
+        },
+        {
+          "start": 79.944,
+          "end": 81.736,
+          "text": "what they agreed to do and check what they can manage."
+        },
+        {
+          "start": 82.333,
+          "end": 85.149,
+          "text": "A respectful plan recognizes relationships without assuming them."
+        },
+        {
+          "start": 85.638,
+          "end": 88.796,
+          "text": "It lets the person choose how their family and community participate."
+        }
+      ],
+      "practice": {
+        "prompt": "The family has a commitment on December 12, and a daughter works during the other opening. What should staff ask next?",
+        "options": [
+          {
+            "text": "Ask whose presence matters for the visit and offer times around those commitments.",
+            "feedback": "That checks the person’s priorities and works with the family’s actual schedule.",
+            "correct": true
+          },
+          {
+            "text": "Choose the date that avoids the public holiday and send a standard reminder.",
+            "feedback": "A date that avoids an observance can still exclude someone the person wants present."
+          }
+        ],
+        "close": "Confirm the date and invitation list with the person receiving services."
+      },
+      "references": [
+        "Archdiocese of Saint Paul and Minneapolis: Our Lady of Guadalupe history",
+        "MNopedia: Centro Tyrone Guzmán",
+        "Minnesota Compass: Mexican Minnesotans"
+      ],
+      "audio": {
+        "full": "media/chapter-03-full.mp3",
+        "dry": "media/chapter-03-dry.mp3",
+        "captions": "media/chapter-03.vtt",
+        "duration": 89.28426303854876,
+        "openingOffset": 10.5
+      }
+    },
+    {
+      "id": "voice-and-contributions",
+      "title": "Voice, creativity and contribution",
+      "story": "A photograph of an ofrenda",
+      "opening": "A host invites staff to see a family’s ofrenda. A colleague wants to add the photograph to a presentation. What comes first?",
+      "narration": "A family has invited you to look at an ofrenda. That invitation is not automatic permission to photograph it, share the picture or turn a private memory into a staff example. Put the camera down and ask who can decide whether anything may be recorded. If the answer is no, that is enough. A person can still learn from the conversation without carrying away an image.\n\nThe same care belongs in public storytelling. Mexican American life is not limited to a collection of holidays, foods or familiar music. It includes writers, artists, journalists, educators, scientists, athletes, entrepreneurs, public servants, parents and young people finding their own path. A story can honor cultural knowledge and also show people making contemporary work, leading teams and shaping institutions.\n\nMinnesota examples span different fields. Photographer Xavier Tavera has made portraits and taught art in Minnesota. Gilbert de la O served as executive director of Neighborhood House and became the first Latino on the Saint Paul School Board. Gustavo Romero built a Minneapolis restaurant and tortilla business around his culinary training and a practice of working with heirloom corn. These are distinct lives and kinds of contribution, not a checklist for what any person should be.\n\nThe same range appears in literature, public media, science and national leadership. Those stories can expand what staff recognize as expertise, while local people and organizations remain the authority on their own work. When using someone’s story, verify the details, get permission where it is needed and avoid asking one person to represent a whole community.\n\nIn this practice moment, the family controls what is shared. In your own work, ask: Who owns this story? What permission do we have? Would the person recognize themselves in our description? Respectful representation starts with those questions, not with collecting a striking image.",
+      "beats": [
+        {
+          "image": {
+            "src": "media/mx-flow-24d54e407596b4dab5-4k.webp",
+            "alt": "A family ofrenda rests on a sideboard in a Minnesota home, with marigolds, a family photograph, a candle, folded cloth and a handwritten note.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "A family controls its story",
+          "text": "An invitation to view a family remembrance is not automatic permission to photograph or share it.",
+          "marker": "",
+          "startAt": 0
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-94a25c98587c659aee-4k.webp",
+            "alt": "A writer reviews a marked-up manuscript in a contemporary Minneapolis workspace.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Stories made with care",
+          "text": "Writers and journalists shape how people hear about the places where they live.",
+          "marker": "The same care belongs in public storytelling",
+          "startAt": 18.169
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-921b1626731588558d-4k.webp",
+            "alt": "Two small-firm co-founders and an employee review project plans and materials together.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Contribution takes many forms",
+          "text": "Local examples include creative work, public service, education and business.",
+          "marker": "Minnesota examples span different fields",
+          "startAt": 41.215
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-d4a64737c77b6cfa19-4k.webp",
+            "alt": "A student explains a small robot to teammates and a mentor in a Minnesota school workshop.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Knowledge in motion",
+          "text": "Young people build, test and explain work that belongs to them.",
+          "marker": "The same range appears in literature",
+          "startAt": 65.997
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.299,
+          "end": 2.261,
+          "text": "A family has invited you to look at an ofrenda."
+        },
+        {
+          "start": 2.773,
+          "end": 5.291,
+          "text": "That invitation is not automatic permission to photograph it,"
+        },
+        {
+          "start": 5.589,
+          "end": 8.405,
+          "text": "share the picture or turn a private memory into a staff example."
+        },
+        {
+          "start": 8.788,
+          "end": 10.409,
+          "text": "Put the camera down and ask who can decide"
+        },
+        {
+          "start": 10.708,
+          "end": 11.817,
+          "text": "whether anything may be recorded."
+        },
+        {
+          "start": 12.415,
+          "end": 14.036,
+          "text": "If the answer is no, that is enough."
+        },
+        {
+          "start": 14.591,
+          "end": 16.5107,
+          "text": "A person can still learn from the conversation without"
+        },
+        {
+          "start": 16.724,
+          "end": 17.407,
+          "text": "carrying away an image."
+        },
+        {
+          "start": 18.169,
+          "end": 20.175,
+          "text": "The same care belongs in public storytelling."
+        },
+        {
+          "start": 20.602,
+          "end": 22.905,
+          "text": "Mexican American life is not limited to a collection"
+        },
+        {
+          "start": 23.076,
+          "end": 24.996,
+          "text": "of holidays, foods or familiar music."
+        },
+        {
+          "start": 25.728,
+          "end": 30.891,
+          "text": "It includes writers, artists, journalists, educators, scientists, athletes, entrepreneurs,"
+        },
+        {
+          "start": 31.36,
+          "end": 34.219,
+          "text": "public servants, parents and young people finding their own path."
+        },
+        {
+          "start": 34.901,
+          "end": 37.247,
+          "text": "A story can honor cultural knowledge and also show"
+        },
+        {
+          "start": 37.29,
+          "end": 40.618,
+          "text": "people making contemporary work, leading teams and shaping institutions."
+        },
+        {
+          "start": 41.215,
+          "end": 43.007,
+          "text": "Minnesota examples span different fields."
+        },
+        {
+          "start": 43.59,
+          "end": 47.046,
+          "text": "Photographer Xavier Tavera has made portraits and taught art in Minnesota."
+        },
+        {
+          "start": 47.771,
+          "end": 50.118,
+          "text": "Gilbert de la O served as executive director of"
+        },
+        {
+          "start": 50.161,
+          "end": 52.7207,
+          "text": "Neighborhood House and became the first Latino on the"
+        },
+        {
+          "start": 52.763,
+          "end": 53.617,
+          "text": "Saint Paul School Board."
+        },
+        {
+          "start": 54.149,
+          "end": 57.05,
+          "text": "Gustavo Romero built a Minneapolis restaurant and tortilla business"
+        },
+        {
+          "start": 57.391,
+          "end": 60.549,
+          "text": "around his culinary training and a practice of working with heirloom corn."
+        },
+        {
+          "start": 61.09,
+          "end": 63.735,
+          "text": "These are distinct lives and kinds of contribution, not"
+        },
+        {
+          "start": 63.778,
+          "end": 65.399,
+          "text": "a checklist for what any person should be."
+        },
+        {
+          "start": 65.997,
+          "end": 70.05,
+          "text": "The same range appears in literature, public media, science and national leadership."
+        },
+        {
+          "start": 70.433,
+          "end": 73.121,
+          "text": "Those stories can expand what staff recognize as expertise,"
+        },
+        {
+          "start": 73.462,
+          "end": 76.491,
+          "text": "while local people and organizations remain the authority on their own work."
+        },
+        {
+          "start": 77.079,
+          "end": 80.1508,
+          "text": "When using someone’s story, verify the details, get permission"
+        },
+        {
+          "start": 80.321,
+          "end": 82.412,
+          "text": "where it is needed and avoid asking one person"
+        },
+        {
+          "start": 82.54,
+          "end": 83.607,
+          "text": "to represent a whole community."
+        },
+        {
+          "start": 84.375,
+          "end": 86.849,
+          "text": "In this practice moment, the family controls what is shared."
+        },
+        {
+          "start": 87.432,
+          "end": 89.779,
+          "text": "In your own work, ask: Who owns this story?"
+        },
+        {
+          "start": 90.078,
+          "end": 91.059,
+          "text": "What permission do we have?"
+        },
+        {
+          "start": 91.528,
+          "end": 93.406,
+          "text": "Would the person recognize themselves in our description?"
+        },
+        {
+          "start": 94.088,
+          "end": 98.227,
+          "text": "Respectful representation starts with those questions, not with collecting a striking image."
+        }
+      ],
+      "practice": {
+        "prompt": "A host invites staff to view a family ofrenda. A colleague wants a picture for a presentation. What comes first?",
+        "options": [
+          {
+            "text": "Ask who can decide whether any part may be photographed or shared.",
+            "feedback": "The family retains control over what is recorded and where it travels.",
+            "correct": true
+          },
+          {
+            "text": "Take a photo of one detail and crop out the people.",
+            "feedback": "A smaller image is still a record of a family space; permission comes first."
+          }
+        ],
+        "close": "If no photograph is welcome, how else could you describe what you learned without sharing the family’s story?"
+      },
+      "references": [
+        "University of Minnesota: Xavier Tavera profile",
+        "Ramsey County Historical Society: Gilbert de la O",
+        "Nixta and Oro by Nixta: Gustavo Romero and the restaurant’s history",
+        "Minnesota Historical Society: Mexican American Community in St. Paul Collections"
+      ],
+      "audio": {
+        "full": "media/chapter-04-full.mp3",
+        "dry": "media/chapter-04-dry.mp3",
+        "captions": "media/chapter-04.vtt",
+        "duration": 98.79741496598642,
+        "openingOffset": 10.5
+      }
+    },
+    {
+      "id": "health-and-disability",
+      "title": "Health, disability and access",
+      "story": "The interpreter booking",
+      "opening": "A worker in Albert Lea requests a Mixtec interpreter for a disability assessment. The calendar lists Spanish. What is the next step?",
+      "narration": "The calendar has an opening, but it does not have the requested interpreter. The worker asked for Mixtec. Spanish is a different language, and a Spanish booking does not meet that request. Do not proceed in English only because the appointment is close. Confirm what language and variety the worker needs for this assessment, then pursue a qualified interpreter who can support the conversation.\n\nAn assessment can affect daily routines, support hours and a person’s choices. The worker should be able to describe what works, what is difficult and what they want to change. Speak to the worker directly. Ask whether they want a support person involved, and make sure the interpreter is not asked to make decisions or offer an assessment. If a qualified match cannot be arranged that week, explain the delay and agree on the next update.\n\nDisability and language access are not separate from culture or identity. A person may be a parent, employee, artist, student, partner or neighbor as well as a person receiving disability services. A family may be an important source of support, but relatives are not a default replacement for a qualified interpreter. A written notice can be translated and still be difficult to understand. Check what format, explanation or communication support will work for this person.\n\nThere is no single profile of Mexican Minnesotans with disabilities, and the available data do not let us tell a worker what their experience must be. Use background information to prepare better questions, then listen for the person’s answer.\n\nIn the practice story, the useful step is not just to search the calendar again. Confirm the language, keep the appointment need visible, and tell the worker when and how you will follow up. Access means the person can take part in a decision that affects their own life.",
+      "beats": [
+        {
+          "image": {
+            "src": "media/mx-flow-039f90154b0b79bc1a-4k.webp",
+            "alt": "An adult who uses a power wheelchair leads a planning conversation with a clinician and support person.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "The person leads",
+          "text": "An assessment should make room for the person’s own account and decisions.",
+          "marker": "",
+          "startAt": 0
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-d09dccebe52112cdc3-4k.webp",
+            "alt": "An adult who uses a mobility device reviews a personal support schedule on a tablet at home.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "A plan belongs to the person",
+          "text": "Access supports someone to direct their life and the help they choose.",
+          "marker": "Disability and language access are not separate",
+          "startAt": 40.391
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.341,
+          "end": 2.2187,
+          "text": "The calendar has an opening, but it does not"
+        },
+        {
+          "start": 2.261,
+          "end": 3.371,
+          "text": "have the requested interpreter."
+        },
+        {
+          "start": 3.84,
+          "end": 4.907,
+          "text": "The worker asked for Mixtec."
+        },
+        {
+          "start": 5.419,
+          "end": 7.637,
+          "text": "Spanish is a different language, and a Spanish booking"
+        },
+        {
+          "start": 7.765,
+          "end": 8.704,
+          "text": "does not meet that request."
+        },
+        {
+          "start": 9.129,
+          "end": 11.774,
+          "text": "Do not proceed in English only because the appointment is close."
+        },
+        {
+          "start": 12.457,
+          "end": 14.675,
+          "text": "Confirm what language and variety the worker needs for"
+        },
+        {
+          "start": 14.718,
+          "end": 18.088,
+          "text": "this assessment, then pursue a qualified interpreter who can support the conversation."
+        },
+        {
+          "start": 18.708,
+          "end": 22.719,
+          "text": "An assessment can affect daily routines, support hours and a person’s choices."
+        },
+        {
+          "start": 23.359,
+          "end": 25.065,
+          "text": "The worker should be able to describe what works,"
+        },
+        {
+          "start": 25.407,
+          "end": 27.497,
+          "text": "what is difficult and what they want to change."
+        },
+        {
+          "start": 28.009,
+          "end": 28.991,
+          "text": "Speak to the worker directly."
+        },
+        {
+          "start": 29.569,
+          "end": 31.8298,
+          "text": "Ask whether they want a support person involved, and"
+        },
+        {
+          "start": 31.872,
+          "end": 33.579,
+          "text": "make sure the interpreter is not asked to make"
+        },
+        {
+          "start": 33.622,
+          "end": 35.03,
+          "text": "decisions or offer an assessment."
+        },
+        {
+          "start": 35.499,
+          "end": 37.377,
+          "text": "If a qualified match cannot be arranged that week,"
+        },
+        {
+          "start": 37.803,
+          "end": 39.851,
+          "text": "explain the delay and agree on the next update."
+        },
+        {
+          "start": 40.391,
+          "end": 43.634,
+          "text": "Disability and language access are not separate from culture or identity."
+        },
+        {
+          "start": 44.146,
+          "end": 47.133,
+          "text": "A person may be a parent, employee, artist, student,"
+        },
+        {
+          "start": 47.431,
+          "end": 50.461,
+          "text": "partner or neighbor as well as a person receiving disability services."
+        },
+        {
+          "start": 51.172,
+          "end": 52.836,
+          "text": "A family may be an important source of support,"
+        },
+        {
+          "start": 53.518,
+          "end": 56.249,
+          "text": "but relatives are not a default replacement for a qualified interpreter."
+        },
+        {
+          "start": 56.932,
+          "end": 59.662,
+          "text": "A written notice can be translated and still be difficult to understand."
+        },
+        {
+          "start": 60.295,
+          "end": 63.922,
+          "text": "Check what format, explanation or communication support will work for this person."
+        },
+        {
+          "start": 64.519,
+          "end": 66.951,
+          "text": "There is no single profile of Mexican Minnesotans with"
+        },
+        {
+          "start": 67.037,
+          "end": 69.426,
+          "text": "disabilities, and the available data do not let us"
+        },
+        {
+          "start": 69.511,
+          "end": 71.133,
+          "text": "tell a worker what their experience must be."
+        },
+        {
+          "start": 71.578,
+          "end": 74.735,
+          "text": "Use background information to prepare better questions, then listen"
+        },
+        {
+          "start": 74.863,
+          "end": 75.546,
+          "text": "for the person’s answer."
+        },
+        {
+          "start": 76.356,
+          "end": 78.703,
+          "text": "In the practice story, the useful step is not"
+        },
+        {
+          "start": 78.746,
+          "end": 80.068,
+          "text": "just to search the calendar again."
+        },
+        {
+          "start": 80.557,
+          "end": 83.501,
+          "text": "Confirm the language, keep the appointment need visible, and"
+        },
+        {
+          "start": 83.544,
+          "end": 85.507,
+          "text": "tell the worker when and how you will follow up."
+        },
+        {
+          "start": 86.104,
+          "end": 87.896,
+          "text": "Access means the person can take part in a"
+        },
+        {
+          "start": 87.939,
+          "end": 89.261,
+          "text": "decision that affects their own life."
+        }
+      ],
+      "practice": {
+        "prompt": "A worker requests a Mixtec interpreter, but the calendar lists only Spanish. What should you do?",
+        "options": [
+          {
+            "text": "Confirm the language variety and pursue a qualified match while protecting the appointment timeline.",
+            "feedback": "That treats the request as an access need and gives the worker a clear next step.",
+            "correct": true
+          },
+          {
+            "text": "Book Spanish now and ask a family member to clarify if needed.",
+            "feedback": "A different language and an unqualified family interpreter may leave the worker unable to participate fully."
+          }
+        ],
+        "close": "Agree on when the worker will hear back and who to contact if the booking falls through."
+      },
+      "references": [
+        "Minnesota Compass: Mexican Minnesotans",
+        "Minnesota Department of Human Services: language access guidance",
+        "One DSD Mexican community brief: disability and language access"
+      ],
+      "audio": {
+        "full": "media/chapter-05-full.mp3",
+        "dry": "media/chapter-05-dry.mp3",
+        "captions": "media/chapter-05.vtt",
+        "duration": 89.83278911564629,
+        "openingOffset": 10.5
+      }
+    },
+    {
+      "id": "public-decisions",
+      "title": "Public decisions and follow-through",
+      "story": "A missed callback",
+      "opening": "A Willmar worker says, “I can answer between shifts, but your number comes up unknown.” The office counts three missed calls. What could the team test?",
+      "narration": "The office has counted three missed calls. The worker has offered a useful explanation: the calls arrive when they are working, and the number is unfamiliar. That is information about the process, not proof that the worker is uninterested. Before making a fourth call under the same conditions, ask what time and number would make a conversation possible.\n\nA small change can be tested. Agree on a callback window. Explain how the office call will appear. Record the preference where the next staff person can find it, using the minimum information needed. Then compare completed conversations before and after the change. If people still miss calls, ask what else is getting in the way rather than deciding the first adjustment solved everything.\n\nThis is part of a larger picture. Mexican Minnesotans have worked in many parts of the state’s economy, built businesses and community institutions, organized, served in public roles and shaped local decisions. The West Side, Lake Street and Greater Minnesota each hold different histories and current strengths. A business visit or a festival can introduce a place, but it cannot substitute for asking residents what participation or partnership they want.\n\nWhen staff can change a process, they should say what is open and what is fixed. If someone gives input, tell them what happened next. That applies to one callback and to a public decision. It also helps a team notice whether a new approach works for only the people who were easiest to reach.\n\nTry one question this week: “What would make it easier for you to hear from us and respond?” Write down the person’s answer, make the agreed adjustment, and check what happened. A useful service process is not just available on paper. The people it is meant to serve need a workable way to use it.",
+      "beats": [
+        {
+          "image": {
+            "src": "media/mx-flow-254e595ea7f07f1461-4k.webp",
+            "alt": "A staff member writes a callback window in a planner beside a phone with an incoming call.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Change one part of the process",
+          "text": "A predictable time and recognizable caller can make a conversation possible.",
+          "marker": "",
+          "startAt": 0
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-63eee0558d7b031cfc-4k.webp",
+            "alt": "Three colleagues review a weekly callback schedule and an anonymized response comparison sheet at a Minnesota community services office.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Check what changed",
+          "text": "A small service adjustment is useful when the team checks who can now respond.",
+          "marker": "A small change can be tested",
+          "startAt": 17.866
+        },
+        {
+          "image": {
+            "src": "media/mx-flow-64178bdb6846a0d7b7-4k.webp",
+            "alt": "Residents and local staff listen as a neighbor speaks during a small-town Minnesota meeting.",
+            "width": 3840,
+            "height": 2160
+          },
+          "title": "Close the loop",
+          "text": "People should hear what changed, what stayed fixed and why.",
+          "marker": "When staff can change a process",
+          "startAt": 60.855
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.341,
+          "end": 1.963,
+          "text": "The office has counted three missed calls."
+        },
+        {
+          "start": 2.475,
+          "end": 4.949,
+          "text": "The worker has offered a useful explanation: the calls"
+        },
+        {
+          "start": 5.077,
+          "end": 7.595,
+          "text": "arrive when they are working, and the number is unfamiliar."
+        },
+        {
+          "start": 8.052,
+          "end": 10.612,
+          "text": "That is information about the process, not proof that"
+        },
+        {
+          "start": 10.655,
+          "end": 11.764,
+          "text": "the worker is uninterested."
+        },
+        {
+          "start": 12.489,
+          "end": 14.409,
+          "text": "Before making a fourth call under the same conditions,"
+        },
+        {
+          "start": 14.836,
+          "end": 17.226,
+          "text": "ask what time and number would make a conversation possible."
+        },
+        {
+          "start": 17.866,
+          "end": 19.145,
+          "text": "A small change can be tested."
+        },
+        {
+          "start": 19.647,
+          "end": 20.671,
+          "text": "Agree on a callback window."
+        },
+        {
+          "start": 21.354,
+          "end": 22.975,
+          "text": "Explain how the office call will appear."
+        },
+        {
+          "start": 23.53,
+          "end": 25.578,
+          "text": "Record the preference where the next staff person can"
+        },
+        {
+          "start": 25.621,
+          "end": 27.669,
+          "text": "find it, using the minimum information needed."
+        },
+        {
+          "start": 28.39,
+          "end": 31.334,
+          "text": "Then compare completed conversations before and after the change."
+        },
+        {
+          "start": 32.06,
+          "end": 34.2356,
+          "text": "If people still miss calls, ask what else is"
+        },
+        {
+          "start": 34.278,
+          "end": 37.265,
+          "text": "getting in the way rather than deciding the first adjustment solved everything."
+        },
+        {
+          "start": 37.734,
+          "end": 38.801,
+          "text": "This is part of a larger picture."
+        },
+        {
+          "start": 39.513,
+          "end": 41.6039,
+          "text": "Mexican Minnesotans have worked in many parts of the"
+        },
+        {
+          "start": 41.647,
+          "end": 46.169,
+          "text": "state’s economy, built businesses and community institutions, organized, served"
+        },
+        {
+          "start": 46.297,
+          "end": 48.217,
+          "text": "in public roles and shaped local decisions."
+        },
+        {
+          "start": 48.795,
+          "end": 51.2267,
+          "text": "The West Side, Lake Street and Greater Minnesota each"
+        },
+        {
+          "start": 51.312,
+          "end": 53.189,
+          "text": "hold different histories and current strengths."
+        },
+        {
+          "start": 53.73,
+          "end": 55.863,
+          "text": "A business visit or a festival can introduce a"
+        },
+        {
+          "start": 55.906,
+          "end": 58.5938,
+          "text": "place, but it cannot substitute for asking residents what"
+        },
+        {
+          "start": 58.636,
+          "end": 60.3,
+          "text": "participation or partnership they want."
+        },
+        {
+          "start": 60.855,
+          "end": 62.903,
+          "text": "When staff can change a process, they should say"
+        },
+        {
+          "start": 62.946,
+          "end": 64.311,
+          "text": "what is open and what is fixed."
+        },
+        {
+          "start": 64.795,
+          "end": 66.929,
+          "text": "If someone gives input, tell them what happened next."
+        },
+        {
+          "start": 67.526,
+          "end": 69.873,
+          "text": "That applies to one callback and to a public decision."
+        },
+        {
+          "start": 70.513,
+          "end": 72.1768,
+          "text": "It also helps a team notice whether a new"
+        },
+        {
+          "start": 72.262,
+          "end": 74.523,
+          "text": "approach works for only the people who were easiest to reach."
+        },
+        {
+          "start": 79.156,
+          "end": 81.246,
+          "text": "” Write down the person’s answer, make the agreed"
+        },
+        {
+          "start": 81.374,
+          "end": 82.654,
+          "text": "adjustment, and check what happened."
+        },
+        {
+          "start": 83.206,
+          "end": 85.68,
+          "text": "A useful service process is not just available on paper."
+        },
+        {
+          "start": 86.192,
+          "end": 87.728,
+          "text": "The people it is meant to serve need a"
+        },
+        {
+          "start": 87.771,
+          "end": 88.88,
+          "text": "workable way to use it."
+        }
+      ],
+      "practice": {
+        "prompt": "The worker can answer between shifts, but the office number appears unknown. What could the team test?",
+        "options": [
+          {
+            "text": "Offer an agreed callback window and explain how the office call will appear.",
+            "feedback": "The team has changed the conditions that contributed to the missed calls and can check the result.",
+            "correct": true
+          },
+          {
+            "text": "Make three more calls at the usual time and mark the file if no one answers.",
+            "feedback": "That repeats the same conditions and risks treating a process barrier as a person’s choice."
+          }
+        ],
+        "close": "Compare completed conversations after the change and ask whether people still miss important calls."
+      },
+      "references": [
+        "Minnesota Compass: Mexican Minnesotans",
+        "Minnesota Council on Latino Affairs: demographic and community reports",
+        "Minnesota Historical Society: Mexican American Community in St. Paul Collections",
+        "One DSD Mexican community brief: civic life, businesses and strengths"
+      ],
+      "audio": {
+        "full": "media/chapter-06-full.mp3",
+        "dry": "media/chapter-06-dry.mp3",
+        "captions": "media/chapter-06.vtt",
+        "duration": 89.34319727891153,
+        "openingOffset": 10.5
+      }
+    }
+  ]
+}
